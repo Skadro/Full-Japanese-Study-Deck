@@ -23,7 +23,7 @@ ogsuffix: " - Contents"
   </ul>
   <h3><strong>Grammar</strong> (intended for learning through spaced repetition & reference material)</h3>
   <ul>
-    <li><strong>{{ site.grammar }} grammar points</strong> — organized by JLPT level, with additional non-JLPT ones.</li>
+    <li><strong>{{ site.grammar }} grammar points</strong> — organized by JLPT level</li>
     <li>Source: <a target="_blank" href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a></li>
   </ul>
   <h3><strong>Kanji Radicals</strong> (reference material)</h3>

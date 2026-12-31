@@ -46,8 +46,8 @@ ogsuffix: " - Credits"
                 <td>Japanese phrases</td>
             </tr>
             <tr>
-                <td><a target="_blank" href="https://jgram.org">JGram</a></td>
-                <td><a target="_blank" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>
+                <td><a target="_blank" href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a></td>
+                <td><a target="_blank" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 4.0</a>
                 </td>
                 <td>Grammar points</td>
             </tr>

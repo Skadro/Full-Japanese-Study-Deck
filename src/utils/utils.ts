@@ -8,8 +8,10 @@ import {
 } from "fs";
 import path from "path";
 import { writeFile } from "fs/promises";
-import { randomUUID, UUID } from "crypto";
-import { gunzip as _gunzip, InputType, ZlibOptions } from "zlib";
+import { randomUUID } from "crypto";
+import type { UUID } from "crypto";
+import { gunzip as _gunzip } from "zlib";
+import type { InputType, ZlibOptions } from "zlib";
 import { promisify } from "util";
 import {
   convertJawiktionaryAsync,
@@ -17,16 +19,19 @@ import {
   convertKanjiDic,
   convertTanakaCorpusWithFurigana,
   createEntryMaps,
-  DictKanji,
-  DictKanjiForm,
-  DictWord,
-  EntryMaps,
   generateAnkiNotesFile,
   getKanji,
   getKanjiExtended,
   getValidForms,
   getWord,
   getWordDefinitionsWithFurigana,
+  regexps,
+} from "henkan";
+import type {
+  DictKanji,
+  DictKanjiForm,
+  DictWord,
+  EntryMaps,
   Grammar,
   JaWiktionaryEntry,
   Kana,
@@ -36,7 +41,6 @@ import {
   Radical,
   Reading,
   ReadingsKanjiFormsPair,
-  regexps,
   Result,
   StringNumber,
   TanakaExample,
@@ -47,9 +51,8 @@ import {
   WordIDEntryMap,
 } from "henkan";
 
-import {
-  PollyClient,
-  SynthesizeSpeechCommand,
+import { PollyClient, SynthesizeSpeechCommand } from "@aws-sdk/client-polly";
+import type {
   SynthesizeSpeechCommandInput,
   SynthesizeSpeechCommandOutput,
 } from "@aws-sdk/client-polly";
@@ -65,9 +68,11 @@ import {
   resultPaths,
   subDeckNames,
   svgDir,
-} from "./constants";
+} from "./constants.ts";
 
-const majorMinorVersion: string = require("../../package.json")
+const majorMinorVersion: string = JSON.parse(
+  readFileSync("./package.json", "utf-8"),
+)
   .version.split(".")
   .slice(0, 2)
   .join(".");
@@ -111,7 +116,6 @@ export interface SubDeckNames {
     n3: string;
     n2: string;
     n1: string;
-    additional: string;
   };
   radicals: { _: string };
   kanaWords: { _: string };
@@ -825,7 +829,10 @@ export function getJLPTVocab(): void {
 
               return reading;
             });
-          else if (!process.argv.slice(2).includes("--with-audio"))
+          else if (
+            process.argv.slice(2).includes("--audio-error") &&
+            !process.argv.slice(2).includes("--with-audio")
+          )
             throw new Error(`No audio for word: ${word.id}`);
         }
 
@@ -1026,8 +1033,6 @@ export function getGrammar(): void {
     else if (filename === "grammar_n3") deck += subDeckNames.grammar.n3;
     else if (filename === "grammar_n2") deck += subDeckNames.grammar.n2;
     else if (filename === "grammar_n1") deck += subDeckNames.grammar.n1;
-    else if (filename === "grammar_additional")
-      deck += subDeckNames.grammar.additional;
 
     if (deck.endsWith("::")) throw new Error("Invalid deck name");
 

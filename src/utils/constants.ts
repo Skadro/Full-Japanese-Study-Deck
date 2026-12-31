@@ -1,6 +1,6 @@
 import path from "path";
 
-import {
+import type {
   DictKanji,
   DictWord,
   KanjiEntryMap,
@@ -12,7 +12,7 @@ import {
   EntryExamplesMap,
   WordIDEntryMap,
 } from "henkan";
-import { NoteTypes, SubDeckNames } from "./utils";
+import type { NoteTypes, SubDeckNames } from "./utils.ts";
 
 export const deckName: string =
   "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]";
@@ -51,7 +51,6 @@ export const subDeckNames: SubDeckNames = {
     n3: "C. Intermediate / N3",
     n2: "D. Advanced / N2",
     n1: "E. Expert / N1",
-    additional: "F. Additional",
   },
   radicals: { _: "3. Kanji radicals (reference)" },
   kanaWords: { _: "4. Vocab with no kanji (mining/reference)" },
@@ -137,7 +136,6 @@ export const fileNames: {
     "grammar_n3",
     "grammar_n2",
     "grammar_n1",
-    "grammar_additional",
   ],
 };
 

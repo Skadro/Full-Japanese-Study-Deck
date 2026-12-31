@@ -1,6 +1,6 @@
 import dotenv from "dotenv";
 import { PollyClient } from "@aws-sdk/client-polly";
-import { convertDicts, generateAudio, getEntries } from "./utils/utils";
+import { convertDicts, generateAudio, getEntries } from "./utils/utils.ts";
 
 dotenv.config();
 

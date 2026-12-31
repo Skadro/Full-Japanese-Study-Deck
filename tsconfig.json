@@ -5,7 +5,6 @@
         "lib": ["ESNext"],
         "module": "nodenext",
         "moduleResolution": "nodenext",
-        "allowUmdGlobalAccess": true,
         "resolveJsonModule": true,
 
         // Type checking
@@ -15,12 +14,10 @@
         "noFallthroughCasesInSwitch": true,
         "noUncheckedIndexedAccess": true,
         "useUnknownInCatchVariables": true,
-        "alwaysStrict": true,
         "noImplicitAny": true,
         "noImplicitOverride": true,
         "noImplicitReturns": true,
         "noImplicitThis": true,
-        "noImplicitUseStrict": false,
         "noUnusedLocals": true,
         "noUnusedParameters": true,
         "strict": true,
@@ -28,11 +25,13 @@
         "strictFunctionTypes": true,
         "strictNullChecks": true,
         "strictPropertyInitialization": true,
+        "allowImportingTsExtensions": true,
+        "verbatimModuleSyntax": true,
+        "erasableSyntaxOnly": true,
         "types": ["node"],
 
         // Emit
-        "declaration": true,
-        "declarationMap": true,
+        "noEmit": true,
         "preserveConstEnums": true,
 
         // JavaScript support
@@ -43,8 +42,6 @@
         "disableSizeLimit": true,
 
         // Interlop constraints
-        "esModuleInterop": true,
-        "allowSyntheticDefaultImports": true,
         "preserveSymlinks": true,
 
         // Output formatting

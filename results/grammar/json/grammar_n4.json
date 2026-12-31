@@ -1,1506 +1,3193 @@
 [
 	{
-		"point": "〜時",
-		"meaning": {
-			"meaning": "when",
-			"example": "when i was in japan"
-		},
-		"readings": [
-			{
-				"reading": "〜とき"
-			}
-		],
-		"usages": [
-			"Verb (casual)+時+(に)+(は)",
-			"い-adjective+時+(に)+(は)",
-			"な-adjective+な+時+(に)+(は)",
-			"Noun+の+時+(に)+(は)"
-		],
+		"point": "あげる / くれる / もらう",
+		"meaning": "give (to someone else); give (to me or my group); receive",
+		"usage": "Noun (receiver) + に + Noun + を + あげる / Noun (giver) + が + Noun + を + くれる / Noun (giver) + に + Noun + を + もらう",
+		"notes": "くれる is used only when the receiver is the speaker or someone in the speaker's group. With もらう the giver can be marked with に or から.",
 		"phrases": [
 			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>は<ruby>日本<rp>(</rp><rt>にっぽん</rt><rp>)</rp></ruby>に<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>った<ruby>時<rp>(</rp><rt>とき</rt><rp>)</rp></ruby><ruby>日本語<rp>(</rp><rt>にほんご</rt><rp>)</rp></ruby>を<ruby>勉強<rp>(</rp><rt>べんきょう</rt><rp>)</rp></ruby>した",
-				"translation": "When  I was in Japan, I studied Japanese.",
-				"originalPhrase": "私は日本に行った時日本語を勉強した"
+				"phrase": "<ruby>私<rt>わたし</rt></ruby>は<ruby>弟<rt>おとうと</rt></ruby>に<ruby>古<rt>ふる</rt></ruby>いゲームをあげた。",
+				"translation": "I gave my old game to my little brother.",
+				"originalPhrase": "私は弟に古いゲームをあげた。"
 			},
 			{
-				"phrase": "いつでも<ruby>都合<rp>(</rp><rt>つごう</rt><rp>)</rp></ruby>のいい<ruby>時<rp>(</rp><rt>とき</rt><rp>)</rp></ruby>にお<ruby>金<rp>(</rp><rt>かね</rt><rp>)</rp></ruby>を<ruby>返<rp>(</rp><rt>かえ</rt><rp>)</rp></ruby>してください。",
-				"translation": "Pay me back when it's convenient.",
-				"originalPhrase": "いつでも都合のいい時にお金を返してください。"
+				"phrase": "<ruby>姉<rt>あね</rt></ruby>が<ruby>誕生<rt>たんじょう</rt></ruby><ruby>日<rt>び</rt></ruby>にかわいいかばんをくれました。",
+				"translation": "My older sister gave me a cute bag for my birthday.",
+				"originalPhrase": "姉が誕生日にかわいいかばんをくれました。"
 			},
 			{
-				"phrase": "<ruby>何<rp>(</rp><rt>なに</rt><rp>)</rp></ruby>というときに<ruby>出<rp>(</rp><rt>で</rt><rp>)</rp></ruby>てきたんだ！",
-				"translation": "How on earth could you make your appearance at a crucial time like this!",
-				"originalPhrase": "何というときに出てきたんだ！"
-			},
-			{
-				"phrase": "<ruby>危険<rp>(</rp><rt>きけん</rt><rp>)</rp></ruby>なとき",
-				"translation": "When in danger",
-				"originalPhrase": "危険なとき"
-			},
-			{
-				"phrase": "<ruby>会議<rp>(</rp><rt>かいぎ</rt><rp>)</rp></ruby>のとき",
-				"translation": "During the meeting",
-				"originalPhrase": "会議のとき"
+				"phrase": "<ruby>友達<rt>ともだち</rt></ruby>から<ruby>旅行<rt>りょこう</rt></ruby>のおみやげをもらった。",
+				"translation": "I got a souvenir from my friend's trip.",
+				"originalPhrase": "友達から旅行のおみやげをもらった。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/509",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::giving-receiving"
 		],
-		"id": "509",
-		"noteID": "grammar_509",
+		"id": "ageru-kureru-morau_N4",
+		"noteID": "grammar_ageru-kureru-morau_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "前に",
-		"meaning": {
-			"meaning": "before [action]",
-			"example": "before going to the UK"
-		},
-		"readings": [
-			{
-				"reading": "まえに"
-			}
-		],
-		"usages": [
-			"Verb dictionary form+まえに",
-			"Noun+の+まえに"
-		],
+		"point": "〜てあげる",
+		"meaning": "do something for someone (as a favor)",
+		"usage": "Verb-te + あげる",
+		"notes": "Said directly to a superior it can sound condescending; use the humble お〜しましょうか (お持ちしましょうか) instead.",
 		"phrases": [
 			{
-				"phrase": "あなたが<ruby>去<rp>(</rp><rt>さ</rt><rp>)</rp></ruby>る<ruby>前<rp>(</rp><rt>まえ</rt><rp>)</rp></ruby>には<ruby>火<rp>(</rp><rt>ひ</rt><rp>)</rp></ruby>を<ruby>確実<rp>(</rp><rt>かくじつ</rt><rp>)</rp></ruby>に<ruby>消<rp>(</rp><rt>け</rt><rp>)</rp></ruby>しなさい。",
-				"translation": "Be sure to put out the fire before you leave.",
-				"originalPhrase": "あなたが去る前には火を確実に消しなさい。"
+				"phrase": "<ruby>妹<rt>いもうと</rt></ruby>の<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>ってあげました。",
+				"translation": "I helped my little sister with her homework.",
+				"originalPhrase": "妹の宿題を手伝ってあげました。"
 			},
 			{
-				"phrase": "<ruby>試験<rp>(</rp><rt>しけん</rt><rp>)</rp></ruby>を<ruby>答<rp>(</rp><rt>こた</rt><rp>)</rp></ruby>える<ruby>前<rp>(</rp><rt>まえ</rt><rp>)</rp></ruby>に、<ruby>指示<rp>(</rp><rt>しじ</rt><rp>)</rp></ruby>を<ruby>読<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>んでください。",
-				"translation": "Before you answer the test please read the instructions first.",
-				"originalPhrase": "試験を答える前に、指示を読んでください。"
+				"phrase": "<ruby>道<rt>みち</rt></ruby>に<ruby>迷<rt>まよ</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>に、<ruby>駅<rt>えき</rt></ruby>までの<ruby>行<rt>い</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてあげた。",
+				"translation": "I showed someone who was lost how to get to the station.",
+				"originalPhrase": "道に迷っている人に、駅までの行き方を教えてあげた。"
 			},
 			{
-				"phrase": "<ruby>朝<rp>(</rp><rt>あさ</rt><rp>)</rp></ruby>ご<ruby>飯<rp>(</rp><rt>はん</rt><rp>)</rp></ruby>を<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べる<ruby>前<rp>(</rp><rt>まえ</rt><rp>)</rp></ruby>に<ruby>手<rp>(</rp><rt>て</rt><rp>)</rp></ruby>を<ruby>洗<rp>(</rp><rt>あら</rt><rp>)</rp></ruby>って",
-				"translation": "Wash your hands before eating your breakfast",
-				"originalPhrase": "朝ご飯を食べる前に手を洗って"
-			},
-			{
-				"phrase": "<ruby>寝<rp>(</rp><rt>ね</rt><rp>)</rp></ruby>る<ruby>前<rp>(</rp><rt>まえ</rt><rp>)</rp></ruby>に<ruby>歯<rp>(</rp><rt>は</rt><rp>)</rp></ruby>を<ruby>磨<rp>(</rp><rt>みが</rt><rp>)</rp></ruby>いて、<ruby>顔<rp>(</rp><rt>かお</rt><rp>)</rp></ruby>を<ruby>洗<rp>(</rp><rt>あら</rt><rp>)</rp></ruby>って、<ruby>水<rp>(</rp><rt>みず</rt><rp>)</rp></ruby>を<ruby>飲<rp>(</rp><rt>の</rt><rp>)</rp></ruby>みます。",
-				"translation": "Before going to sleep l, I will brush my teeth, wash my face, and drink water.",
-				"originalPhrase": "寝る前に歯を磨いて、顔を洗って、水を飲みます。"
-			},
-			{
-				"phrase": "<ruby>送信<rp>(</rp><rt>そうしん</rt><rp>)</rp></ruby>する<ruby>前<rp>(</rp><rt>まえ</rt><rp>)</rp></ruby>にファイルを<ruby>確認<rp>(</rp><rt>かくにん</rt><rp>)</rp></ruby>しました。",
-				"translation": "I reviewed the file before sending it.",
-				"originalPhrase": "送信する前にファイルを確認しました。"
+				"phrase": "<ruby>重<rt>おも</rt></ruby>そうだね。<ruby>持<rt>も</rt></ruby>ってあげようか。",
+				"translation": "That looks heavy. Want me to carry it for you?",
+				"originalPhrase": "重そうだね。持ってあげようか。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/523",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::giving-receiving"
 		],
-		"id": "523",
-		"noteID": "grammar_523",
+		"id": "te-ageru_N4",
+		"noteID": "grammar_te-ageru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "くらい",
-		"meaning": {
-			"meaning": "about, as",
-			"example": "(about) as normal as any other guy on the street."
-		},
-		"usages": [
-			"Noun+くらい/ぐらい"
-		],
+		"point": "〜てくれる",
+		"meaning": "someone does something for me (or my group)",
+		"usage": "Verb-te + くれる",
+		"notes": "The subject is the person doing the favor; the one who benefits is the speaker or someone close to them.",
 		"phrases": [
 			{
-				"phrase": "<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>に<ruby>会<rp>(</rp><rt>あ</rt><rp>)</rp></ruby>ったら、あいさつぐらいして<ruby>欲<rp>(</rp><rt>ほ</rt><rp>)</rp></ruby>しい",
-				"translation": "When I meet people I'd like at least a hello.",
-				"originalPhrase": "人に会ったら、あいさつぐらいして欲しい"
+				"phrase": "<ruby>友達<rt>ともだち</rt></ruby>が<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しを<ruby>手伝<rt>てつだ</rt></ruby>ってくれた。",
+				"translation": "A friend helped me move.",
+				"originalPhrase": "友達が引っ越しを手伝ってくれた。"
 			},
 			{
-				"phrase": "<ruby>子<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>どもでもそれくらいのことはできる",
-				"translation": "Even a child could do about that much。",
-				"originalPhrase": "子どもでもそれくらいのことはできる"
+				"phrase": "<ruby>父<rt>ちち</rt></ruby>が<ruby>駅<rt>えき</rt></ruby>まで<ruby>車<rt>くるま</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ってくれました。",
+				"translation": "My father drove me to the station.",
+				"originalPhrase": "父が駅まで車で送ってくれました。"
 			},
 			{
-				"phrase": "<ruby>駄目<rp>(</rp><rt>だめ</rt><rp>)</rp></ruby>だったら！こっちが<ruby>手伝<rp>(</rp><rt>てつだ</rt><rp>)</rp></ruby>ってもらいたいくらい。",
-				"translation": "I told you it's no good! If anything, I need YOUR help.",
-				"originalPhrase": "駄目だったら！こっちが手伝ってもらいたいくらい。"
-			},
-			{
-				"phrase": "どのくらいやったら<ruby>認<rp>(</rp><rt>みと</rt><rp>)</rp></ruby>めてくれるの。",
-				"translation": "How much do I have to do to get your approval?",
-				"originalPhrase": "どのくらいやったら認めてくれるの。"
-			},
-			{
-				"phrase": "あなたが<ruby>駅<rp>(</rp><rt>えき</rt><rp>)</rp></ruby>に<ruby>着<rp>(</rp><rt>つ</rt><rp>)</rp></ruby>くのにどのくらいかかりますか。",
-				"translation": "How long does it take to get to the station?",
-				"originalPhrase": "あなたが駅に着くのにどのくらいかかりますか。"
+				"phrase": "<ruby>母<rt>はは</rt></ruby>が<ruby>毎朝<rt>まいあさ</rt></ruby>お<ruby>弁当<rt>べんとう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ってくれます。",
+				"translation": "My mother makes me a boxed lunch every morning.",
+				"originalPhrase": "母が毎朝お弁当を作ってくれます。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/57",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::giving-receiving"
 		],
-		"id": "57",
-		"noteID": "grammar_57",
+		"id": "te-kureru_N4",
+		"noteID": "grammar_te-kureru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "下さい",
-		"meaning": {
-			"meaning": "please",
-			"example": "Please give me that"
-		},
-		"readings": [
-			{
-				"reading": "ください"
-			}
-		],
-		"usages": [
-			"て-form+ください",
-			"を+ください"
-		],
+		"point": "〜てもらう",
+		"meaning": "have someone do something (for me); get someone to do",
+		"usage": "Verb-te + もらう",
+		"notes": "The receiver of the favor is the subject, and the person who does the action is marked with に.",
 		"phrases": [
 			{
-				"phrase": "それをください。",
-				"translation": "That, please .",
-				"originalPhrase": "それをください。"
+				"phrase": "<ruby>先輩<rt>せんぱい</rt></ruby>にレポートを<ruby>見<rt>み</rt></ruby>てもらった。",
+				"translation": "I had a senior student look over my report.",
+				"originalPhrase": "先輩にレポートを見てもらった。"
 			},
 			{
-				"phrase": "<ruby>見<rp>(</rp><rt>み</rt><rp>)</rp></ruby>せてください。",
-				"translation": "Please  show me.",
-				"originalPhrase": "見せてください。"
+				"phrase": "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもらった。",
+				"translation": "I had a friend take my picture.",
+				"originalPhrase": "友達に写真を撮ってもらった。"
 			},
 			{
-				"phrase": "あの<ruby>方<rp>(</rp><rt>ほう</rt><rp>)</rp></ruby>が<ruby>言<rp>(</rp><rt>い</rt><rp>)</rp></ruby>われる<ruby>事<rp>(</rp><rt>こと</rt><rp>)</rp></ruby>を、<ruby>何<rp>(</rp><rt>なに</rt><rp>)</rp></ruby>でもしてあげてください。",
-				"translation": "Do whatever he tells you.",
-				"originalPhrase": "あの方が言われる事を、何でもしてあげてください。"
-			},
-			{
-				"phrase": "みなさま、ようこそご<ruby>搭乗<rp>(</rp><rt>とうじょう</rt><rp>)</rp></ruby>くださいました。",
-				"translation": "Ladies and gentlemen, welcome aboard.",
-				"originalPhrase": "みなさま、ようこそご搭乗くださいました。"
-			},
-			{
-				"phrase": "「<ruby>塩<rp>(</rp><rt>しお</rt><rp>)</rp></ruby>をとってください。」「はい、どうぞ。」",
-				"translation": "\"Pass me the salt, please\". \"Here you are\".",
-				"originalPhrase": "「塩をとってください。」「はい、どうぞ。」"
+				"phrase": "<ruby>分<rt>わ</rt></ruby>からないところを<ruby>先生<rt>せんせい</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>してもらいました。",
+				"translation": "I had the teacher explain the parts I didn't understand.",
+				"originalPhrase": "分からないところを先生に説明してもらいました。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/577",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::giving-receiving"
 		],
-		"id": "577",
-		"noteID": "grammar_577",
+		"id": "te-morau_N4",
+		"noteID": "grammar_te-morau_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "たら",
-		"meaning": {
-			"meaning": "if, when (verb form)",
-			"example": "When I wake up"
-		},
-		"usages": [
-			"Verb past た-form+ら"
-		],
+		"point": "〜てくださる / 〜ていただく",
+		"meaning": "(honorific) someone kindly does for me; (humble) I receive the favor of someone doing",
+		"usage": "Verb-te + くださる / Verb-te + いただく",
+		"notes": "くださる is the honorific version of くれる (ます-form: くださいます); いただく is the humble version of もらう.",
 		"phrases": [
 			{
-				"phrase": "その<ruby>夜半<rp>(</rp><rt>やはん</rt><rp>)</rp></ruby>に<ruby>目覚<rp>(</rp><rt>めざ</rt><rp>)</rp></ruby>めたら<ruby>呼吸<rp>(</rp><rt>こきゅう</rt><rp>)</rp></ruby>が<ruby>酷<rp>(</rp><rt>ひど</rt><rp>)</rp></ruby>く<ruby>不規則<rp>(</rp><rt>ふきそく</rt><rp>)</rp></ruby>で<ruby>苦<rp>(</rp><rt>くる</rt><rp>)</rp></ruby>しくなっていました。",
-				"translation": "When (I) woke up late that night (my) breathing had become horribly irregular and difficult.",
-				"originalPhrase": "その夜半に目覚めたら呼吸が酷く不規則で苦しくなっていました。"
+				"phrase": "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>の<ruby>作文<rt>さくぶん</rt></ruby>を<ruby>直<rt>なお</rt></ruby>してくださいました。",
+				"translation": "My teacher kindly corrected my essay.",
+				"originalPhrase": "先生が私の作文を直してくださいました。"
 			},
 			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>ももし、イギリスに<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>ったらそうなるのか。",
-				"translation": "If I go to England will it be like that for me as well?",
-				"originalPhrase": "私ももし、イギリスに行ったらそうなるのか。"
+				"phrase": "ホテルの<ruby>方<rt>かた</rt></ruby>に、おいしい<ruby>店<rt>みせ</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えていただきました。",
+				"translation": "The hotel staff kindly told me about a good restaurant.",
+				"originalPhrase": "ホテルの方に、おいしい店を教えていただきました。"
 			},
 			{
-				"phrase": "まず<ruby>説明<rp>(</rp><rt>せつめい</rt><rp>)</rp></ruby><ruby>書<rp>(</rp><rt>しょ</rt><rp>)</rp></ruby>を<ruby>読<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>んだらＩＫＥＡの<ruby>家具<rp>(</rp><rt>かぐ</rt><rp>)</rp></ruby>のパックが<ruby>作<rp>(</rp><rt>つく</rt><rp>)</rp></ruby>れる。",
-				"translation": "If you read the instructions first then you can make an IKEA flat furniture pack.",
-				"originalPhrase": "まず説明書を読んだらＩＫＥＡの家具のパックが作れる。"
-			},
-			{
-				"phrase": "「あなたに<ruby>何<rp>(</rp><rt>なに</rt><rp>)</rp></ruby>かあげられたらなぁ…」",
-				"translation": "\"I wish that I could give you something... \"",
-				"originalPhrase": "「あなたに何かあげられたらなぁ…」"
-			},
-			{
-				"phrase": "１００<ruby>万<rp>(</rp><rt>まん</rt><rp>)</rp></ruby><ruby>円<rp>(</rp><rt>えん</rt><rp>)</rp></ruby><ruby>獲得<rp>(</rp><rt>かくとく</rt><rp>)</rp></ruby>したら、どうしますか。",
-				"translation": "If you won a million yen, what would you do?",
-				"originalPhrase": "１００万円獲得したら、どうしますか。"
+				"phrase": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>来<rt>き</rt></ruby>ていただいて、ありがとうございました。",
+				"translation": "Thank you very much for coming today.",
+				"originalPhrase": "今日は来ていただいて、ありがとうございました。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/729",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::giving-receiving",
+			"grammar::honorific",
+			"grammar::humble"
 		],
-		"id": "729",
-		"noteID": "grammar_729",
+		"id": "te-kudasaru-te-itadaku_N4",
+		"noteID": "grammar_te-kudasaru-te-itadaku_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜ね",
-		"meaning": {
-			"meaning": "isn't it?",
-			"example": "Isn't this nice!"
-		},
-		"usages": [
-			"Sentence+ね"
-		],
+		"point": "〜ていく",
+		"meaning": "do something and go; go on doing (from now into the future)",
+		"usage": "Verb-te + いく",
+		"notes": "Movement or change away from the speaker, or from now toward the future. Compare 〜てくる.",
 		"phrases": [
 			{
-				"phrase": "これはいいですね。",
-				"translation": "Isn't this nice !",
-				"originalPhrase": "これはいいですね。"
+				"phrase": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうだから、<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていきます。",
+				"translation": "It looks like rain, so I'll take an umbrella.",
+				"originalPhrase": "雨が降りそうだから、傘を持っていきます。"
 			},
 			{
-				"phrase": "ええと、<ruby>映画<rp>(</rp><rt>えいが</rt><rp>)</rp></ruby><ruby>館<rp>(</rp><rt>かん</rt><rp>)</rp></ruby>は<ruby>駅<rp>(</rp><rt>えき</rt><rp>)</rp></ruby>の<ruby>近<rp>(</rp><rt>ちか</rt><rp>)</rp></ruby>くにありますね。",
-				"translation": "Er, the cinema is near the station, right?",
-				"originalPhrase": "ええと、映画館は駅の近くにありますね。"
+				"phrase": "これからもっと<ruby>寒<rt>さむ</rt></ruby>くなっていくでしょう。",
+				"translation": "It will probably keep getting colder from now on.",
+				"originalPhrase": "これからもっと寒くなっていくでしょう。"
 			},
 			{
-				"phrase": "<ruby>突然<rp>(</rp><rt>とつぜん</rt><rp>)</rp></ruby><ruby>寒<rp>(</rp><rt>さむ</rt><rp>)</rp></ruby>くなったね。",
-				"translation": "It has suddenly got cold, hasn't it?",
-				"originalPhrase": "突然寒くなったね。"
-			},
-			{
-				"phrase": "「<ruby>彼女<rp>(</rp><rt>かのじょ</rt><rp>)</rp></ruby>は<ruby>音楽<rp>(</rp><rt>おんがく</rt><rp>)</rp></ruby>が<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きだね。」「そうだね。」",
-				"translation": "\"She likes music, doesn't she?\"  \"Yep,she does.\"",
-				"originalPhrase": "「彼女は音楽が好きだね。」「そうだね。」"
-			},
-			{
-				"phrase": "９<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>でよろしいですね。",
-				"translation": "Would 9 o'clock be all right?",
-				"originalPhrase": "９時でよろしいですね。"
+				"phrase": "<ruby>時間<rt>じかん</rt></ruby>があるなら、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでいきませんか。",
+				"translation": "If you have time, won't you have some tea before you go?",
+				"originalPhrase": "時間があるなら、お茶を飲んでいきませんか。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/628",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::change",
+			"grammar::sequence"
 		],
-		"id": "628",
-		"noteID": "grammar_628",
+		"id": "te-iku_N4",
+		"noteID": "grammar_te-iku_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "ないように",
-		"meaning": {
-			"meaning": "to avoid",
-			"example": "to avoid; to prevent"
-		},
+		"point": "〜てくる",
+		"meaning": "do something and come back; come doing; (change) up to now; start to",
+		"usage": "Verb-te + くる",
+		"notes": "Movement or change toward the speaker, or from the past up to now. 行ってきます literally means 'I'll go and come back.'",
 		"phrases": [
 			{
-				"phrase": "<ruby>指<rp>(</rp><rt>ゆび</rt><rp>)</rp></ruby>を<ruby>切<rp>(</rp><rt>き</rt><rp>)</rp></ruby>らないようにして<ruby>下<rp>(</rp><rt>くだ</rt><rp>)</rp></ruby>さい。",
-				"translation": "Please make sure you do not cut your finger.",
-				"originalPhrase": "指を切らないようにして下さい。"
+				"phrase": "ちょっとコンビニに<ruby>行<rt>い</rt></ruby>ってきます。",
+				"translation": "I'm just popping out to the convenience store.",
+				"originalPhrase": "ちょっとコンビニに行ってきます。"
 			},
 			{
-				"phrase": "<ruby>音<rp>(</rp><rt>おと</rt><rp>)</rp></ruby>を<ruby>立<rp>(</rp><rt>た</rt><rp>)</rp></ruby>てないように<ruby>歩<rp>(</rp><rt>ある</rt><rp>)</rp></ruby>いてください。",
-				"translation": "Please walk so as not to make noise.",
-				"originalPhrase": "音を立てないように歩いてください。"
+				"phrase": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>分<rt>わ</rt></ruby>かってきた。",
+				"translation": "I've gradually started to understand Japanese.",
+				"originalPhrase": "日本語が少しずつ分かってきた。"
 			},
 			{
-				"phrase": "20MBを<ruby>超<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>えるファイルを<ruby>送信<rp>(</rp><rt>そうしん</rt><rp>)</rp></ruby>できないように<ruby>設定<rp>(</rp><rt>せってい</rt><rp>)</rp></ruby>する",
-				"translation": "Specify files exceeding 20MB cannot be sent",
-				"originalPhrase": "20MBを超えるファイルを送信できないように設定する"
-			},
-			{
-				"phrase": "ご<ruby>近所<rp>(</rp><rt>きんじょ</rt><rp>)</rp></ruby>に<ruby>失礼<rp>(</rp><rt>しつれい</rt><rp>)</rp></ruby>のないように。",
-				"translation": "Don't be rude to the neighbors.",
-				"originalPhrase": "ご近所に失礼のないように。"
-			},
-			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>は<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>が<ruby>居眠<rp>(</rp><rt>いねむ</rt><rp>)</rp></ruby>りしないようにした。",
-				"translation": "I prevented him from having a doze.",
-				"originalPhrase": "私は彼が居眠りしないようにした。"
+				"phrase": "おなかがすいてきた。",
+				"translation": "I'm starting to get hungry.",
+				"originalPhrase": "おなかがすいてきた。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1725",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::change",
+			"grammar::sequence"
 		],
-		"id": "1725",
-		"noteID": "grammar_1725",
+		"id": "te-kuru_N4",
+		"noteID": "grammar_te-kuru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜だ",
-		"meaning": {
-			"meaning": "The 'copula' : expresses conditions. X is Y.",
-			"example": "I'm English."
-		},
-		"usages": [
-			"Sentence+だ"
-		],
+		"point": "〜てしまう / 〜ちゃう",
+		"meaning": "finish completely; do by accident; end up doing (with regret)",
+		"usage": "Verb-te + しまう",
+		"notes": "In speech 〜てしまう contracts to 〜ちゃう, and 〜でしまう to 〜じゃう (飲んじゃう).",
 		"phrases": [
 			{
-				"phrase": "<ruby>犬<rp>(</rp><rt>いぬ</rt><rp>)</rp></ruby>だ！",
-				"translation": "It's a dog!",
-				"originalPhrase": "犬だ！"
+				"phrase": "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまいました。",
+				"translation": "I left my umbrella on the train.",
+				"originalPhrase": "電車に傘を忘れてしまいました。"
 			},
 			{
-				"phrase": "イギリス<ruby>人<rp>(</rp><rt>じん</rt><rp>)</rp></ruby>です。",
-				"translation": "I am  English.",
-				"originalPhrase": "イギリス人です。"
+				"phrase": "この<ruby>本<rt>ほん</rt></ruby>はおもしろくて、<ruby>一晩<rt>ひとばん</rt></ruby>で<ruby>読<rt>よ</rt></ruby>んでしまった。",
+				"translation": "This book was so interesting that I read the whole thing in one night.",
+				"originalPhrase": "この本はおもしろくて、一晩で読んでしまった。"
 			},
 			{
-				"phrase": "それはなんですか",
-				"translation": "What is that?",
-				"originalPhrase": "それはなんですか"
-			},
-			{
-				"phrase": "あの<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>は<ruby>誰<rp>(</rp><rt>だれ</rt><rp>)</rp></ruby>でしたか。",
-				"translation": "Who was that person?",
-				"originalPhrase": "あの人は誰でしたか。"
-			},
-			{
-				"phrase": "<ruby>田中<rp>(</rp><rt>たなか</rt><rp>)</rp></ruby>さんではありませんでした。",
-				"translation": "(That) wasn't Mr Tanaka.",
-				"originalPhrase": "田中さんではありませんでした。"
+				"phrase": "あ、ケーキを<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>食<rt>た</rt></ruby>べちゃった。",
+				"translation": "Oops, I ate all the cake.",
+				"originalPhrase": "あ、ケーキを全部食べちゃった。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/568",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::completion",
+			"grammar::regret",
+			"grammar::casual"
 		],
-		"id": "568",
-		"noteID": "grammar_568",
+		"id": "te-shimau-chau_N4",
+		"noteID": "grammar_te-shimau-chau_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "少し",
-		"meaning": {
-			"meaning": "a bit...",
-			"example": "A bit cold"
-		},
-		"readings": [
-			{
-				"reading": "すこし"
-			}
-		],
+		"point": "〜ておく",
+		"meaning": "do in advance (to prepare); do and leave as is",
+		"usage": "Verb-te + おく",
+		"notes": "In casual speech 〜ておく often becomes 〜とく (買っとく), and 〜でおく becomes 〜どく (読んどく).",
 		"phrases": [
 			{
-				"phrase": "かれは<ruby>少<rp>(</rp><rt>すこ</rt><rp>)</rp></ruby>しおそいですね。",
-				"translation": "He's a bit late isn't he?",
-				"originalPhrase": "かれは少しおそいですね。"
+				"phrase": "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、ホテルを<ruby>予約<rt>よやく</rt></ruby>しておきます。",
+				"translation": "I'll book the hotel before the trip.",
+				"originalPhrase": "旅行の前に、ホテルを予約しておきます。"
 			},
 			{
-				"phrase": "もう<ruby>少<rp>(</rp><rt>すこ</rt><rp>)</rp></ruby>し<ruby>居<rp>(</rp><rt>い</rt><rp>)</rp></ruby>てもいいですか",
-				"translation": "Can I stay a bit longer?",
-				"originalPhrase": "もう少し居てもいいですか"
+				"phrase": "パーティーのために、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>冷<rt>ひ</rt></ruby>やしておいた。",
+				"translation": "I chilled the drinks for the party.",
+				"originalPhrase": "パーティーのために、飲み物を冷やしておいた。"
 			},
 			{
-				"phrase": "「<ruby>水<rp>(</rp><rt>みず</rt><rp>)</rp></ruby>を<ruby>少<rp>(</rp><rt>すこ</rt><rp>)</rp></ruby>しください。」「いいですよ。」",
-				"translation": "\"Please give me some  water.\" \"All right.\"",
-				"originalPhrase": "「水を少しください。」「いいですよ。」"
-			},
-			{
-				"phrase": "11<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>15<ruby>分<rp>(</rp><rt>ふん</rt><rp>)</rp></ruby><ruby>前<rp>(</rp><rt>まえ</rt><rp>)</rp></ruby>を<ruby>少<rp>(</rp><rt>すこ</rt><rp>)</rp></ruby>し<ruby>過<rp>(</rp><rt>す</rt><rp>)</rp></ruby>ぎています。",
-				"translation": "It is a little after a quarter to eleven.",
-				"originalPhrase": "11時15分前を少し過ぎています。"
-			},
-			{
-				"phrase": "あそこは<ruby>少<rp>(</rp><rt>すこ</rt><rp>)</rp></ruby>し<ruby>高<rp>(</rp><rt>たか</rt><rp>)</rp></ruby>すぎると<ruby>思<rp>(</rp><rt>おも</rt><rp>)</rp></ruby>います。",
-				"translation": "I think that place is a little  too expensive.",
-				"originalPhrase": "あそこは少し高すぎると思います。"
+				"phrase": "エアコンはつけておいてください。",
+				"translation": "Please leave the air conditioner on.",
+				"originalPhrase": "エアコンはつけておいてください。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/723",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::purpose",
+			"grammar::state"
 		],
-		"id": "723",
-		"noteID": "grammar_723",
+		"id": "te-oku_N4",
+		"noteID": "grammar_te-oku_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "すぎる",
-		"meaning": {
-			"meaning": "too; too much; excessively",
-			"example": "This problem is too difficult for me"
-		},
-		"usages": [
-			"Verb stem+すぎる",
-			"な-adjective (without な)+すぎる",
-			"い-adjective (without い)+すぎる"
-		],
+		"point": "〜てみる",
+		"meaning": "try doing (to see what it is like)",
+		"usage": "Verb-te + みる",
+		"notes": "Means trying something out to see the result, not making an effort to do something difficult.",
 		"phrases": [
 			{
-				"phrase": "その<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>はちょっと<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べすぎましたね。",
-				"translation": "That person ate a little too much .",
-				"originalPhrase": "その人はちょっと食べすぎましたね。"
+				"phrase": "このシャツ、<ruby>着<rt>き</rt></ruby>てみてもいいですか。",
+				"translation": "May I try this shirt on?",
+				"originalPhrase": "このシャツ、着てみてもいいですか。"
 			},
 			{
-				"phrase": "このりんごは<ruby>甘<rp>(</rp><rt>あま</rt><rp>)</rp></ruby>すぎて、<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べられない。",
-				"translation": "This apple is so  sweet that  I can't eat it.",
-				"originalPhrase": "このりんごは甘すぎて、食べられない。"
+				"phrase": "<ruby>新<rt>あたら</rt></ruby>しくできたラーメン<ruby>屋<rt>や</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみた。",
+				"translation": "I went to check out the new ramen shop.",
+				"originalPhrase": "新しくできたラーメン屋に行ってみた。"
 			},
 			{
-				"phrase": "あそこは<ruby>少<rp>(</rp><rt>すこ</rt><rp>)</rp></ruby>し<ruby>高<rp>(</rp><rt>たか</rt><rp>)</rp></ruby>すぎると<ruby>思<rp>(</rp><rt>おも</rt><rp>)</rp></ruby>います。",
-				"translation": "I think the place over there is a little too  expensive.",
-				"originalPhrase": "あそこは少し高すぎると思います。"
-			},
-			{
-				"phrase": "あの<ruby>男<rp>(</rp><rt>おとこ</rt><rp>)</rp></ruby>はおしゃべりすぎる。",
-				"translation": "He talks too much.",
-				"originalPhrase": "あの男はおしゃべりすぎる。"
-			},
-			{
-				"phrase": "いまからでは<ruby>遅<rp>(</rp><rt>おそ</rt><rp>)</rp></ruby>すぎる。",
-				"translation": "It's too late now.",
-				"originalPhrase": "いまからでは遅すぎる。"
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>を<ruby>自分<rt>じぶん</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ってみたいです。",
+				"translation": "I want to try making Japanese food myself.",
+				"originalPhrase": "日本の料理を自分で作ってみたいです。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1537",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::attempt"
 		],
-		"id": "1537",
-		"noteID": "grammar_1537",
+		"id": "te-miru_N4",
+		"noteID": "grammar_te-miru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "そう",
-		"meaning": {
-			"meaning": "Looks like",
-			"example": "Looks like snow will fall"
-		},
-		"usages": [
-			"Verb ます-stem+そう+(だ)",
-			"い-adjective without い+そう+(だ)",
-			"な-adjective (without な)+そう+(だ)",
-			"Negative form ~ない without い+さ+そう+(だ)"
-		],
+		"point": "〜てある",
+		"meaning": "has been done (and stays that way); resulting state of a deliberate action",
+		"usage": "Verb-te + ある",
+		"notes": "Used with transitive verbs, and the object usually takes が. It implies someone did it on purpose, unlike 〜ている with intransitive verbs (窓が開いている).",
 		"phrases": [
 			{
-				"phrase": "これは、<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べられそうではありません。",
-				"translation": "This doesn't look like it's edible.",
-				"originalPhrase": "これは、食べられそうではありません。"
+				"phrase": "<ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>に<ruby>地図<rt>ちず</rt></ruby>がはってあります。",
+				"translation": "There's a map put up at the entrance.",
+				"originalPhrase": "入り口に地図がはってあります。"
 			},
 			{
-				"phrase": "<ruby>雪<rp>(</rp><rt>ゆき</rt><rp>)</rp></ruby>が<ruby>降<rp>(</rp><rt>お</rt><rp>)</rp></ruby>りそうですね。",
-				"translation": "Looks like it's going to snow doesn't it?",
-				"originalPhrase": "雪が降りそうですね。"
+				"phrase": "テーブルの<ruby>上<rt>うえ</rt></ruby>にお<ruby>皿<rt>さら</rt></ruby>が<ruby>並<rt>なら</rt></ruby>べてあった。",
+				"translation": "Plates had been set out on the table.",
+				"originalPhrase": "テーブルの上にお皿が並べてあった。"
 			},
 			{
-				"phrase": "<ruby>美味<rp>(</rp><rt>おい</rt><rp>)</rp></ruby>しそうなデザートですね。",
-				"translation": "That look  like a delicious dessert!",
-				"originalPhrase": "美味しそうなデザートですね。"
-			},
-			{
-				"phrase": "「<ruby>起<rp>(</rp><rt>お</rt><rp>)</rp></ruby>こしてくれればよかったのに」<ruby>翌朝<rp>(</rp><rt>よくあさ</rt><rp>)</rp></ruby>ロンが<ruby>不機嫌<rp>(</rp><rt>ふきげん</rt><rp>)</rp></ruby>そうにいった。",
-				"translation": "\"You could have woken me up ...\" Ron said the following morning in a grumpy [seeming] way.",
-				"originalPhrase": "「起こしてくれればよかったのに」翌朝ロンが不機嫌そうにいった。"
-			},
-			{
-				"phrase": "この<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>は<ruby>高<rp>(</rp><rt>たか</rt><rp>)</rp></ruby>そうです。",
-				"translation": "This book looks expensive",
-				"originalPhrase": "この本は高そうです。"
+				"phrase": "ビールなら<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れてあるよ。",
+				"translation": "If you want beer, I've put some in the fridge.",
+				"originalPhrase": "ビールなら冷蔵庫に入れてあるよ。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/684",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::state",
+			"grammar::result"
 		],
-		"id": "684",
-		"noteID": "grammar_684",
+		"id": "te-aru_N4",
+		"noteID": "grammar_te-aru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "がる",
-		"meaning": {
-			"meaning": "to seems ~ (of somebody else's emotions & desires), to show sign of ~, to appear ~",
-			"example": "He (looks like) he wants a new car."
-		},
-		"usages": [
-			"い adjective (without い)+がる",
-			"な adjective+がる"
-		],
+		"point": "〜とき",
+		"meaning": "when; at the time when",
+		"usage": "Verb-plain / i-Adj / na-Adj + な / Noun + の + とき",
+		"notes": "The verb's tense shows the order: 行くとき means before or on the way (the going isn't finished yet); 行ったとき means after arriving. Often written 時 in kanji.",
 		"phrases": [
 			{
-				"phrase": "<ruby>小川<rp>(</rp><rt>おがわ</rt><rp>)</rp></ruby>さんはどうも<ruby>新<rp>(</rp><rt>あたら</rt><rp>)</rp></ruby>しい<ruby>車<rp>(</rp><rt>くるま</rt><rp>)</rp></ruby>を<ruby>欲<rp>(</rp><rt>ほ</rt><rp>)</rp></ruby>しがるんですね。",
-				"translation": "Mr. Ogawa really looks like he wants a new car, doesn't he?",
-				"originalPhrase": "小川さんはどうも新しい車を欲しがるんですね。"
+				"phrase": "<ruby>子<rt>こ</rt></ruby>どものとき、よく<ruby>川<rt>かわ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぎました。",
+				"translation": "When I was a child, I often swam in the river.",
+				"originalPhrase": "子どものとき、よく川で泳ぎました。"
 			},
 			{
-				"phrase": "バカ！<ruby>放<rp>(</rp><rt>はな</rt><rp>)</rp></ruby>せよ！<ruby>彼女<rp>(</rp><rt>かのじょ</rt><rp>)</rp></ruby>は<ruby>苦<rp>(</rp><rt>くる</rt><rp>)</rp></ruby>しがってるじゃない!",
-				"translation": "Idiot! Get off her! Can't you see you're choking her? (Lit: ~Doesn't she look like she's suffering.)",
-				"originalPhrase": "バカ！放せよ！彼女は苦しがってるじゃない!"
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くとき、<ruby>新<rt>あたら</rt></ruby>しいかばんを<ruby>買<rt>か</rt></ruby>いました。",
+				"translation": "I bought a new bag before my trip to Japan.",
+				"originalPhrase": "日本へ行くとき、新しいかばんを買いました。"
 			},
 			{
-				"phrase": "お<ruby>乳<rp>(</rp><rt>ちち</rt><rp>)</rp></ruby><ruby>欲<rp>(</rp><rt>ほ</rt><rp>)</rp></ruby>しがるあの<ruby>子<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>がかわい..",
-				"translation": "Feel such pity, the baby crying for mother's milk.",
-				"originalPhrase": "お乳欲しがるあの子がかわい.."
-			},
-			{
-				"phrase": "そんなに<ruby>強<rp>(</rp><rt>つよ</rt><rp>)</rp></ruby>がるんじゃねえ！",
-				"translation": "Don't you act like a tough guy!",
-				"originalPhrase": "そんなに強がるんじゃねえ！"
-			},
-			{
-				"phrase": "<ruby>怖<rp>(</rp><rt>こわ</rt><rp>)</rp></ruby>がっていないで、ジェトコースターに<ruby>乗<rp>(</rp><rt>の</rt><rp>)</rp></ruby>ってみて、おもしろいよ！",
-				"translation": "Don't be scared, try the roller　coaster, it's fun!",
-				"originalPhrase": "怖がっていないで、ジェトコースターに乗ってみて、おもしろいよ！"
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったとき、<ruby>友達<rt>ともだち</rt></ruby>にお<ruby>土産<rt>みやげ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+				"translation": "When I went to Japan, I bought souvenirs for my friends there.",
+				"originalPhrase": "日本へ行ったとき、友達にお土産を買いました。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1170",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::time",
+			"grammar::sequence"
 		],
-		"id": "1170",
-		"noteID": "grammar_1170",
+		"id": "toki_N4",
+		"noteID": "grammar_toki_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜始める",
-		"meaning": {
-			"meaning": "to begin/start VERB-ing",
-			"example": "I started reading yesterday."
-		},
-		"readings": [
-			{
-				"reading": "〜はじめる"
-			}
-		],
-		"usages": [
-			"Verb stem+始める"
-		],
+		"point": "〜間 / 〜間に",
+		"meaning": "while; during (the whole time); at some point during",
+		"usage": "Verb-te + いる / Verb-dict / Noun + の + 間（に）",
+		"notes": "間 means the action continues through the whole period; 間に means it happens at some point within the period.",
 		"phrases": [
 			{
-				"phrase": "６<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>を<ruby>過<rp>(</rp><rt>す</rt><rp>)</rp></ruby>ぎると<ruby>従業<rp>(</rp><rt>じゅうぎょう</rt><rp>)</rp></ruby><ruby>員<rp>(</rp><rt>いん</rt><rp>)</rp></ruby>は<ruby>帰<rp>(</rp><rt>かえ</rt><rp>)</rp></ruby>り<ruby>始<rp>(</rp><rt>はじ</rt><rp>)</rp></ruby>めた。",
-				"translation": "After 6 p.m. the employees began to  return home.",
-				"originalPhrase": "６時を過ぎると従業員は帰り始めた。"
+				"phrase": "<ruby>夏休<rt>なつやす</rt></ruby>みの<ruby>間<rt>あいだ</rt></ruby>、<ruby>祖父<rt>そふ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>にいました。",
+				"translation": "I stayed at my grandfather's house during the summer vacation.",
+				"originalPhrase": "夏休みの間、祖父の家にいました。"
 			},
 			{
-				"phrase": "<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>を<ruby>読<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>み<ruby>始<rp>(</rp><rt>はじ</rt><rp>)</rp></ruby>めた",
-				"translation": "I started reading the book.",
-				"originalPhrase": "本を読み始めた"
+				"phrase": "<ruby>母<rt>はは</rt></ruby>が<ruby>寝<rt>ね</rt></ruby>ている<ruby>間<rt>あいだ</rt></ruby>に、<ruby>部屋<rt>へや</rt></ruby>を<ruby>掃除<rt>そうじ</rt></ruby>した。",
+				"translation": "I cleaned my room while my mother was asleep.",
+				"originalPhrase": "母が寝ている間に、部屋を掃除した。"
 			},
 			{
-				"phrase": "<ruby>本格<rp>(</rp><rt>ほんかく</rt><rp>)</rp></ruby><ruby>的<rp>(</rp><rt>てき</rt><rp>)</rp></ruby>に<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>を<ruby>読<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>み<ruby>始<rp>(</rp><rt>はじ</rt><rp>)</rp></ruby>めたのは<ruby>大学生<rp>(</rp><rt>だいがくせい</rt><rp>)</rp></ruby>になってからである。",
-				"translation": "I really began reading books in earnest once I was a University Student.",
-				"originalPhrase": "本格的に本を読み始めたのは大学生になってからである。"
-			},
-			{
-				"phrase": "あまりにも<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>の<ruby>手紙<rp>(</rp><rt>てがみ</rt><rp>)</rp></ruby>が<ruby>優<rp>(</rp><rt>やさ</rt><rp>)</rp></ruby>しかったので、<ruby>彼女<rp>(</rp><rt>かのじょ</rt><rp>)</rp></ruby>は<ruby>感動<rp>(</rp><rt>かんどう</rt><rp>)</rp></ruby>して<ruby>泣<rp>(</rp><rt>な</rt><rp>)</rp></ruby>き<ruby>始<rp>(</rp><rt>はじ</rt><rp>)</rp></ruby>めた。",
-				"translation": "So friendly was his letter that she was deeply moved and began to cry.",
-				"originalPhrase": "あまりにも彼の手紙が優しかったので、彼女は感動して泣き始めた。"
-			},
-			{
-				"phrase": "お<ruby>母<rp>(</rp><rt>かあ</rt><rp>)</rp></ruby>さんはコーヒーカップの<ruby>歴史<rp>(</rp><rt>れきし</rt><rp>)</rp></ruby>について<ruby>調<rp>(</rp><rt>しら</rt><rp>)</rp></ruby>べ<ruby>始<rp>(</rp><rt>はじ</rt><rp>)</rp></ruby>めた。",
-				"translation": "My mother looked up the history of coffee cups.",
-				"originalPhrase": "お母さんはコーヒーカップの歴史について調べ始めた。"
+				"phrase": "<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>待<rt>ま</rt></ruby>っている<ruby>間<rt>あいだ</rt></ruby>、ずっと<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでいた。",
+				"translation": "I read a book the whole time I was waiting for the train.",
+				"originalPhrase": "電車を待っている間、ずっと本を読んでいた。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1301",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::time",
+			"grammar::simultaneity"
 		],
-		"id": "1301",
-		"noteID": "grammar_1301",
+		"id": "aida-aida-ni_N4",
+		"noteID": "grammar_aida-aida-ni_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜は",
-		"meaning": {
-			"meaning": "'topic marker' (also shown as 'wa')",
-			"example": "X wa Y desu : X is Y"
-		},
+		"point": "〜そうだ（appearance）",
+		"meaning": "looks like; seems; looks about to",
+		"usage": "Verb-stem / i-Adj stem / na-Adj + そうだ",
+		"notes": "A judgment from what you see. いい → よさそう, ない → なさそう. Not used with adjectives for plainly visible traits (赤い, かわいい); かわいそう means 'pitiful'.",
 		"phrases": [
 			{
-				"phrase": "<ruby>田中<rp>(</rp><rt>たなか</rt><rp>)</rp></ruby>さんは<ruby>大学生<rp>(</rp><rt>だいがくせい</rt><rp>)</rp></ruby>です。",
-				"translation": "Mr. Tanaka is a university student.",
-				"originalPhrase": "田中さんは大学生です。"
+				"phrase": "そのカレー、<ruby>辛<rt>から</rt></ruby>そうだね。",
+				"translation": "That curry looks spicy.",
+				"originalPhrase": "そのカレー、辛そうだね。"
 			},
 			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>はマイケルです。",
-				"translation": "I am Michael.",
-				"originalPhrase": "私はマイケルです。"
+				"phrase": "<ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>いですね。<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうです。",
+				"translation": "The sky is dark. It looks like it's going to rain.",
+				"originalPhrase": "空が暗いですね。雨が降りそうです。"
 			},
 			{
-				"phrase": "<ruby>林檎<rp>(</rp><rt>りんご</rt><rp>)</rp></ruby>は<ruby>緑<rp>(</rp><rt>みどり</rt><rp>)</rp></ruby>です。",
-				"translation": "The apple is  green.",
-				"originalPhrase": "林檎は緑です。"
-			},
-			{
-				"phrase": "<ruby>皆<rp>(</rp><rt>みな</rt><rp>)</rp></ruby>さんはどこですか？",
-				"translation": "Where is everyone?",
-				"originalPhrase": "皆さんはどこですか？"
-			},
-			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>はアメリカ<ruby>人<rp>(</rp><rt>じん</rt><rp>)</rp></ruby>です。",
-				"translation": "I am American.",
-				"originalPhrase": "私はアメリカ人です。"
+				"phrase": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>った<ruby>祖父<rt>そふ</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>そうだった。",
+				"translation": "My grandfather, whom I hadn't seen in a while, looked well.",
+				"originalPhrase": "久しぶりに会った祖父は元気そうだった。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/753",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::appearance",
+			"grammar::conjecture"
 		],
-		"id": "753",
-		"noteID": "grammar_753",
+		"id": "sou-da-appearance_N4",
+		"noteID": "grammar_sou-da-appearance_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "なので",
-		"meaning": {
-			"meaning": "since",
-			"example": "since this is secret"
-		},
-		"usages": [
-			"N/なadj+なので"
-		],
+		"point": "〜そうだ（hearsay）",
+		"meaning": "I heard that; they say that",
+		"usage": "Verb-plain / i-Adj + そうだ / na-Adj + だ + そうだ / Noun + だ + そうだ",
+		"notes": "Attaches to full plain forms, unlike the 'looks like' そうだ, which attaches to stems. It has no past or negative form.",
 		"phrases": [
 			{
-				"phrase": "この<ruby>情報<rp>(</rp><rt>じょうほう</rt><rp>)</rp></ruby>は<ruby>内々<rp>(</rp><rt>うちうち</rt><rp>)</rp></ruby>に<ruby>知<rp>(</rp><rt>し</rt><rp>)</rp></ruby>らされたものなので、あなたに<ruby>何<rp>(</rp><rt>なに</rt><rp>)</rp></ruby>も<ruby>教<rp>(</rp><rt>おし</rt><rp>)</rp></ruby>えることはできない",
-				"translation": "This information was given to me in confidence, so I can't tell you anything.",
-				"originalPhrase": "この情報は内々に知らされたものなので、あなたに何も教えることはできない"
+				"phrase": "<ruby>天気<rt>てんき</rt></ruby><ruby>予報<rt>よほう</rt></ruby>では、<ruby>明日<rt>あした</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るそうです。",
+				"translation": "The weather forecast says it will snow tomorrow.",
+				"originalPhrase": "天気予報では、明日は雪が降るそうです。"
 			},
 			{
-				"phrase": "それは<ruby>真実<rp>(</rp><rt>しんじつ</rt><rp>)</rp></ruby>なのでいまさら<ruby>四<rp>(</rp><rt>よん</rt><rp>)</rp></ruby>の<ruby>五<rp>(</rp><rt>ご</rt><rp>)</rp></ruby>の<ruby>言<rp>(</rp><rt>い</rt><rp>)</rp></ruby>ってもはじまらない",
-				"translation": "Since it is quite true, grumbling about it now does not get you anywhere.",
-				"originalPhrase": "それは真実なのでいまさら四の五の言ってもはじまらない"
+				"phrase": "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>本屋<rt>ほんや</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>なくなるそうだ。",
+				"translation": "I heard the bookstore in front of the station is closing down next month.",
+				"originalPhrase": "駅前の本屋は来月なくなるそうだ。"
 			},
 			{
-				"phrase": "あんなに<ruby>子供<rp>(</rp><rt>こども</rt><rp>)</rp></ruby>が<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きなので、スーは<ruby>先生<rp>(</rp><rt>せんせい</rt><rp>)</rp></ruby>になるべきだ。",
-				"translation": "Liking children the way she does Sue should become a teacher.",
-				"originalPhrase": "あんなに子供が好きなので、スーは先生になるべきだ。"
-			},
-			{
-				"phrase": "いすをどかしてください。<ruby>邪魔<rp>(</rp><rt>じゃま</rt><rp>)</rp></ruby>なので。",
-				"translation": "Please put those chairs away. As they are in the way.",
-				"originalPhrase": "いすをどかしてください。邪魔なので。"
-			},
-			{
-				"phrase": "イヤホンを<ruby>頼<rp>(</rp><rt>たの</rt><rp>)</rp></ruby>んだはずなのですが。",
-				"translation": "The thing is , I asked for earphones.",
-				"originalPhrase": "イヤホンを頼んだはずなのですが。"
+				"phrase": "リンさんのお<ruby>兄<rt>にい</rt></ruby>さんは<ruby>医者<rt>いしゃ</rt></ruby>だそうです。",
+				"translation": "I hear Lin's older brother is a doctor.",
+				"originalPhrase": "リンさんのお兄さんは医者だそうです。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1248",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::hearsay"
 		],
-		"id": "1248",
-		"noteID": "grammar_1248",
+		"id": "sou-da-hearsay_N4",
+		"noteID": "grammar_sou-da-hearsay_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "にくい",
-		"meaning": {
-			"meaning": "Is difficult to do",
-			"example": "He's difficult to understand, isn't he?"
-		},
-		"usages": [
-			"Verb ます-stem+にくい"
-		],
+		"point": "〜らしい（hearsay/conjecture）",
+		"meaning": "apparently; it seems; I hear",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + らしい",
+		"notes": "Based on something heard or read, so the speaker sounds a little detached. The 'typical of' らしい (男らしい) is a separate N3 point.",
 		"phrases": [
 			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>は<ruby>分<rp>(</rp><rt>わ</rt><rp>)</rp></ruby>かりにくいでしょうかなぁ？",
-				"translation": "He's difficult to understand,isn't he?",
-				"originalPhrase": "彼は分かりにくいでしょうかなぁ？"
+				"phrase": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>新<rt>あたら</rt></ruby>しいカフェができたらしい。",
+				"translation": "Apparently a new café has opened near the station.",
+				"originalPhrase": "駅の近くに新しいカフェができたらしい。"
 			},
 			{
-				"phrase": "<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べにくい<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べ<ruby>物<rp>(</rp><rt>もの</rt><rp>)</rp></ruby>がきらいだ。",
-				"translation": "I don't like foods difficult to eat.",
-				"originalPhrase": "食べにくい食べ物がきらいだ。"
+				"phrase": "<ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>が<ruby>消<rt>き</rt></ruby>えている。もう<ruby>寝<rt>ね</rt></ruby>たらしい。",
+				"translation": "The light in the room is off. Looks like they've already gone to bed.",
+				"originalPhrase": "部屋の電気が消えている。もう寝たらしい。"
 			},
 			{
-				"phrase": "このめずらしい<ruby>切手<rp>(</rp><rt>きって</rt><rp>)</rp></ruby>は<ruby>手<rp>(</rp><rt>て</rt><rp>)</rp></ruby>にはいりにくいんだよ。",
-				"translation": "This rare stamp is hard to come by.",
-				"originalPhrase": "このめずらしい切手は手にはいりにくいんだよ。"
-			},
-			{
-				"phrase": "タイガーティの<ruby>説明<rp>(</rp><rt>せつめい</rt><rp>)</rp></ruby>はとてもわかりにくいですね｡",
-				"translation": "tigert`s explanation is very difficult to understand.",
-				"originalPhrase": "タイガーティの説明はとてもわかりにくいですね｡"
-			},
-			{
-				"phrase": "<ruby>英語<rp>(</rp><rt>えいご</rt><rp>)</rp></ruby>での<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>を<ruby>読<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>みにくいです。",
-				"translation": "It's hard to read the book in English.",
-				"originalPhrase": "英語での本を読みにくいです。"
+				"phrase": "あの<ruby>店<rt>みせ</rt></ruby>のラーメンはとても<ruby>有名<rt>ゆうめい</rt></ruby>らしいです。",
+				"translation": "Apparently that shop's ramen is really famous.",
+				"originalPhrase": "あの店のラーメンはとても有名らしいです。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1408",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::hearsay",
+			"grammar::conjecture"
 		],
-		"id": "1408",
-		"noteID": "grammar_1408",
+		"id": "rashii_N4",
+		"noteID": "grammar_rashii_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ようだ",
+		"meaning": "it seems; it appears (judging from evidence)",
+		"usage": "Verb-plain / i-Adj + ようだ / na-Adj + な + ようだ / Noun + の + ようだ",
+		"notes": "A somewhat formal way to state a judgment from what you observe or feel; みたいだ is the casual equivalent. The 'like, as if' use is covered at N3.",
+		"phrases": [
+			{
+				"phrase": "<ruby>誰<rt>だれ</rt></ruby>もいないようですね。",
+				"translation": "It seems nobody's here.",
+				"originalPhrase": "誰もいないようですね。"
+			},
+			{
+				"phrase": "かぜをひいたようで、<ruby>朝<rt>あさ</rt></ruby>からのどが<ruby>痛<rt>いた</rt></ruby>い。",
+				"translation": "I seem to have caught a cold; my throat has hurt since this morning.",
+				"originalPhrase": "かぜをひいたようで、朝からのどが痛い。"
+			},
+			{
+				"phrase": "<ruby>外<rt>そと</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>いようだ。みんなコートを<ruby>着<rt>き</rt></ruby>ている。",
+				"translation": "It seems cold outside. Everyone is wearing a coat.",
+				"originalPhrase": "外は寒いようだ。みんなコートを着ている。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::conjecture",
+			"grammar::appearance"
+		],
+		"id": "you-da_N4",
+		"noteID": "grammar_you-da_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜みたい",
+		"meaning": "seems like; looks like; like (casual)",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + みたい",
+		"notes": "Casual equivalent of ようだ. It attaches directly to nouns and na-adjectives (静かみたい) without な or の. Before a noun it becomes みたいな.",
+		"phrases": [
+			{
+				"phrase": "<ruby>隣<rt>となり</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>に<ruby>誰<rt>だれ</rt></ruby>か<ruby>来<rt>き</rt></ruby>たみたい。",
+				"translation": "Sounds like someone has come to the room next door.",
+				"originalPhrase": "隣の部屋に誰か来たみたい。"
+			},
+			{
+				"phrase": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>がないみたいだね。",
+				"translation": "She doesn't seem very cheerful today, does she?",
+				"originalPhrase": "今日の彼女は元気がないみたいだね。"
+			},
+			{
+				"phrase": "このケーキ、お<ruby>店<rt>みせ</rt></ruby>のケーキみたい！",
+				"translation": "This cake is just like a store-bought one!",
+				"originalPhrase": "このケーキ、お店のケーキみたい！"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::conjecture",
+			"grammar::appearance",
+			"grammar::casual"
+		],
+		"id": "mitai_N4",
+		"noteID": "grammar_mitai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜すぎる",
+		"meaning": "too; too much; excessively",
+		"usage": "Verb-stem / i-Adj stem / na-Adj + すぎる",
+		"notes": "Conjugates like a Group 2 verb (すぎた, すぎて). いい → よすぎる, and the adjective ない → なさすぎる.",
+		"phrases": [
+			{
+				"phrase": "ゆうべ<ruby>飲<rt>の</rt></ruby>みすぎて、<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>い。",
+				"translation": "I drank too much last night, and now I have a headache.",
+				"originalPhrase": "ゆうべ飲みすぎて、頭が痛い。"
+			},
+			{
+				"phrase": "この<ruby>靴<rt>くつ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>には<ruby>大<rt>おお</rt></ruby>きすぎます。",
+				"translation": "These shoes are too big for me.",
+				"originalPhrase": "この靴は私には大きすぎます。"
+			},
+			{
+				"phrase": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>簡単<rt>かんたん</rt></ruby>すぎて、つまらない。",
+				"translation": "This question is too easy, so it's boring.",
+				"originalPhrase": "この問題は簡単すぎて、つまらない。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::degree"
+		],
+		"id": "sugiru_N4",
+		"noteID": "grammar_sugiru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜方",
+		"meaning": "how to; way of doing",
+		"usage": "Verb-stem + 方",
+		"notes": "The result is a noun, so the object takes の instead of を (日本語の話し方). With する-verbs: 勉強のしかた.",
+		"phrases": [
+			{
+				"phrase": "この<ruby>機械<rt>きかい</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。",
+				"translation": "Please show me how to use this machine.",
+				"originalPhrase": "この機械の使い方を教えてください。"
+			},
+			{
+				"phrase": "この<ruby>漢字<rt>かんじ</rt></ruby>の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりません。",
+				"translation": "I don't know how to read this kanji.",
+				"originalPhrase": "この漢字の読み方が分かりません。"
+			},
+			{
+				"phrase": "<ruby>祖母<rt>そぼ</rt></ruby>においしいみそ<ruby>汁<rt>しる</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を<ruby>習<rt>なら</rt></ruby>った。",
+				"translation": "I learned how to make tasty miso soup from my grandmother.",
+				"originalPhrase": "祖母においしいみそ汁の作り方を習った。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::manner",
+			"grammar::nominalization"
+		],
+		"id": "kata_N4",
+		"noteID": "grammar_kata_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜中",
+		"meaning": "in the middle of; during (ちゅう); throughout; all over (じゅう)",
+		"usage": "Noun + 中",
+		"notes": "ちゅう marks an ongoing activity or a period (会議中, 午前中, 今週中); じゅう means 'throughout' a time or place (一日中, 世界中).",
+		"phrases": [
+			{
+				"phrase": "<ruby>父<rt>ちち</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>電話<rt>でんわ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>です。",
+				"translation": "My father is on the phone right now.",
+				"originalPhrase": "父は今、電話中です。"
+			},
+			{
+				"phrase": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っていた。",
+				"translation": "It rained all day yesterday.",
+				"originalPhrase": "昨日は一日中雨が降っていた。"
+			},
+			{
+				"phrase": "この<ruby>歌<rt>うた</rt></ruby>は<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>知<rt>し</rt></ruby>られている。",
+				"translation": "This song is known all over the world.",
+				"originalPhrase": "この歌は世界中で知られている。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::time",
+			"grammar::range"
+		],
+		"id": "chuu-juu_N4",
+		"noteID": "grammar_chuu-juu_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜つもり",
+		"meaning": "intend to; plan to",
+		"usage": "Verb-dict / Verb-nai + つもり",
+		"notes": "States a firm personal intention. 〜つもりはない means 'have no intention of'. Asking a superior 〜つもりですか can sound blunt.",
+		"phrases": [
+			{
+				"phrase": "<ruby>夏休<rt>なつやす</rt></ruby>みは<ruby>北海道<rt>ほっかいどう</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>するつもりです。",
+				"translation": "I intend to travel around Hokkaido during the summer break.",
+				"originalPhrase": "夏休みは北海道を旅行するつもりです。"
+			},
+			{
+				"phrase": "<ruby>今日<rt>きょう</rt></ruby>はお<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>まないつもりです。",
+				"translation": "I intend not to drink alcohol today.",
+				"originalPhrase": "今日はお酒を飲まないつもりです。"
+			},
+			{
+				"phrase": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>たら、どうするつもりですか。",
+				"translation": "What do you plan to do after you graduate from university?",
+				"originalPhrase": "大学を出たら、どうするつもりですか。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::intention"
+		],
+		"id": "tsumori_N4",
+		"noteID": "grammar_tsumori_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜予定",
+		"meaning": "plan to; be scheduled to",
+		"usage": "Verb-dict + 予定 / Noun + の + 予定",
+		"notes": "Refers to a fixed schedule or arrangement, often involving other people; more objective than つもり.",
+		"phrases": [
+			{
+				"phrase": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す<ruby>予定<rt>よてい</rt></ruby>です。",
+				"translation": "I'm planning to move to Osaka next month.",
+				"originalPhrase": "来月、大阪に引っ越す予定です。"
+			},
+			{
+				"phrase": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>三<rt>さん</rt></ruby><ruby>時<rt>じ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わる<ruby>予定<rt>よてい</rt></ruby>です。",
+				"translation": "The meeting is scheduled to end at three.",
+				"originalPhrase": "会議は三時に終わる予定です。"
+			},
+			{
+				"phrase": "<ruby>出発<rt>しゅっぱつ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby><ruby>八<rt>はち</rt></ruby><ruby>時<rt>じ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>です。",
+				"translation": "Departure is scheduled for eight in the morning.",
+				"originalPhrase": "出発は朝八時の予定です。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::intention",
+			"grammar::time"
+		],
+		"id": "yotei_N4",
+		"noteID": "grammar_yotei_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ことにする",
+		"meaning": "decide to",
+		"usage": "Verb-dict / Verb-nai + ことにする",
+		"notes": "A decision made by the speaker; compare 〜ことになる. 〜ことにしている (N3) means 'make it a rule to'.",
+		"phrases": [
+			{
+				"phrase": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことにした。",
+				"translation": "I decided to walk every morning for my health.",
+				"originalPhrase": "健康のために、毎朝歩くことにした。"
+			},
+			{
+				"phrase": "<ruby>高<rt>たか</rt></ruby>かったので、<ruby>買<rt>か</rt></ruby>わないことにしました。",
+				"translation": "It was expensive, so I decided not to buy it.",
+				"originalPhrase": "高かったので、買わないことにしました。"
+			},
+			{
+				"phrase": "もう<ruby>遅<rt>おそ</rt></ruby>いから、タクシーで<ruby>帰<rt>かえ</rt></ruby>ることにしよう。",
+				"translation": "It's already late, so let's take a taxi home.",
+				"originalPhrase": "もう遅いから、タクシーで帰ることにしよう。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::decision"
+		],
+		"id": "koto-ni-suru_N4",
+		"noteID": "grammar_koto-ni-suru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ことになる",
+		"meaning": "it has been decided that; it turns out that",
+		"usage": "Verb-dict / Verb-nai + ことになる",
+		"notes": "Presents a decision as made by others or by circumstances. People also use it for their own decisions to sound less assertive.",
+		"phrases": [
+			{
+				"phrase": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>から、<ruby>名古屋<rt>なごや</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くことになりました。",
+				"translation": "It's been decided that I'll work at the Nagoya store from next spring.",
+				"originalPhrase": "来年の春から、名古屋の店で働くことになりました。"
+			},
+			{
+				"phrase": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>、クラスのみんなでバーベキューをすることになった。",
+				"translation": "It's been settled that the whole class will have a barbecue this Sunday.",
+				"originalPhrase": "今度の日曜日、クラスのみんなでバーベキューをすることになった。"
+			},
+			{
+				"phrase": "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>結婚式<rt>けっこんしき</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>がスピーチをすることになりました。",
+				"translation": "It turns out I'll be giving a speech at my friend's wedding.",
+				"originalPhrase": "友達の結婚式で、私がスピーチをすることになりました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::decision",
+			"grammar::result"
+		],
+		"id": "koto-ni-naru_N4",
+		"noteID": "grammar_koto-ni-naru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ことができる",
+		"meaning": "can; be able to; be possible to",
+		"usage": "Verb-dict + ことができる",
+		"notes": "A bit more formal than the potential form. Also used for what is possible or allowed (ここでたばこを吸うことはできません).",
+		"phrases": [
+			{
+				"phrase": "この<ruby>図書館<rt>としょかん</rt></ruby>では、<ruby>本<rt>ほん</rt></ruby>を<ruby>二<rt>に</rt></ruby><ruby>週間<rt>しゅうかん</rt></ruby><ruby>借<rt>か</rt></ruby>りることができます。",
+				"translation": "At this library, you can borrow books for two weeks.",
+				"originalPhrase": "この図書館では、本を二週間借りることができます。"
+			},
+			{
+				"phrase": "<ruby>妹<rt>いもうと</rt></ruby>はピアノを<ruby>弾<rt>ひ</rt></ruby>くことができる。",
+				"translation": "My little sister can play the piano.",
+				"originalPhrase": "妹はピアノを弾くことができる。"
+			},
+			{
+				"phrase": "ここからは<ruby>富士山<rt>ふじさん</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができません。",
+				"translation": "You can't see Mt. Fuji from here.",
+				"originalPhrase": "ここからは富士山を見ることができません。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::ability",
+			"grammar::possibility"
+		],
+		"id": "koto-ga-dekiru_N4",
+		"noteID": "grammar_koto-ga-dekiru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜える / 〜られる（potential）",
+		"meaning": "can; be able to (potential form)",
+		"usage": "Verb-dict (Group 1: final u → e) + る / Verb-nai stem + られる (Group 2)",
+		"notes": "Irregular: する → できる, 来る → 来られる. The object often takes が instead of を. In casual speech Group 2 verbs often drop ら (見れる).",
+		"phrases": [
+			{
+				"phrase": "<ruby>私<rt>わたし</rt></ruby>は<ruby>漢字<rt>かんじ</rt></ruby>が<ruby>二<rt>に</rt></ruby><ruby>百<rt>ひゃく</rt></ruby>ぐらい<ruby>読<rt>よ</rt></ruby>めます。",
+				"translation": "I can read about two hundred kanji.",
+				"originalPhrase": "私は漢字が二百ぐらい読めます。"
+			},
+			{
+				"phrase": "<ruby>兄<rt>あに</rt></ruby>は<ruby>辛<rt>から</rt></ruby>い<ruby>料理<rt>りょうり</rt></ruby>が<ruby>食<rt>た</rt></ruby>べられない。",
+				"translation": "My older brother can't eat spicy food.",
+				"originalPhrase": "兄は辛い料理が食べられない。"
+			},
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>のパーティーに<ruby>来<rt>こ</rt></ruby>られますか。",
+				"translation": "Can you come to the party tomorrow?",
+				"originalPhrase": "明日のパーティーに来られますか。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::ability",
+			"grammar::conjugation"
+		],
+		"id": "eru-rareru-potential_N4",
+		"noteID": "grammar_eru-rareru-potential_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜れる / 〜られる（passive）",
+		"meaning": "be done (by someone); passive voice",
+		"usage": "Verb-nai stem + れる (Group 1) / Verb-nai stem + られる (Group 2)",
+		"notes": "Irregular: する → される, 来る → 来られる. The doer is marked with に. Often shows that the subject was troubled by someone's action (雨に降られた).",
+		"phrases": [
+			{
+				"phrase": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>作文<rt>さくぶん</rt></ruby>をほめられました。",
+				"translation": "My essay was praised by my teacher.",
+				"originalPhrase": "先生に作文をほめられました。"
+			},
+			{
+				"phrase": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>足<rt>あし</rt></ruby>を<ruby>踏<rt>ふ</rt></ruby>まれた。",
+				"translation": "Someone stepped on my foot on the train.",
+				"originalPhrase": "電車の中で足を踏まれた。"
+			},
+			{
+				"phrase": "この<ruby>寺<rt>てら</rt></ruby>は<ruby>六百<rt>ろっぴゃく</rt></ruby><ruby>年<rt>ねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられました。",
+				"translation": "This temple was built six hundred years ago.",
+				"originalPhrase": "この寺は六百年前に建てられました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::voice",
+			"grammar::conjugation"
+		],
+		"id": "reru-rareru-passive_N4",
+		"noteID": "grammar_reru-rareru-passive_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜せる / 〜させる",
+		"meaning": "make someone do; let someone do (causative)",
+		"usage": "Verb-nai stem + せる (Group 1) / Verb-nai stem + させる (Group 2)",
+		"notes": "Irregular: する → させる, 来る → 来させる. With intransitive verbs the person takes を; with transitive verbs, に. Context decides 'make' or 'let'.",
+		"phrases": [
+			{
+				"phrase": "<ruby>母<rt>はは</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby><ruby>弟<rt>おとうと</rt></ruby>に<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べさせる。",
+				"translation": "My mother makes my little brother eat vegetables every day.",
+				"originalPhrase": "母は毎日弟に野菜を食べさせる。"
+			},
+			{
+				"phrase": "コーチは<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>選手<rt>せんしゅ</rt></ruby>たちを<ruby>走<rt>はし</rt></ruby>らせた。",
+				"translation": "The coach made the players run every day.",
+				"originalPhrase": "コーチは毎日、選手たちを走らせた。"
+			},
+			{
+				"phrase": "<ruby>息子<rt>むすこ</rt></ruby>が<ruby>行<rt>い</rt></ruby>きたいと<ruby>言<rt>い</rt></ruby>ったので、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>かせました。",
+				"translation": "My son said he wanted to go, so I let him travel on his own.",
+				"originalPhrase": "息子が行きたいと言ったので、一人で旅行に行かせました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::voice",
+			"grammar::conjugation"
+		],
+		"id": "seru-saseru_N4",
+		"noteID": "grammar_seru-saseru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜せられる / 〜させられる",
+		"meaning": "be made to do (against one's will)",
+		"usage": "Verb-nai stem + せられる (Group 1; short form される) / Verb-nai stem + させられる (Group 2)",
+		"notes": "Irregular: する → させられる, 来る → 来させられる. The short Group 1 form (待たされる) is common in speech, but not with verbs ending in す (話させられる).",
+		"phrases": [
+			{
+				"phrase": "<ruby>子<rt>こ</rt></ruby>どものころ、<ruby>母<rt>はは</rt></ruby>に<ruby>毎日<rt>まいにち</rt></ruby>ピアノを<ruby>練習<rt>れんしゅう</rt></ruby>させられた。",
+				"translation": "When I was a child, my mother made me practice the piano every day.",
+				"originalPhrase": "子どものころ、母に毎日ピアノを練習させられた。"
+			},
+			{
+				"phrase": "<ruby>駅<rt>えき</rt></ruby>で<ruby>三十分<rt>さんじゅっぷん</rt></ruby>も<ruby>待<rt>ま</rt></ruby>たされました。",
+				"translation": "I was kept waiting at the station for a whole thirty minutes.",
+				"originalPhrase": "駅で三十分も待たされました。"
+			},
+			{
+				"phrase": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>で<ruby>歌<rt>うた</rt></ruby>を<ruby>歌<rt>うた</rt></ruby>わされた。",
+				"translation": "I was made to sing at the company drinking party.",
+				"originalPhrase": "会社の飲み会で歌を歌わされた。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::voice",
+			"grammar::conjugation"
+		],
+		"id": "serareru-saserareru_N4",
+		"noteID": "grammar_serareru-saserareru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜おう / 〜よう",
+		"meaning": "let's (casual); I'll (volitional form)",
+		"usage": "Verb-dict (Group 1: final u → o) + う / Verb-stem + よう (Group 2)",
+		"notes": "Irregular: する → しよう, 来る → 来よう. The plain equivalent of 〜ましょう.",
+		"phrases": [
+			{
+				"phrase": "<ruby>疲<rt>つか</rt></ruby>れたね。<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>もう。",
+				"translation": "That was tiring, huh? Let's take a short break.",
+				"originalPhrase": "疲れたね。少し休もう。"
+			},
+			{
+				"phrase": "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ようよ。",
+				"translation": "Let's watch a movie together this weekend.",
+				"originalPhrase": "週末、一緒に映画を見ようよ。"
+			},
+			{
+				"phrase": "よし、<ruby>今日<rt>きょう</rt></ruby>から<ruby>毎日<rt>まいにち</rt></ruby><ruby>日記<rt>にっき</rt></ruby>を<ruby>書<rt>か</rt></ruby>こう。",
+				"translation": "Right, starting today I'll write in my diary every day.",
+				"originalPhrase": "よし、今日から毎日日記を書こう。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::conjugation",
+			"grammar::invitation",
+			"grammar::intention"
+		],
+		"id": "ou-you_N4",
+		"noteID": "grammar_ou-you_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜(よ)うと思う",
+		"meaning": "be thinking of doing; plan to",
+		"usage": "Verb-volitional + と思う",
+		"notes": "〜と思う often reports a decision made just now; 〜と思っている shows a plan held for some time. Softer than つもり.",
+		"phrases": [
+			{
+				"phrase": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうと<ruby>思<rt>おも</rt></ruby>っています。",
+				"translation": "I'm thinking of going to the beach this summer.",
+				"originalPhrase": "今年の夏は海に行こうと思っています。"
+			},
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きて、<ruby>公園<rt>こうえん</rt></ruby>を<ruby>走<rt>はし</rt></ruby>ろうと<ruby>思<rt>おも</rt></ruby>う。",
+				"translation": "I think I'll get up early tomorrow and go for a run in the park.",
+				"originalPhrase": "明日は早く起きて、公園を走ろうと思う。"
+			},
+			{
+				"phrase": "<ruby>新<rt>あたら</rt></ruby>しいパソコンを<ruby>買<rt>か</rt></ruby>おうと<ruby>思<rt>おも</rt></ruby>ったけど、やめました。",
+				"translation": "I was going to buy a new computer, but I decided against it.",
+				"originalPhrase": "新しいパソコンを買おうと思ったけど、やめました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::intention"
+		],
+		"id": "you-to-omou_N4",
+		"noteID": "grammar_you-to-omou_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜え / 〜ろ",
+		"meaning": "do it! (imperative form; blunt command)",
+		"usage": "Verb-dict (Group 1: final u → e) / Verb-stem + ろ (Group 2)",
+		"notes": "Irregular: する → しろ, 来る → 来い, くれる → くれ. Very blunt; heard mainly from men, on signs, in emergencies and in cheering (がんばれ).",
+		"phrases": [
+			{
+				"phrase": "<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きろ！<ruby>遅刻<rt>ちこく</rt></ruby>するぞ。",
+				"translation": "Get up already! You'll be late.",
+				"originalPhrase": "早く起きろ！遅刻するぞ。"
+			},
+			{
+				"phrase": "<ruby>危<rt>あぶ</rt></ruby>ない！<ruby>止<rt>と</rt></ruby>まれ！",
+				"translation": "Look out! Stop!",
+				"originalPhrase": "危ない！止まれ！"
+			},
+			{
+				"phrase": "がんばれ！あと<ruby>少<rt>すこ</rt></ruby>しだ！",
+				"translation": "Go for it! Just a little more!",
+				"originalPhrase": "がんばれ！あと少しだ！"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::command",
+			"grammar::conjugation"
+		],
+		"id": "e-ro_N4",
+		"noteID": "grammar_e-ro_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜な（prohibition）",
+		"meaning": "don't! (strong prohibition)",
+		"usage": "Verb-dict + な",
+		"notes": "Very strong and blunt. Do not confuse it with the sentence-ending な that expresses feeling (いいな).",
+		"phrases": [
+			{
+				"phrase": "<ruby>危<rt>あぶ</rt></ruby>ないから、この<ruby>川<rt>かわ</rt></ruby>では<ruby>泳<rt>およ</rt></ruby>ぐな。",
+				"translation": "It's dangerous, so don't swim in this river.",
+				"originalPhrase": "危ないから、この川では泳ぐな。"
+			},
+			{
+				"phrase": "もう<ruby>泣<rt>な</rt></ruby>くな。<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ。",
+				"translation": "Don't cry anymore. It's all right.",
+				"originalPhrase": "もう泣くな。大丈夫だよ。"
+			},
+			{
+				"phrase": "<ruby>壁<rt>かべ</rt></ruby>に「ここにごみを<ruby>捨<rt>す</rt></ruby>てるな」と<ruby>書<rt>か</rt></ruby>いてある。",
+				"translation": "It says \"Don't dump garbage here\" on the wall.",
+				"originalPhrase": "壁に「ここにごみを捨てるな」と書いてある。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::prohibition",
+			"grammar::command"
+		],
+		"id": "na-prohibition_N4",
+		"noteID": "grammar_na-prohibition_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜なさい",
+		"meaning": "do (instruction from a parent, teacher, etc.)",
+		"usage": "Verb-stem + なさい",
+		"notes": "Softer than the imperative form but still a firm instruction; used by parents, teachers and in exam directions, never toward superiors.",
+		"phrases": [
+			{
+				"phrase": "もう<ruby>九<rt>く</rt></ruby><ruby>時<rt>じ</rt></ruby>よ。<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>なさい。",
+				"translation": "It's already nine. Go to bed now.",
+				"originalPhrase": "もう九時よ。早く寝なさい。"
+			},
+			{
+				"phrase": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>文<rt>ぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えなさい。",
+				"translation": "Read the following passage and answer the questions.",
+				"originalPhrase": "次の文を読んで、質問に答えなさい。"
+			},
+			{
+				"phrase": "ご<ruby>飯<rt>はん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>いなさい。",
+				"translation": "Wash your hands before eating.",
+				"originalPhrase": "ご飯の前に手を洗いなさい。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::command"
+		],
+		"id": "nasai_N4",
+		"noteID": "grammar_nasai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ば",
+		"meaning": "if",
+		"usage": "Verb-ba / i-Adj stem + ければ / na-Adj + なら / Noun + なら",
+		"notes": "Focuses on the condition needed for a result. When the main clause is a request or invitation, たら is usually more natural unless the ば-clause is a state (ある, いる, adjectives).",
+		"phrases": [
+			{
+				"phrase": "この<ruby>道<rt>みち</rt></ruby>をまっすぐ<ruby>行<rt>い</rt></ruby>けば、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きます。",
+				"translation": "If you go straight along this road, you'll reach the station.",
+				"originalPhrase": "この道をまっすぐ行けば、駅に着きます。"
+			},
+			{
+				"phrase": "<ruby>安<rt>やす</rt></ruby>ければ、<ruby>買<rt>か</rt></ruby>いたいです。",
+				"translation": "If it's cheap, I'd like to buy it.",
+				"originalPhrase": "安ければ、買いたいです。"
+			},
+			{
+				"phrase": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、いつでも<ruby>聞<rt>き</rt></ruby>いてください。",
+				"translation": "If there's anything you don't understand, feel free to ask anytime.",
+				"originalPhrase": "分からないことがあれば、いつでも聞いてください。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::condition"
+		],
+		"id": "ba_N4",
+		"noteID": "grammar_ba_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜たら",
+		"meaning": "if; when; after",
+		"usage": "Verb-ta + ら / i-Adj stem + かったら / na-Adj + だったら / Noun + だったら",
+		"notes": "The most versatile conditional and very common in speech. With events certain to happen it means 'when/after'.",
+		"phrases": [
+			{
+				"phrase": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたら、<ruby>電話<rt>でんわ</rt></ruby>してください。",
+				"translation": "Please call me when you get to the station.",
+				"originalPhrase": "駅に着いたら、電話してください。"
+			},
+			{
+				"phrase": "もし<ruby>明日<rt>あした</rt></ruby><ruby>雨<rt>あめ</rt></ruby>だったら、<ruby>家<rt>いえ</rt></ruby>で<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>よう。",
+				"translation": "If it rains tomorrow, let's watch a movie at home.",
+				"originalPhrase": "もし明日雨だったら、家で映画を見よう。"
+			},
+			{
+				"phrase": "<ruby>暑<rt>あつ</rt></ruby>かったら、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けてもいいですよ。",
+				"translation": "If you're hot, feel free to open the window.",
+				"originalPhrase": "暑かったら、窓を開けてもいいですよ。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::condition",
+			"grammar::time"
+		],
+		"id": "tara_N4",
+		"noteID": "grammar_tara_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜なら",
+		"meaning": "if (it's the case that); if you're talking about",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + なら",
+		"notes": "Takes up what the listener said or a situation assumed to be true, then gives advice or an opinion. Unlike たら, the main action can come before the なら-clause.",
+		"phrases": [
+			{
+				"phrase": "<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くなら、<ruby>秋<rt>あき</rt></ruby>がいいですよ。",
+				"translation": "If you're going to Kyoto, autumn is a good time.",
+				"originalPhrase": "京都へ行くなら、秋がいいですよ。"
+			},
+			{
+				"phrase": "パソコンのことなら、<ruby>兄<rt>あに</rt></ruby>に<ruby>聞<rt>き</rt></ruby>くといいよ。",
+				"translation": "If it's about computers, you should ask my older brother.",
+				"originalPhrase": "パソコンのことなら、兄に聞くといいよ。"
+			},
+			{
+				"phrase": "そんなに<ruby>眠<rt>ねむ</rt></ruby>いなら、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>たら？",
+				"translation": "If you're that sleepy, why not go to bed early today?",
+				"originalPhrase": "そんなに眠いなら、今日は早く寝たら？"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::condition",
+			"grammar::topic"
+		],
+		"id": "nara_N4",
+		"noteID": "grammar_nara_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜と（conditional）",
+		"meaning": "when; if; whenever (natural or automatic result)",
+		"usage": "Verb-dict / Verb-nai / i-Adj + と / na-Adj + だ + と / Noun + だ + と",
+		"notes": "For natural results, how machines work, directions and habits. The main clause cannot be a request, wish or invitation.",
+		"phrases": [
+			{
+				"phrase": "このボタンを<ruby>押<rt>お</rt></ruby>すと、お<ruby>茶<rt>ちゃ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ます。",
+				"translation": "When you press this button, tea comes out.",
+				"originalPhrase": "このボタンを押すと、お茶が出ます。"
+			},
+			{
+				"phrase": "<ruby>春<rt>はる</rt></ruby>になると、<ruby>桜<rt>さくら</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>きます。",
+				"translation": "When spring comes, the cherry blossoms bloom.",
+				"originalPhrase": "春になると、桜が咲きます。"
+			},
+			{
+				"phrase": "この<ruby>道<rt>みち</rt></ruby>を<ruby>右<rt>みぎ</rt></ruby>に<ruby>曲<rt>ま</rt></ruby>がると、<ruby>左<rt>ひだり</rt></ruby>に<ruby>郵便<rt>ゆうびん</rt></ruby><ruby>局<rt>きょく</rt></ruby>があります。",
+				"translation": "If you turn right on this road, there's a post office on the left.",
+				"originalPhrase": "この道を右に曲がると、左に郵便局があります。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::condition"
+		],
+		"id": "to_N4",
+		"noteID": "grammar_to_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ても / 〜でも",
+		"meaning": "even if; even though",
+		"usage": "Verb-te + も / i-Adj-ku + ても / na-Adj + でも / Noun + でも",
+		"notes": "With question words or いくら it means 'no matter ...' (何を食べても, いくら待っても).",
+		"phrases": [
+			{
+				"phrase": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても、<ruby>試合<rt>しあい</rt></ruby>はあります。",
+				"translation": "Even if it rains, the game will go ahead.",
+				"originalPhrase": "雨が降っても、試合はあります。"
+			},
+			{
+				"phrase": "いくら<ruby>練習<rt>れんしゅう</rt></ruby>しても、なかなか<ruby>上手<rt>じょうず</rt></ruby>になりません。",
+				"translation": "No matter how much I practice, I just don't get any better.",
+				"originalPhrase": "いくら練習しても、なかなか上手になりません。"
+			},
+			{
+				"phrase": "<ruby>日曜日<rt>にちようび</rt></ruby>でも、この<ruby>店<rt>みせ</rt></ruby>は<ruby>開<rt>あ</rt></ruby>いています。",
+				"translation": "This shop is open even on Sundays.",
+				"originalPhrase": "日曜日でも、この店は開いています。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::concession",
+			"grammar::condition"
+		],
+		"id": "te-mo-de-mo_N4",
+		"noteID": "grammar_te-mo-de-mo_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜のに（although）",
+		"meaning": "although; even though (with surprise or dissatisfaction)",
+		"usage": "Verb-plain / i-Adj + のに / na-Adj + な + のに / Noun + な + のに",
+		"notes": "Carries surprise, disappointment or complaint. The main clause cannot be a request or intention; use けど or ても there.",
+		"phrases": [
+			{
+				"phrase": "<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>したのに、<ruby>試験<rt>しけん</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちてしまった。",
+				"translation": "Even though I studied really hard, I failed the exam.",
+				"originalPhrase": "一生懸命勉強したのに、試験に落ちてしまった。"
+			},
+			{
+				"phrase": "<ruby>日曜日<rt>にちようび</rt></ruby>なのに、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>かなければならない。",
+				"translation": "Even though it's Sunday, I have to go to work.",
+				"originalPhrase": "日曜日なのに、会社に行かなければならない。"
+			},
+			{
+				"phrase": "<ruby>約束<rt>やくそく</rt></ruby>したのに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった。",
+				"translation": "He didn't come, even though he promised.",
+				"originalPhrase": "約束したのに、彼は来なかった。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::concession",
+			"grammar::criticism"
+		],
+		"id": "noni-although_N4",
+		"noteID": "grammar_noni-although_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜のに（purpose）",
+		"meaning": "for; in order to (with use, time or cost)",
+		"usage": "Verb-dict + のに / Noun + に",
+		"notes": "Usually followed by words like 使う, いい, 便利, 必要 or かかる. With a noun, just に is used (旅行に便利).",
+		"phrases": [
+			{
+				"phrase": "このかばんは<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くのに<ruby>便利<rt>べんり</rt></ruby>です。",
+				"translation": "This bag is handy for traveling.",
+				"originalPhrase": "このかばんは旅行に行くのに便利です。"
+			},
+			{
+				"phrase": "<ruby>家<rt>いえ</rt></ruby>から<ruby>駅<rt>えき</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>くのに<ruby>二十分<rt>にじゅっぷん</rt></ruby>かかります。",
+				"translation": "It takes twenty minutes to walk from my house to the station.",
+				"originalPhrase": "家から駅まで歩くのに二十分かかります。"
+			},
+			{
+				"phrase": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しするのに<ruby>十<rt>じゅう</rt></ruby><ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby>ぐらいかかった。",
+				"translation": "It cost about 100,000 yen to move.",
+				"originalPhrase": "引っ越しするのに十万円ぐらいかかった。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::purpose"
+		],
+		"id": "noni-purpose_N4",
+		"noteID": "grammar_noni-purpose_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ので",
+		"meaning": "because; since",
+		"usage": "Verb-plain / i-Adj + ので / na-Adj + な + ので / Noun + な + ので",
+		"notes": "Sounds softer and more objective than から, so it is preferred when giving reasons politely or apologizing.",
+		"phrases": [
+			{
+				"phrase": "<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>ります。",
+				"translation": "I have a headache, so I'm going home early today.",
+				"originalPhrase": "頭が痛いので、今日は早く帰ります。"
+			},
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>はテストなので、<ruby>今夜<rt>こんや</rt></ruby>は<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+				"translation": "I have a test tomorrow, so I'm studying tonight.",
+				"originalPhrase": "明日はテストなので、今夜は勉強します。"
+			},
+			{
+				"phrase": "<ruby>道<rt>みち</rt></ruby>がこんでいたので、<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れました。",
+				"translation": "The roads were crowded, so I was a little late.",
+				"originalPhrase": "道がこんでいたので、少し遅れました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::reason"
+		],
+		"id": "node_N4",
+		"noteID": "grammar_node_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜て（reason）",
+		"meaning": "because; so (cause of a feeling or state)",
+		"usage": "Verb-te / i-Adj stem + くて / na-Adj + で / Noun + で",
+		"notes": "The second part is usually a feeling, a potential form or a result, not a request or intention (use から or ので for those). Negative: 〜なくて (会えなくて寂しい).",
+		"phrases": [
+			{
+				"phrase": "ニュースを<ruby>聞<rt>き</rt></ruby>いて、びっくりしました。",
+				"translation": "I was surprised to hear the news.",
+				"originalPhrase": "ニュースを聞いて、びっくりしました。"
+			},
+			{
+				"phrase": "このスープは<ruby>熱<rt>あつ</rt></ruby>くて、<ruby>飲<rt>の</rt></ruby>めません。",
+				"translation": "This soup is too hot to drink.",
+				"originalPhrase": "このスープは熱くて、飲めません。"
+			},
+			{
+				"phrase": "かぜで<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みました。",
+				"translation": "I stayed home from school with a cold.",
+				"originalPhrase": "かぜで学校を休みました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::reason"
+		],
+		"id": "te-reason_N4",
+		"noteID": "grammar_te-reason_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜し",
+		"meaning": "and what's more; and besides (listing reasons)",
+		"usage": "Verb-plain / i-Adj + し / na-Adj + だ + し / Noun + だ + し",
+		"notes": "Lists several reasons or points. A single し hints that there are other reasons too.",
+		"phrases": [
+			{
+				"phrase": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>広<rt>ひろ</rt></ruby>いし、<ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いし、とても<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>っています。",
+				"translation": "This apartment is spacious and close to the station, so I really like it.",
+				"originalPhrase": "この部屋は広いし、駅から近いし、とても気に入っています。"
+			},
+			{
+				"phrase": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>だし、<ruby>疲<rt>つか</rt></ruby>れているし、どこにも<ruby>行<rt>い</rt></ruby>きたくない。",
+				"translation": "It's raining and I'm tired, so I don't want to go anywhere today.",
+				"originalPhrase": "今日は雨だし、疲れているし、どこにも行きたくない。"
+			},
+			{
+				"phrase": "もう<ruby>遅<rt>おそ</rt></ruby>いし、そろそろ<ruby>帰<rt>かえ</rt></ruby>ろうか。",
+				"translation": "It's getting late, so shall we head home?",
+				"originalPhrase": "もう遅いし、そろそろ帰ろうか。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::reason",
+			"grammar::addition"
+		],
+		"id": "shi_N4",
+		"noteID": "grammar_shi_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜けど / 〜けれども",
+		"meaning": "but; although; (soft lead-in)",
+		"usage": "Sentence + けど / けれども",
+		"notes": "More conversational than が; けれども is a little more formal than けど. Often used as a soft lead-in before a question or request.",
+		"phrases": [
+			{
+				"phrase": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いけど、おいしい。",
+				"translation": "This place is expensive, but the food is good.",
+				"originalPhrase": "この店は高いけど、おいしい。"
+			},
+			{
+				"phrase": "すみません、<ruby>駅<rt>えき</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたいんですけど、どう<ruby>行<rt>い</rt></ruby>けばいいですか。",
+				"translation": "Excuse me, I'd like to get to the station. How do I get there?",
+				"originalPhrase": "すみません、駅に行きたいんですけど、どう行けばいいですか。"
+			},
+			{
+				"phrase": "<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も<ruby>電話<rt>でんわ</rt></ruby>したけれども、<ruby>誰<rt>だれ</rt></ruby>も<ruby>出<rt>で</rt></ruby>なかった。",
+				"translation": "I called several times, but nobody answered.",
+				"originalPhrase": "何度も電話したけれども、誰も出なかった。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::contrast",
+			"grammar::casual"
+		],
+		"id": "kedo-keredomo_N4",
+		"noteID": "grammar_kedo-keredomo_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ために",
+		"meaning": "in order to; for (the sake of); because of",
+		"usage": "Verb-dict / Verb-ta / Noun + の + ために",
+		"notes": "For purpose, the verb must be something the subject can control (compare 〜ように). The 'because of' use sounds fairly formal.",
+		"phrases": [
+			{
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るために、<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しています。",
+				"translation": "I study every day in order to get into a Japanese university.",
+				"originalPhrase": "日本の大学に入るために、毎日勉強しています。"
+			},
+			{
+				"phrase": "<ruby>家族<rt>かぞく</rt></ruby>のために、<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>働<rt>はたら</rt></ruby>いている。",
+				"translation": "I work hard for my family.",
+				"originalPhrase": "家族のために、一生懸命働いている。"
+			},
+			{
+				"phrase": "<ruby>大雪<rt>おおゆき</rt></ruby>のために、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まりました。",
+				"translation": "The trains stopped because of the heavy snow.",
+				"originalPhrase": "大雪のために、電車が止まりました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::purpose",
+			"grammar::reason"
+		],
+		"id": "tame-ni_N4",
+		"noteID": "grammar_tame-ni_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ように（purpose）",
+		"meaning": "so that; in order that",
+		"usage": "Verb-dict / Verb-nai + ように",
+		"notes": "Used with verbs the subject can't directly control: potential forms, 分かる, 見える, negatives. For deliberate actions use ために.",
+		"phrases": [
+			{
+				"phrase": "<ruby>後<rt>うし</rt></ruby>ろの<ruby>人<rt>ひと</rt></ruby>にも<ruby>聞<rt>き</rt></ruby>こえるように、<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>してください。",
+				"translation": "Please speak loudly so that the people in the back can hear too.",
+				"originalPhrase": "後ろの人にも聞こえるように、大きな声で話してください。"
+			},
+			{
+				"phrase": "<ruby>忘<rt>わす</rt></ruby>れないように、<ruby>手<rt>て</rt></ruby>にメモを<ruby>書<rt>か</rt></ruby>いた。",
+				"translation": "I wrote a note on my hand so I wouldn't forget.",
+				"originalPhrase": "忘れないように、手にメモを書いた。"
+			},
+			{
+				"phrase": "かぜをひかないように、<ruby>暖<rt>あたた</rt></ruby>かくして<ruby>寝<rt>ね</rt></ruby>てください。",
+				"translation": "Keep warm when you sleep so you don't catch a cold.",
+				"originalPhrase": "かぜをひかないように、暖かくして寝てください。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::purpose"
+		],
+		"id": "you-ni_N4",
+		"noteID": "grammar_you-ni_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ようにする",
+		"meaning": "try to; make sure to; make a habit of",
+		"usage": "Verb-dict / Verb-nai + ようにする",
+		"notes": "〜ようにしている describes a habit you keep up. Compare 〜ようになる, a change that comes about.",
+		"phrases": [
+			{
+				"phrase": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるようにしています。",
+				"translation": "I make a point of eating vegetables every day.",
+				"originalPhrase": "毎日野菜を食べるようにしています。"
+			},
+			{
+				"phrase": "これからは<ruby>遅刻<rt>ちこく</rt></ruby>しないようにします。",
+				"translation": "From now on, I'll make sure not to be late.",
+				"originalPhrase": "これからは遅刻しないようにします。"
+			},
+			{
+				"phrase": "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>にスマホを<ruby>見<rt>み</rt></ruby>ないようにしている。",
+				"translation": "I try not to look at my phone before bed.",
+				"originalPhrase": "寝る前にスマホを見ないようにしている。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::attempt",
+			"grammar::intention"
+		],
+		"id": "you-ni-suru_N4",
+		"noteID": "grammar_you-ni-suru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ようになる",
+		"meaning": "come to; reach the point where (change in ability or habit)",
+		"usage": "Verb-dict / Verb-nai + ようになる",
+		"notes": "Often used with potential verbs. For 'no longer', 〜なくなる is usually more natural than 〜ないようになる.",
+		"phrases": [
+			{
+				"phrase": "<ruby>練習<rt>れんしゅう</rt></ruby>して、<ruby>自転車<rt>じてんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>れるようになりました。",
+				"translation": "After practicing, I became able to ride a bike.",
+				"originalPhrase": "練習して、自転車に乗れるようになりました。"
+			},
+			{
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てから、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるようになった。",
+				"translation": "Since coming to Japan, I've started eating breakfast.",
+				"originalPhrase": "日本に来てから、朝ご飯を食べるようになった。"
+			},
+			{
+				"phrase": "<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>話<rt>はな</rt></ruby>せるようになってきた。",
+				"translation": "Our baby is gradually learning to talk.",
+				"originalPhrase": "赤ちゃんが少しずつ話せるようになってきた。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::change",
+			"grammar::ability"
+		],
+		"id": "you-ni-naru_N4",
+		"noteID": "grammar_you-ni-naru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜てほしい",
+		"meaning": "want someone to do",
+		"usage": "Verb-te + ほしい / Verb-nai + で + ほしい",
+		"notes": "The person you want to act is marked with に. Said to a superior it can sound demanding; 〜ていただきたいです is more polite.",
+		"phrases": [
+			{
+				"phrase": "もう<ruby>少<rt>すこ</rt></ruby>しゆっくり<ruby>話<rt>はな</rt></ruby>してほしいです。",
+				"translation": "I'd like you to speak a little more slowly.",
+				"originalPhrase": "もう少しゆっくり話してほしいです。"
+			},
+			{
+				"phrase": "この<ruby>話<rt>はなし</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>にも<ruby>言<rt>い</rt></ruby>わないでほしい。",
+				"translation": "I don't want you to tell anyone about this.",
+				"originalPhrase": "この話は誰にも言わないでほしい。"
+			},
+			{
+				"phrase": "<ruby>早<rt>はや</rt></ruby>く<ruby>春<rt>はる</rt></ruby>が<ruby>来<rt>き</rt></ruby>てほしいなあ。",
+				"translation": "I wish spring would hurry up and come.",
+				"originalPhrase": "早く春が来てほしいなあ。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::desire",
+			"grammar::request"
+		],
+		"id": "te-hoshii_N4",
+		"noteID": "grammar_te-hoshii_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜たがる",
+		"meaning": "(someone else) wants to",
+		"usage": "Verb-stem + たがる",
+		"notes": "Used for other people, since you can't directly know their wishes. Current wishes are usually expressed with 〜たがっている.",
+		"phrases": [
+			{
+				"phrase": "<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>外<rt>そと</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>びたがっている。",
+				"translation": "The children want to play outside.",
+				"originalPhrase": "子どもたちは外で遊びたがっている。"
+			},
+			{
+				"phrase": "<ruby>弟<rt>おとうと</rt></ruby>はいつも<ruby>私<rt>わたし</rt></ruby>のゲームをやりたがる。",
+				"translation": "My little brother always wants to play my games.",
+				"originalPhrase": "弟はいつも私のゲームをやりたがる。"
+			},
+			{
+				"phrase": "<ruby>犬<rt>いぬ</rt></ruby>が<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたがっています。",
+				"translation": "The dog wants to go for a walk.",
+				"originalPhrase": "犬が散歩に行きたがっています。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::desire"
+		],
+		"id": "tagaru_N4",
+		"noteID": "grammar_tagaru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜がる",
+		"meaning": "(someone else) feels; shows signs of feeling",
+		"usage": "i-Adj stem / na-Adj + がる",
+		"notes": "Turns feeling adjectives (怖い, 寂しい, ほしい) into verbs describing how others seem to feel. The object of the feeling takes を.",
+		"phrases": [
+			{
+				"phrase": "<ruby>妹<rt>いもうと</rt></ruby>は<ruby>暗<rt>くら</rt></ruby>い<ruby>所<rt>ところ</rt></ruby>を<ruby>怖<rt>こわ</rt></ruby>がる。",
+				"translation": "My little sister is scared of dark places.",
+				"originalPhrase": "妹は暗い所を怖がる。"
+			},
+			{
+				"phrase": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>孫<rt>まご</rt></ruby>に<ruby>会<rt>あ</rt></ruby>えなくて<ruby>寂<rt>さび</rt></ruby>しがっている。",
+				"translation": "My grandmother is lonely because she can't see her grandchildren.",
+				"originalPhrase": "祖母は孫に会えなくて寂しがっている。"
+			},
+			{
+				"phrase": "<ruby>息子<rt>むすこ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>自転車<rt>じてんしゃ</rt></ruby>をほしがっている。",
+				"translation": "My son wants a new bicycle.",
+				"originalPhrase": "息子は新しい自転車をほしがっている。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::emotion",
+			"grammar::appearance"
+		],
+		"id": "garu_N4",
+		"noteID": "grammar_garu_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜かもしれない",
+		"meaning": "might; may; possibly",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + かもしれない",
+		"notes": "About 50% certainty or less. In casual speech it is often shortened to かも.",
+		"phrases": [
+			{
+				"phrase": "<ruby>午後<rt>ごご</rt></ruby>から<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るかもしれません。",
+				"translation": "It might rain in the afternoon.",
+				"originalPhrase": "午後から雨が降るかもしれません。"
+			},
+			{
+				"phrase": "かぎがない。<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>落<rt>お</rt></ruby>としたかもしれない。",
+				"translation": "My keys are gone. I might have dropped them on the train.",
+				"originalPhrase": "かぎがない。電車の中で落としたかもしれない。"
+			},
+			{
+				"phrase": "その<ruby>話<rt>はなし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>かもしれない。",
+				"translation": "That story might be true.",
+				"originalPhrase": "その話は本当かもしれない。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::possibility",
+			"grammar::conjecture"
+		],
+		"id": "kamo-shirenai_N4",
+		"noteID": "grammar_kamo-shirenai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜だろう",
+		"meaning": "probably; I suppose (plain form of でしょう)",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + だろう",
+		"notes": "Common in writing and in men's casual speech; でしょう is the polite form. Often used with たぶん or きっと, or as 〜だろうと思う.",
+		"phrases": [
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>はたぶん<ruby>晴<rt>は</rt></ruby>れるだろう。",
+				"translation": "It will probably be sunny tomorrow.",
+				"originalPhrase": "明日はたぶん晴れるだろう。"
+			},
+			{
+				"phrase": "<ruby>彼女<rt>かのじょ</rt></ruby>はもう<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いただろう。",
+				"translation": "She has probably gotten home by now.",
+				"originalPhrase": "彼女はもう家に着いただろう。"
+			},
+			{
+				"phrase": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>子<rt>こ</rt></ruby>どもには<ruby>難<rt>むずか</rt></ruby>しいだろうと<ruby>思<rt>おも</rt></ruby>います。",
+				"translation": "I think this problem is probably too hard for children.",
+				"originalPhrase": "この問題は子どもには難しいだろうと思います。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::conjecture"
+		],
+		"id": "darou_N4",
+		"noteID": "grammar_darou_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜はずだ",
+		"meaning": "should be; is expected to (based on reasoning)",
+		"usage": "Verb-plain / i-Adj + はずだ / na-Adj + な + はずだ / Noun + の + はずだ",
+		"notes": "A confident expectation based on facts or logic, not a guess. It does not mean 'should' as a duty.",
+		"phrases": [
+			{
+				"phrase": "<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>明日<rt>あした</rt></ruby><ruby>届<rt>とど</rt></ruby>くはずです。",
+				"translation": "The package should arrive tomorrow.",
+				"originalPhrase": "荷物は明日届くはずです。"
+			},
+			{
+				"phrase": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>十<rt>じゅう</rt></ruby><ruby>年<rt>ねん</rt></ruby>もアメリカに<ruby>住<rt>す</rt></ruby>んでいたから、<ruby>英語<rt>えいご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>なはずだ。",
+				"translation": "He lived in America for ten years, so his English should be good.",
+				"originalPhrase": "彼は十年もアメリカに住んでいたから、英語が上手なはずだ。"
+			},
+			{
+				"phrase": "おかしいな。かぎはここに<ruby>置<rt>お</rt></ruby>いたはずなのに。",
+				"translation": "That's strange. I'm sure I put the keys here.",
+				"originalPhrase": "おかしいな。かぎはここに置いたはずなのに。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::conjecture"
+		],
+		"id": "hazu-da_N4",
+		"noteID": "grammar_hazu-da_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜はずがない",
+		"meaning": "can't be; there's no way that",
+		"usage": "Verb-plain / i-Adj + はずがない / na-Adj + な + はずがない / Noun + の + はずがない",
+		"notes": "Strong denial based on reasoning. 〜ないはずだ ('should not be') is a milder expectation.",
+		"phrases": [
+			{
+				"phrase": "あんなにまじめな<ruby>人<rt>ひと</rt></ruby>がうそをつくはずがない。",
+				"translation": "There's no way someone that earnest would lie.",
+				"originalPhrase": "あんなにまじめな人がうそをつくはずがない。"
+			},
+			{
+				"phrase": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>だから、<ruby>銀行<rt>ぎんこう</rt></ruby>が<ruby>開<rt>あ</rt></ruby>いているはずがない。",
+				"translation": "It's Sunday, so the bank can't be open.",
+				"originalPhrase": "今日は日曜日だから、銀行が開いているはずがない。"
+			},
+			{
+				"phrase": "かぎはちゃんとかけたから、ドアが<ruby>開<rt>あ</rt></ruby>いているはずがない。",
+				"translation": "I definitely locked it, so there's no way the door is open.",
+				"originalPhrase": "かぎはちゃんとかけたから、ドアが開いているはずがない。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::conjecture",
+			"grammar::negation"
+		],
+		"id": "hazu-ga-nai_N4",
+		"noteID": "grammar_hazu-ga-nai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜んです / 〜のです",
+		"meaning": "it's that ...; (explaining or asking for an explanation)",
+		"usage": "Verb-plain / i-Adj + んです / na-Adj + な + んです / Noun + な + んです",
+		"notes": "Adds a sense of explaining a situation or asking for the background. Casual forms are 〜んだ and 〜の. Overusing it can sound pushy.",
+		"phrases": [
+			{
+				"phrase": "どうしたんですか。<ruby>顔色<rt>かおいろ</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いですよ。",
+				"translation": "What's the matter? You look pale.",
+				"originalPhrase": "どうしたんですか。顔色が悪いですよ。"
+			},
+			{
+				"phrase": "すみません、<ruby>遅<rt>おく</rt></ruby>れました。<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まっていたんです。",
+				"translation": "Sorry I'm late. The trains had stopped.",
+				"originalPhrase": "すみません、遅れました。電車が止まっていたんです。"
+			},
+			{
+				"phrase": "<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きたいんですが、<ruby>手伝<rt>てつだ</rt></ruby>ってくれませんか。",
+				"translation": "I want to write a letter in Japanese. Could you help me?",
+				"originalPhrase": "日本語で手紙を書きたいんですが、手伝ってくれませんか。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::reason",
+			"grammar::emphasis"
+		],
+		"id": "n-desu-no-desu_N4",
+		"noteID": "grammar_n-desu-no-desu_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜かどうか",
+		"meaning": "whether or not",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + かどうか",
+		"notes": "Embeds a yes-no question in a sentence. For questions with a question word, use 〜か alone (何時に来るか).",
+		"phrases": [
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby><ruby>行<rt>い</rt></ruby>けるかどうか、まだ<ruby>分<rt>わ</rt></ruby>かりません。",
+				"translation": "I don't know yet whether I can go tomorrow.",
+				"originalPhrase": "明日行けるかどうか、まだ分かりません。"
+			},
+			{
+				"phrase": "この<ruby>服<rt>ふく</rt></ruby>が<ruby>似合<rt>にあ</rt></ruby>うかどうか、ちょっと<ruby>着<rt>き</rt></ruby>てみます。",
+				"translation": "I'll try this on to see whether it suits me.",
+				"originalPhrase": "この服が似合うかどうか、ちょっと着てみます。"
+			},
+			{
+				"phrase": "そのレストランがおいしいかどうか、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてみよう。",
+				"translation": "I'll ask my friend whether that restaurant is any good.",
+				"originalPhrase": "そのレストランがおいしいかどうか、友達に聞いてみよう。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::question"
+		],
+		"id": "ka-dou-ka_N4",
+		"noteID": "grammar_ka-dou-ka_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜か（embedded question）",
+		"meaning": "embedded question (what, where, who, etc.)",
+		"usage": "Question word + ... + Verb-plain / i-Adj / na-Adj / Noun + か",
+		"notes": "After a noun or na-adjective, だ is dropped (誰の傘か知らない).",
+		"phrases": [
+			{
+				"phrase": "<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まるか、<ruby>教<rt>おし</rt></ruby>えてください。",
+				"translation": "Please tell me what time the meeting starts.",
+				"originalPhrase": "会議が何時に始まるか、教えてください。"
+			},
+			{
+				"phrase": "どこで<ruby>財布<rt>さいふ</rt></ruby>をなくしたか、<ruby>覚<rt>おぼ</rt></ruby>えていません。",
+				"translation": "I don't remember where I lost my wallet.",
+				"originalPhrase": "どこで財布をなくしたか、覚えていません。"
+			},
+			{
+				"phrase": "<ruby>誰<rt>だれ</rt></ruby>が<ruby>窓<rt>まど</rt></ruby>を<ruby>割<rt>わ</rt></ruby>ったか、<ruby>知<rt>し</rt></ruby>っていますか。",
+				"translation": "Do you know who broke the window?",
+				"originalPhrase": "誰が窓を割ったか、知っていますか。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::question"
+		],
+		"id": "ka-embedded-question_N4",
+		"noteID": "grammar_ka-embedded-question_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜と思う",
+		"meaning": "I think that",
+		"usage": "Verb-plain / i-Adj + と思う / na-Adj + だ + と思う / Noun + だ + と思う",
+		"notes": "Japanese usually negates the quoted clause (来ないと思う) rather than 思う. For another person's opinion, use 〜と思っている.",
+		"phrases": [
+			{
+				"phrase": "この<ruby>映画<rt>えいが</rt></ruby>はきっと<ruby>人気<rt>にんき</rt></ruby>が<ruby>出<rt>で</rt></ruby>ると<ruby>思<rt>おも</rt></ruby>う。",
+				"translation": "I'm sure this movie will become popular.",
+				"originalPhrase": "この映画はきっと人気が出ると思う。"
+			},
+			{
+				"phrase": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>は<ruby>来<rt>こ</rt></ruby>ないと<ruby>思<rt>おも</rt></ruby>います。",
+				"translation": "I don't think she's coming today.",
+				"originalPhrase": "彼女は今日は来ないと思います。"
+			},
+			{
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>はとても<ruby>便利<rt>べんり</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。",
+				"translation": "I think trains in Japan are very convenient.",
+				"originalPhrase": "日本の電車はとても便利だと思います。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::quotation",
+			"grammar::conjecture"
+		],
+		"id": "to-omou_N4",
+		"noteID": "grammar_to-omou_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜と言う",
+		"meaning": "say that; tell (quotation)",
+		"usage": "「Sentence」 + と言う / Sentence (plain) + と言う",
+		"notes": "Direct quotes go inside 「」; indirect quotes use plain forms. 〜と言っていた is common when passing on what someone said.",
+		"phrases": [
+			{
+				"phrase": "<ruby>先生<rt>せんせい</rt></ruby>は「<ruby>明日<rt>あした</rt></ruby>はテストがあります」と<ruby>言<rt>い</rt></ruby>いました。",
+				"translation": "The teacher said, \"There's a test tomorrow.\"",
+				"originalPhrase": "先生は「明日はテストがあります」と言いました。"
+			},
+			{
+				"phrase": "<ruby>兄<rt>あに</rt></ruby>は<ruby>今晩<rt>こんばん</rt></ruby>、<ruby>帰<rt>かえ</rt></ruby>りが<ruby>遅<rt>おそ</rt></ruby>くなると<ruby>言<rt>い</rt></ruby>っていた。",
+				"translation": "My older brother said he'd be home late tonight.",
+				"originalPhrase": "兄は今晩、帰りが遅くなると言っていた。"
+			},
+			{
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に「いただきます」と<ruby>言<rt>い</rt></ruby>います。",
+				"translation": "In Japan, people say \"itadakimasu\" before eating.",
+				"originalPhrase": "日本では食べる前に「いただきます」と言います。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::quotation"
+		],
+		"id": "to-iu-say_N4",
+		"noteID": "grammar_to-iu-say_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜しか〜ない",
+		"meaning": "only; nothing but",
+		"usage": "Noun + しか + Verb-nai",
+		"notes": "Always paired with a negative verb. Compared with だけ, it stresses that the amount is small or not enough.",
+		"phrases": [
+			{
+				"phrase": "<ruby>財布<rt>さいふ</rt></ruby>に<ruby>五<rt>ご</rt></ruby><ruby>百<rt>ひゃく</rt></ruby><ruby>円<rt>えん</rt></ruby>しかない。",
+				"translation": "I only have 500 yen in my wallet.",
+				"originalPhrase": "財布に五百円しかない。"
+			},
+			{
+				"phrase": "このことは、あなたにしか<ruby>話<rt>はな</rt></ruby>していません。",
+				"translation": "I haven't told anyone but you about this.",
+				"originalPhrase": "このことは、あなたにしか話していません。"
+			},
+			{
+				"phrase": "<ruby>朝<rt>あさ</rt></ruby>はコーヒーしか<ruby>飲<rt>の</rt></ruby>みません。",
+				"translation": "I only drink coffee in the morning.",
+				"originalPhrase": "朝はコーヒーしか飲みません。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::limitation",
+			"grammar::negation"
+		],
+		"id": "shika-nai_N4",
+		"noteID": "grammar_shika-nai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ばかり",
+		"meaning": "nothing but; only; all",
+		"usage": "Noun + ばかり",
+		"notes": "Often implies there is too much of one thing. 〜てばかりいる (N3) and 〜たばかり ('just did') are separate points.",
+		"phrases": [
+			{
+				"phrase": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>肉<rt>にく</rt></ruby>ばかり<ruby>食<rt>た</rt></ruby>べて、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない。",
+				"translation": "My little brother eats nothing but meat and won't touch vegetables.",
+				"originalPhrase": "弟は肉ばかり食べて、野菜を食べない。"
+			},
+			{
+				"phrase": "このクラスは<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>ばかりだ。",
+				"translation": "This class is all girls.",
+				"originalPhrase": "このクラスは女の子ばかりだ。"
+			},
+			{
+				"phrase": "<ruby>最近<rt>さいきん</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>ばかりで、<ruby>洗濯<rt>せんたく</rt></ruby>ができない。",
+				"translation": "It's been nothing but rainy days lately, so I can't do the laundry.",
+				"originalPhrase": "最近は雨の日ばかりで、洗濯ができない。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::limitation",
+			"grammar::criticism"
+		],
+		"id": "bakari_N4",
+		"noteID": "grammar_bakari_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜たばかり",
+		"meaning": "have just done",
+		"usage": "Verb-ta + ばかり",
+		"notes": "Shows the speaker feels little time has passed, even if it was weeks ago. 〜たところ refers to only moments ago.",
+		"phrases": [
+			{
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たばかりなので、まだ<ruby>日本語<rt>にほんご</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>かりません。",
+				"translation": "I've only just come to Japan, so I don't understand Japanese well yet.",
+				"originalPhrase": "日本に来たばかりなので、まだ日本語がよく分かりません。"
+			},
+			{
+				"phrase": "さっき<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたばかりだから、おなかがいっぱいだ。",
+				"translation": "I just had lunch, so I'm full.",
+				"originalPhrase": "さっき昼ご飯を食べたばかりだから、おなかがいっぱいだ。"
+			},
+			{
+				"phrase": "<ruby>買<rt>か</rt></ruby>ったばかりの<ruby>傘<rt>かさ</rt></ruby>をなくしてしまった。",
+				"translation": "I lost the umbrella I had just bought.",
+				"originalPhrase": "買ったばかりの傘をなくしてしまった。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::time",
+			"grammar::completion"
+		],
+		"id": "ta-bakari_N4",
+		"noteID": "grammar_ta-bakari_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ところだ",
+		"meaning": "be about to; be in the middle of; have just done",
+		"usage": "Verb-dict / Verb-te + いる / Verb-ta + ところだ",
+		"notes": "Dictionary form: about to. 〜ているところ: in the middle of. 〜たところ: just finished. It pinpoints the stage of an action.",
+		"phrases": [
+			{
+				"phrase": "<ruby>今<rt>いま</rt></ruby>から<ruby>出<rt>で</rt></ruby>かけるところです。",
+				"translation": "I'm just about to go out.",
+				"originalPhrase": "今から出かけるところです。"
+			},
+			{
+				"phrase": "<ruby>今<rt>いま</rt></ruby>、<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っているところだから、<ruby>後<rt>あと</rt></ruby>で<ruby>電話<rt>でんわ</rt></ruby>するね。",
+				"translation": "I'm in the middle of making dinner, so I'll call you later.",
+				"originalPhrase": "今、晩ご飯を作っているところだから、後で電話するね。"
+			},
+			{
+				"phrase": "ちょうど<ruby>今<rt>いま</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたところです。",
+				"translation": "I've just this moment arrived at the station.",
+				"originalPhrase": "ちょうど今、駅に着いたところです。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::time",
+			"grammar::state"
+		],
+		"id": "tokoro-da_N4",
+		"noteID": "grammar_tokoro-da_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜やすい / 〜にくい",
+		"meaning": "easy to; hard to",
+		"usage": "Verb-stem + やすい / Verb-stem + にくい",
+		"notes": "Both conjugate like i-adjectives. やすい can also mean 'tends to' (この服は汚れやすい).",
+		"phrases": [
+			{
+				"phrase": "このペンは<ruby>書<rt>か</rt></ruby>きやすいです。",
+				"translation": "This pen is easy to write with.",
+				"originalPhrase": "このペンは書きやすいです。"
+			},
+			{
+				"phrase": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>は<ruby>分<rt>わ</rt></ruby>かりやすい。",
+				"translation": "The teacher's explanations are easy to understand.",
+				"originalPhrase": "先生の説明は分かりやすい。"
+			},
+			{
+				"phrase": "この<ruby>魚<rt>さかな</rt></ruby>は<ruby>骨<rt>ほね</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて<ruby>食<rt>た</rt></ruby>べにくい。",
+				"translation": "This fish has a lot of bones, so it's hard to eat.",
+				"originalPhrase": "この魚は骨が多くて食べにくい。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::degree",
+			"grammar::tendency"
+		],
+		"id": "yasui-nikui_N4",
+		"noteID": "grammar_yasui-nikui_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜始める / 〜終わる / 〜続ける",
+		"meaning": "start doing; finish doing; keep doing",
+		"usage": "Verb-stem + 始める / Verb-stem + 終わる / Verb-stem + 続ける",
+		"notes": "〜終わる is used with actions that have a clear end (読む, 食べる, 書く). 〜終える is a more formal alternative.",
+		"phrases": [
+			{
+				"phrase": "<ruby>去年<rt>きょねん</rt></ruby>からギターを<ruby>習<rt>なら</rt></ruby>い<ruby>始<rt>はじ</rt></ruby>めました。",
+				"translation": "I started learning guitar last year.",
+				"originalPhrase": "去年からギターを習い始めました。"
+			},
+			{
+				"phrase": "その<ruby>本<rt>ほん</rt></ruby>、<ruby>読<rt>よ</rt></ruby>み<ruby>終<rt>お</rt></ruby>わったら<ruby>貸<rt>か</rt></ruby>してくれない？",
+				"translation": "When you finish reading that book, could you lend it to me?",
+				"originalPhrase": "その本、読み終わったら貸してくれない？"
+			},
+			{
+				"phrase": "<ruby>三<rt>さん</rt></ruby><ruby>時間<rt>じかん</rt></ruby>も<ruby>歩<rt>ある</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>けて、<ruby>足<rt>あし</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くなった。",
+				"translation": "My feet started to hurt after walking for three hours straight.",
+				"originalPhrase": "三時間も歩き続けて、足が痛くなった。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::time",
+			"grammar::sequence"
+		],
+		"id": "hajimeru-owaru-tsuzukeru_N4",
+		"noteID": "grammar_hajimeru-owaru-tsuzukeru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜出す",
+		"meaning": "suddenly start doing; burst out",
+		"usage": "Verb-stem + 出す",
+		"notes": "Implies a sudden, often uncontrolled start. Unlike 〜始める, it is not used for planned actions or in requests.",
+		"phrases": [
+			{
+				"phrase": "<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>急<rt>きゅう</rt></ruby>に<ruby>泣<rt>な</rt></ruby>き<ruby>出<rt>だ</rt></ruby>した。",
+				"translation": "The baby suddenly burst out crying.",
+				"originalPhrase": "赤ちゃんが急に泣き出した。"
+			},
+			{
+				"phrase": "さっきまで<ruby>晴<rt>は</rt></ruby>れていたのに、<ruby>急<rt>きゅう</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+				"translation": "It was sunny until a moment ago, but suddenly it started to rain.",
+				"originalPhrase": "さっきまで晴れていたのに、急に雨が降り出した。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::time",
+			"grammar::surprise"
+		],
+		"id": "dasu_N4",
+		"noteID": "grammar_dasu_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ほど〜ない",
+		"meaning": "not as ... as",
+		"usage": "Noun / Verb-plain + ほど + i-Adj-ku + ない / na-Adj + ではない",
+		"notes": "The item before ほど is the standard of comparison. Always followed by a negative.",
+		"phrases": [
+			{
+				"phrase": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>ほど<ruby>暑<rt>あつ</rt></ruby>くない。",
+				"translation": "This summer isn't as hot as last year.",
+				"originalPhrase": "今年の夏は去年ほど暑くない。"
+			},
+			{
+				"phrase": "<ruby>私<rt>わたし</rt></ruby>の<ruby>町<rt>まち</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>ほどにぎやかではありません。",
+				"translation": "My town isn't as lively as Tokyo.",
+				"originalPhrase": "私の町は東京ほどにぎやかではありません。"
+			},
+			{
+				"phrase": "テストは<ruby>思<rt>おも</rt></ruby>ったほど<ruby>難<rt>むずか</rt></ruby>しくなかった。",
+				"translation": "The test wasn't as hard as I'd expected.",
+				"originalPhrase": "テストは思ったほど難しくなかった。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::comparison",
+			"grammar::negation"
+		],
+		"id": "hodo-nai_N4",
+		"noteID": "grammar_hodo-nai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "なかなか〜ない",
+		"meaning": "not easily; just won't; not readily",
+		"usage": "なかなか + Verb-nai",
+		"notes": "Shows that something doesn't happen as quickly or easily as hoped. With a positive form, なかなか means 'quite' (なかなかおいしい).",
+		"phrases": [
+			{
+				"phrase": "バスがなかなか<ruby>来<rt>こ</rt></ruby>ない。",
+				"translation": "The bus just isn't coming.",
+				"originalPhrase": "バスがなかなか来ない。"
+			},
+			{
+				"phrase": "<ruby>漢字<rt>かんじ</rt></ruby>がなかなか<ruby>覚<rt>おぼ</rt></ruby>えられません。",
+				"translation": "I just can't seem to memorize kanji.",
+				"originalPhrase": "漢字がなかなか覚えられません。"
+			},
+			{
+				"phrase": "<ruby>子<rt>こ</rt></ruby>どもがなかなか<ruby>寝<rt>ね</rt></ruby>てくれない。",
+				"translation": "The kids just won't go to sleep.",
+				"originalPhrase": "子どもがなかなか寝てくれない。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::negation",
+			"grammar::degree"
+		],
+		"id": "nakanaka-nai_N4",
+		"noteID": "grammar_nakanaka-nai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ずつ",
+		"meaning": "each; at a time; little by little",
+		"usage": "Noun (quantity) + ずつ",
+		"phrases": [
+			{
+				"phrase": "りんごを<ruby>一人<rt>ひとり</rt></ruby>に<ruby>二<rt>ふた</rt></ruby>つずつ<ruby>配<rt>くば</rt></ruby>った。",
+				"translation": "I handed out two apples to each person.",
+				"originalPhrase": "りんごを一人に二つずつ配った。"
+			},
+			{
+				"phrase": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>少<rt>すこ</rt></ruby>しずつ<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えています。",
+				"translation": "I'm learning kanji a little at a time every day.",
+				"originalPhrase": "毎日少しずつ漢字を覚えています。"
+			},
+			{
+				"phrase": "<ruby>一人<rt>ひとり</rt></ruby>ずつ<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってください。",
+				"translation": "Please enter the room one at a time.",
+				"originalPhrase": "一人ずつ部屋に入ってください。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::quantity"
+		],
+		"id": "zutsu_N4",
+		"noteID": "grammar_zutsu_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜も（emphasis）",
+		"meaning": "as many as; as much as; (with a negative) not even one",
+		"usage": "Noun (number + counter) + も",
+		"notes": "Shows the speaker feels the amount is large. With 一 + counter and a negative verb, it means 'not even one'.",
+		"phrases": [
+			{
+				"phrase": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>十<rt>じゅう</rt></ruby><ruby>時間<rt>じかん</rt></ruby>も<ruby>寝<rt>ね</rt></ruby>てしまった。",
+				"translation": "I slept for a whole ten hours yesterday.",
+				"originalPhrase": "昨日は十時間も寝てしまった。"
+			},
+			{
+				"phrase": "このかばんは<ruby>五<rt>ご</rt></ruby><ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby>もするんですか。",
+				"translation": "This bag costs as much as 50,000 yen?",
+				"originalPhrase": "このかばんは五万円もするんですか。"
+			},
+			{
+				"phrase": "<ruby>財布<rt>さいふ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>一<rt>いち</rt></ruby><ruby>円<rt>えん</rt></ruby>もない。",
+				"translation": "I don't have a single yen in my wallet.",
+				"originalPhrase": "財布の中に一円もない。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::emphasis",
+			"grammar::quantity"
+		],
+		"id": "mo-emphasis_N4",
+		"noteID": "grammar_mo-emphasis_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜までに",
+		"meaning": "by (a deadline); before",
+		"usage": "Noun / Verb-dict + までに",
+		"notes": "までに marks a deadline for a one-time action; まで marks how long something continues (六時まで働く).",
+		"phrases": [
+			{
+				"phrase": "レポートは<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>出<rt>だ</rt></ruby>してください。",
+				"translation": "Please hand in the report by Friday.",
+				"originalPhrase": "レポートは金曜日までに出してください。"
+			},
+			{
+				"phrase": "<ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby>までに<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>らなければならない。",
+				"translation": "I have to be home by six.",
+				"originalPhrase": "六時までに家に帰らなければならない。"
+			},
+			{
+				"phrase": "<ruby>暗<rt>くら</rt></ruby>くなるまでに<ruby>山<rt>やま</rt></ruby>を<ruby>下<rt>お</rt></ruby>りよう。",
+				"translation": "Let's get down the mountain before it gets dark.",
+				"originalPhrase": "暗くなるまでに山を下りよう。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::time"
+		],
+		"id": "made-ni_N4",
+		"noteID": "grammar_made-ni_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ことがある",
+		"meaning": "sometimes; there are times when",
+		"usage": "Verb-dict / Verb-nai + ことがある",
+		"notes": "Takes the dictionary or ない form. With the past form (〜たことがある) it means 'have done before' instead.",
+		"phrases": [
+			{
+				"phrase": "<ruby>忙<rt>いそが</rt></ruby>しいときは、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べないことがあります。",
+				"translation": "When I'm busy, I sometimes skip breakfast.",
+				"originalPhrase": "忙しいときは、朝ご飯を食べないことがあります。"
+			},
+			{
+				"phrase": "この<ruby>道<rt>みち</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>になると、<ruby>雪<rt>ゆき</rt></ruby>で<ruby>通<rt>とお</rt></ruby>れなくなることがある。",
+				"translation": "In winter, this road sometimes becomes impassable because of snow.",
+				"originalPhrase": "この道は冬になると、雪で通れなくなることがある。"
+			},
+			{
+				"phrase": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>で<ruby>料理<rt>りょうり</rt></ruby>をすることがある。",
+				"translation": "On weekends, my family sometimes cooks together.",
+				"originalPhrase": "週末は家族で料理をすることがある。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::tendency",
+			"grammar::time"
+		],
+		"id": "koto-ga-aru_N4",
+		"noteID": "grammar_koto-ga-aru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ないといけない / 〜なくちゃ",
+		"meaning": "have to; must (conversational)",
+		"usage": "Verb-nai + といけない / Verb-nai stem + なくちゃ",
+		"notes": "Everyday alternatives to なければならない. なくちゃ comes from なくては; なきゃ (from なければ) is also very common.",
+		"phrases": [
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>は<ruby>早<rt>はや</rt></ruby>いから、もう<ruby>寝<rt>ね</rt></ruby>ないといけない。",
+				"translation": "I have an early start tomorrow, so I need to go to bed now.",
+				"originalPhrase": "明日は早いから、もう寝ないといけない。"
+			},
+			{
+				"phrase": "あ、もうこんな<ruby>時間<rt>じかん</rt></ruby>！<ruby>帰<rt>かえ</rt></ruby>らなくちゃ。",
+				"translation": "Oh, look at the time! I have to go home.",
+				"originalPhrase": "あ、もうこんな時間！帰らなくちゃ。"
+			},
+			{
+				"phrase": "この<ruby>薬<rt>くすり</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby><ruby>飲<rt>の</rt></ruby>まないといけません。",
+				"translation": "You have to take this medicine every day.",
+				"originalPhrase": "この薬は毎日飲まないといけません。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::obligation",
+			"grammar::casual"
+		],
+		"id": "nai-to-ikenai-nakucha_N4",
+		"noteID": "grammar_nai-to-ikenai-nakucha_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜させてください",
+		"meaning": "please let me (do)",
+		"usage": "Verb-nai stem + せてください (Group 1) / Verb-nai stem + させてください (Group 2)",
+		"notes": "Built on the causative て-form (する → させて). 〜させていただけませんか is more polite.",
+		"phrases": [
+			{
+				"phrase": "<ruby>少<rt>すこ</rt></ruby>し<ruby>考<rt>かんが</rt></ruby>えさせてください。",
+				"translation": "Please let me think about it for a bit.",
+				"originalPhrase": "少し考えさせてください。"
+			},
+			{
+				"phrase": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>に<ruby>払<rt>はら</rt></ruby>わせてください。",
+				"translation": "Please let me pay today.",
+				"originalPhrase": "今日は私に払わせてください。"
+			},
+			{
+				"phrase": "<ruby>体<rt>からだ</rt></ruby>の<ruby>調子<rt>ちょうし</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>らせてください。",
+				"translation": "I'm not feeling well, so please let me go home early today.",
+				"originalPhrase": "体の調子が悪いので、今日は早く帰らせてください。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::request",
+			"grammar::permission"
+		],
+		"id": "sasete-kudasai_N4",
+		"noteID": "grammar_sasete-kudasai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "尊敬語",
+		"meaning": "honorific verbs; respectful language for others' actions",
+		"usage": "いらっしゃる（行く・来る・いる） / 召し上がる（食べる・飲む） / おっしゃる（言う） / なさる（する） / ご覧になる（見る） / くださる（くれる）",
+		"notes": "Raises the actions of people you respect, such as customers, teachers and superiors. Never use it for your own actions.",
+		"phrases": [
+			{
+				"phrase": "<ruby>社長<rt>しゃちょう</rt></ruby>は<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>ごろいらっしゃいますか。",
+				"translation": "Around what time will the company president be here?",
+				"originalPhrase": "社長は何時ごろいらっしゃいますか。"
+			},
+			{
+				"phrase": "<ruby>先生<rt>せんせい</rt></ruby>、どうぞ<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がってください。",
+				"translation": "Please help yourself, sensei.",
+				"originalPhrase": "先生、どうぞ召し上がってください。"
+			},
+			{
+				"phrase": "<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>会議<rt>かいぎ</rt></ruby>でそうおっしゃいました。",
+				"translation": "The department manager said so at the meeting.",
+				"originalPhrase": "部長は会議でそうおっしゃいました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::honorific",
+			"grammar::politeness"
+		],
+		"id": "sonkeigo_N4",
+		"noteID": "grammar_sonkeigo_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "謙譲語",
+		"meaning": "humble verbs; modest language for one's own actions",
+		"usage": "参る（行く・来る） / おる（いる） / いただく（食べる・飲む・もらう） / 申す（言う） / いたす（する） / 拝見する（見る） / 伺う（聞く・訪ねる）",
+		"notes": "Lowers your own actions, or your group's, toward someone you respect. 参る, おる, 申す and いたす also make speech sound formal in general.",
+		"phrases": [
+			{
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、そちらに<ruby>伺<rt>うかが</rt></ruby>います。",
+				"translation": "I'll come to your office tomorrow afternoon.",
+				"originalPhrase": "明日の午後、そちらに伺います。"
+			},
+			{
+				"phrase": "<ruby>初<rt>はじ</rt></ruby>めまして。リンと<ruby>申<rt>もう</rt></ruby>します。",
+				"translation": "Nice to meet you. My name is Lin.",
+				"originalPhrase": "初めまして。リンと申します。"
+			},
+			{
+				"phrase": "お<ruby>手紙<rt>てがみ</rt></ruby>、<ruby>拝見<rt>はいけん</rt></ruby>しました。",
+				"translation": "I have read your letter.",
+				"originalPhrase": "お手紙、拝見しました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::humble",
+			"grammar::politeness"
+		],
+		"id": "kenjougo_N4",
+		"noteID": "grammar_kenjougo_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "お〜になる",
+		"meaning": "(honorific) someone respected does",
+		"usage": "お + Verb-stem + になる",
+		"notes": "Not used with one-syllable stems (見る, 寝る) or verbs that have special forms (行く → いらっしゃる). する-nouns take ご + Noun + になる (ご利用になる).",
+		"phrases": [
+			{
+				"phrase": "<ruby>先生<rt>せんせい</rt></ruby>はもうお<ruby>帰<rt>かえ</rt></ruby>りになりました。",
+				"translation": "The teacher has already gone home.",
+				"originalPhrase": "先生はもうお帰りになりました。"
+			},
+			{
+				"phrase": "この<ruby>本<rt>ほん</rt></ruby>をお<ruby>読<rt>よ</rt></ruby>みになりましたか。",
+				"translation": "Have you read this book?",
+				"originalPhrase": "この本をお読みになりましたか。"
+			},
+			{
+				"phrase": "<ruby>社長<rt>しゃちょう</rt></ruby>はいつもこのホテルにお<ruby>泊<rt>と</rt></ruby>まりになります。",
+				"translation": "The company president always stays at this hotel.",
+				"originalPhrase": "社長はいつもこのホテルにお泊まりになります。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::honorific"
+		],
+		"id": "o-ni-naru_N4",
+		"noteID": "grammar_o-ni-naru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "お〜する",
+		"meaning": "(humble) I do (for someone respected)",
+		"usage": "お + Verb-stem + する / ご + Noun + する",
+		"notes": "Only for actions that affect or benefit the other person. お〜いたします is even more formal.",
+		"phrases": [
+			{
+				"phrase": "<ruby>重<rt>おも</rt></ruby>そうですね。お<ruby>持<rt>も</rt></ruby>ちしましょうか。",
+				"translation": "That looks heavy. Shall I carry it for you?",
+				"originalPhrase": "重そうですね。お持ちしましょうか。"
+			},
+			{
+				"phrase": "<ruby>後<rt>あと</rt></ruby>で<ruby>詳<rt>くわ</rt></ruby>しくご<ruby>説明<rt>せつめい</rt></ruby>します。",
+				"translation": "I'll explain in detail later.",
+				"originalPhrase": "後で詳しくご説明します。"
+			},
+			{
+				"phrase": "<ruby>駅<rt>えき</rt></ruby>までお<ruby>送<rt>おく</rt></ruby>りします。",
+				"translation": "I'll see you to the station.",
+				"originalPhrase": "駅までお送りします。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::humble"
+		],
+		"id": "o-suru_N4",
+		"noteID": "grammar_o-suru_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜でございます",
+		"meaning": "is; am; are (very polite copula)",
+		"usage": "Noun / na-Adj + でございます",
+		"notes": "The very polite version of です, typical of shop and hotel staff speaking to customers. ございます on its own is the polite form of あります.",
+		"phrases": [
+			{
+				"phrase": "お<ruby>手洗<rt>てあら</rt></ruby>いはあちらでございます。",
+				"translation": "The restroom is over there.",
+				"originalPhrase": "お手洗いはあちらでございます。"
+			},
+			{
+				"phrase": "こちらが、お<ruby>部屋<rt>へや</rt></ruby>のかぎでございます。",
+				"translation": "Here is your room key.",
+				"originalPhrase": "こちらが、お部屋のかぎでございます。"
+			},
+			{
+				"phrase": "はい、<ruby>山田<rt>やまだ</rt></ruby><ruby>商店<rt>しょうてん</rt></ruby>でございます。",
+				"translation": "Hello, Yamada Shoten speaking.",
+				"originalPhrase": "はい、山田商店でございます。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::politeness",
+			"grammar::formal"
+		],
+		"id": "de-gozaimasu_N4",
+		"noteID": "grammar_de-gozaimasu_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ても構わない",
+		"meaning": "don't mind if; it's fine if",
+		"usage": "Verb-te + も構わない / i-Adj-ku + ても構わない / na-Adj + でも構わない / Noun + でも構わない",
+		"notes": "A little more formal than 〜てもいい. 〜なくても構わない means 'it's fine not to'.",
+		"phrases": [
+			{
+				"phrase": "ここに<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>置<rt>お</rt></ruby>いても<ruby>構<rt>かま</rt></ruby>いませんか。",
+				"translation": "Do you mind if I leave my bags here?",
+				"originalPhrase": "ここに荷物を置いても構いませんか。"
+			},
+			{
+				"phrase": "<ruby>少<rt>すこ</rt></ruby>しぐらい<ruby>高<rt>たか</rt></ruby>くても<ruby>構<rt>かま</rt></ruby>わないから、いい<ruby>辞書<rt>じしょ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたい。",
+				"translation": "I don't mind if it's a bit pricey; I want to buy a good dictionary.",
+				"originalPhrase": "少しぐらい高くても構わないから、いい辞書を買いたい。"
+			},
+			{
+				"phrase": "<ruby>返事<rt>へんじ</rt></ruby>は<ruby>明日<rt>あした</rt></ruby>でも<ruby>構<rt>かま</rt></ruby>いませんよ。",
+				"translation": "It's fine if you answer tomorrow.",
+				"originalPhrase": "返事は明日でも構いませんよ。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::permission"
+		],
+		"id": "te-mo-kamawanai_N4",
+		"noteID": "grammar_te-mo-kamawanai_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜の / 〜こと（nominalizer）",
+		"meaning": "the act of doing (turns a verb phrase into a noun)",
+		"usage": "Verb-plain + の / Verb-plain + こと",
+		"notes": "の is preferred with perception verbs (見る, 聞こえる) and in casual speech; こと is needed before です/だ and in set patterns such as 〜ことができる.",
+		"phrases": [
+			{
+				"phrase": "<ruby>私<rt>わたし</rt></ruby>は<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>るのが<ruby>好<rt>す</rt></ruby>きです。",
+				"translation": "I like taking photos.",
+				"originalPhrase": "私は写真を撮るのが好きです。"
+			},
+			{
+				"phrase": "<ruby>趣味<rt>しゅみ</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることです。",
+				"translation": "My hobby is watching old movies.",
+				"originalPhrase": "趣味は古い映画を見ることです。"
+			},
+			{
+				"phrase": "かぎをかけるのを<ruby>忘<rt>わす</rt></ruby>れました。",
+				"translation": "I forgot to lock the door.",
+				"originalPhrase": "かぎをかけるのを忘れました。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::nominalization"
+		],
+		"id": "no-koto-nominalizer_N4",
+		"noteID": "grammar_no-koto-nominalizer_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ばよかった",
+		"meaning": "should have (done); I wish I had",
+		"usage": "Verb-ba + よかった / Verb-nai stem + なければよかった",
+		"notes": "Expresses regret about the past. 〜たらよかった is a common conversational alternative.",
+		"phrases": [
+			{
+				"phrase": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ればよかった。",
+				"translation": "I should have left home earlier.",
+				"originalPhrase": "もっと早く家を出ればよかった。"
+			},
+			{
+				"phrase": "あんなこと、<ruby>言<rt>い</rt></ruby>わなければよかった。",
+				"translation": "I wish I hadn't said that.",
+				"originalPhrase": "あんなこと、言わなければよかった。"
+			},
+			{
+				"phrase": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってくればよかったなあ。",
+				"translation": "I wish I'd brought an umbrella.",
+				"originalPhrase": "傘を持ってくればよかったなあ。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::regret"
+		],
+		"id": "ba-yokatta_N4",
+		"noteID": "grammar_ba-yokatta_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜たらどう",
+		"meaning": "why don't you ...?; how about ...?",
+		"usage": "Verb-ta + らどう",
+		"notes": "Often shortened to 〜たら？. Can sound pushy toward superiors; 〜たらいかがですか is the polite version.",
+		"phrases": [
+			{
+				"phrase": "<ruby>疲<rt>つか</rt></ruby>れているなら、<ruby>少<rt>すこ</rt></ruby>し<ruby>休<rt>やす</rt></ruby>んだらどう？",
+				"translation": "If you're tired, why not rest a bit?",
+				"originalPhrase": "疲れているなら、少し休んだらどう？"
+			},
+			{
+				"phrase": "<ruby>分<rt>わ</rt></ruby>からなければ、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてみたらどうですか。",
+				"translation": "If you don't understand, why don't you try asking the teacher?",
+				"originalPhrase": "分からなければ、先生に聞いてみたらどうですか。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::suggestion",
+			"grammar::advice"
+		],
+		"id": "tara-dou_N4",
+		"noteID": "grammar_tara-dou_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜ほうがいい",
+		"meaning": "had better; should",
+		"usage": "Verb-ta / Verb-nai + ほうがいい",
+		"notes": "For advice, the past form (行ったほうがいい) is the usual choice and sounds stronger. The negative uses the ない form, not the past.",
+		"phrases": [
+			{
+				"phrase": "<ruby>熱<rt>ねつ</rt></ruby>があるなら、<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったほうがいいですよ。",
+				"translation": "If you have a fever, you'd better go to the hospital.",
+				"originalPhrase": "熱があるなら、病院に行ったほうがいいですよ。"
+			},
+			{
+				"phrase": "<ruby>夜<rt>よる</rt></ruby><ruby>遅<rt>おそ</rt></ruby>くに<ruby>一人<rt>ひとり</rt></ruby>で<ruby>歩<rt>ある</rt></ruby>かないほうがいい。",
+				"translation": "You'd better not walk alone late at night.",
+				"originalPhrase": "夜遅くに一人で歩かないほうがいい。"
+			},
+			{
+				"phrase": "<ruby>大事<rt>だいじ</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>は、コピーしておいたほうがいいですよ。",
+				"translation": "It's a good idea to make copies of important documents.",
+				"originalPhrase": "大事な書類は、コピーしておいたほうがいいですよ。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::advice"
+		],
+		"id": "hou-ga-ii_N4",
+		"noteID": "grammar_hou-ga-ii_N4",
+		"noteTypeName": "FJSD-Grammar",
+		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
+	},
+	{
+		"point": "〜とか〜とか",
+		"meaning": "things like A and B; A, B and so on (casual)",
+		"usage": "Noun + とか + Noun + とか / Verb-dict + とか + Verb-dict + とか",
+		"notes": "More casual than 〜や〜など, and it can also list verbs or whole phrases.",
+		"phrases": [
+			{
+				"phrase": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>卵<rt>たまご</rt></ruby>とか<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>とかが<ruby>入<rt>はい</rt></ruby>っています。",
+				"translation": "There are things like eggs and milk in the fridge.",
+				"originalPhrase": "冷蔵庫に卵とか牛乳とかが入っています。"
+			},
+			{
+				"phrase": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>は、<ruby>映画<rt>えいが</rt></ruby>とか<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>とかに<ruby>行<rt>い</rt></ruby>きます。",
+				"translation": "On my days off, I go to the movies, go shopping, that kind of thing.",
+				"originalPhrase": "休みの日は、映画とか買い物とかに行きます。"
+			},
+			{
+				"phrase": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるとか<ruby>運動<rt>うんどう</rt></ruby>するとか、<ruby>何<rt>なに</rt></ruby>かしたほうがいい。",
+				"translation": "For your health, you should do something, like eating vegetables or exercising.",
+				"originalPhrase": "健康のために、野菜を食べるとか運動するとか、何かしたほうがいい。"
+			}
+		],
+		"jlpt": "N4",
+		"tags": [
+			"grammar::N4",
+			"grammar::example",
+			"grammar::casual"
+		],
+		"id": "toka-toka_N4",
+		"noteID": "grammar_toka-toka_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
 		"point": "〜など",
-		"meaning": {
-			"meaning": "and etc.",
-			"example": "and so on"
-		},
-		"usages": [
-			"Noun+など"
-		],
+		"meaning": "etc.; and so on; such as",
+		"usage": "Noun + など",
+		"notes": "Often paired with や (AやBなど). After a single noun it softens a suggestion.",
 		"phrases": [
 			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>は<ruby>失敗<rp>(</rp><rt>しっぱい</rt><rp>)</rp></ruby>などしないと<ruby>言<rp>(</rp><rt>い</rt><rp>)</rp></ruby>う。",
-				"translation": "He says he is above failure.",
-				"originalPhrase": "彼は失敗などしないと言う。"
+				"phrase": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>やノートなどがあります。",
+				"translation": "On the desk there are books, notebooks and so on.",
+				"originalPhrase": "机の上に本やノートなどがあります。"
 			},
 			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>は<ruby>野球<rp>(</rp><rt>やきゅう</rt><rp>)</rp></ruby>や、テニスや、バレーボールなどをすることができます。",
-				"translation": "I can play baseball, tennis, volleyball, and so on",
-				"originalPhrase": "私は野球や、テニスや、バレーボールなどをすることができます。"
+				"phrase": "<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>京都<rt>きょうと</rt></ruby>や<ruby>奈良<rt>なら</rt></ruby>などに<ruby>行<rt>い</rt></ruby>きました。",
+				"translation": "During summer vacation I went to places like Kyoto and Nara.",
+				"originalPhrase": "夏休みに京都や奈良などに行きました。"
 			},
 			{
-				"phrase": "お<ruby>母<rp>(</rp><rt>かあ</rt><rp>)</rp></ruby>さん、アップルジュース、コーラ、お<ruby>茶<rp>(</rp><rt>ちゃ</rt><rp>)</rp></ruby><ruby>等<rp>(</rp><rt>とう</rt><rp>)</rp></ruby>を<ruby>買<rp>(</rp><rt>か</rt><rp>)</rp></ruby>って<ruby>欲<rp>(</rp><rt>ほ</rt><rp>)</rp></ruby>しいんですけど。",
-				"translation": "Mum, I want you to buy apple juice, coca cola, tea and things like that.",
-				"originalPhrase": "お母さん、アップルジュース、コーラ、お茶等を買って欲しいんですけど。"
-			},
-			{
-				"phrase": "<ruby>鉛筆<rp>(</rp><rt>えんぴつ</rt><rp>)</rp></ruby>やペンや<ruby>消<rp>(</rp><rt>け</rt><rp>)</rp></ruby>しゴムや<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>などを<ruby>買<rp>(</rp><rt>か</rt><rp>)</rp></ruby>いました。",
-				"translation": "I bought pencils, pens, erasers and books and etc.",
-				"originalPhrase": "鉛筆やペンや消しゴムや本などを買いました。"
-			},
-			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>らは<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>の<ruby>年齢<rp>(</rp><rt>ねんれい</rt><rp>)</rp></ruby>、<ruby>姓名<rp>(</rp><rt>せいめい</rt><rp>)</rp></ruby>、<ruby>国籍<rp>(</rp><rt>こくせき</rt><rp>)</rp></ruby>などを<ruby>聞<rp>(</rp><rt>き</rt><rp>)</rp></ruby>きました。",
-				"translation": "They ask about my age, my name, my nationality and so on.",
-				"originalPhrase": "彼らは私の年齢、姓名、国籍などを聞きました。"
+				"phrase": "お<ruby>茶<rt>ちゃ</rt></ruby>など、いかがですか。",
+				"translation": "Would you care for some tea or something?",
+				"originalPhrase": "お茶など、いかがですか。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1313",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::example"
 		],
-		"id": "1313",
-		"noteID": "grammar_1313",
+		"id": "nado_N4",
+		"noteID": "grammar_nado_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜も",
-		"meaning": {
-			"meaning": "(with -ve) neither ... nor , also not, either",
-			"example": "That isn't mine either."
-		},
+		"point": "〜でも（suggestion）",
+		"meaning": "or something (softening a suggestion)",
+		"usage": "Noun + でも",
+		"notes": "Offers one example while leaving other options open, which makes invitations and advice sound less pushy.",
 		"phrases": [
 			{
-				"phrase": "コーヒーも<ruby>紅茶<rp>(</rp><rt>こうちゃ</rt><rp>)</rp></ruby>も<ruby>飲<rp>(</rp><rt>の</rt><rp>)</rp></ruby>みません。",
-				"translation": "I drink neither coffee nor tea.",
-				"originalPhrase": "コーヒーも紅茶も飲みません。"
+				"phrase": "ちょっと<ruby>休<rt>やす</rt></ruby>んで、コーヒーでも<ruby>飲<rt>の</rt></ruby>みませんか。",
+				"translation": "Why don't we take a break and have a coffee or something?",
+				"originalPhrase": "ちょっと休んで、コーヒーでも飲みませんか。"
 			},
 			{
-				"phrase": "これも<ruby>会社<rp>(</rp><rt>かいしゃ</rt><rp>)</rp></ruby>の<ruby>車<rp>(</rp><rt>くるま</rt><rp>)</rp></ruby>じゃありません。",
-				"translation": "This isn't a company car either.",
-				"originalPhrase": "これも会社の車じゃありません。"
+				"phrase": "<ruby>雨<rt>あめ</rt></ruby>だから、<ruby>家<rt>いえ</rt></ruby>でゲームでもしよう。",
+				"translation": "It's raining, so let's play a game or something at home.",
+				"originalPhrase": "雨だから、家でゲームでもしよう。"
 			},
 			{
-				"phrase": "「ぼくの<ruby>父<rp>(</rp><rt>ちち</rt><rp>)</rp></ruby>は<ruby>酒<rp>(</rp><rt>さけ</rt><rp>)</rp></ruby>を<ruby>飲<rp>(</rp><rt>の</rt><rp>)</rp></ruby>みません。」「<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>の<ruby>父<rp>(</rp><rt>ちち</rt><rp>)</rp></ruby>もなんです。」",
-				"translation": "\"My father doesn't drink.\" \" Neither  does my father.\"",
-				"originalPhrase": "「ぼくの父は酒を飲みません。」「私の父もなんです。」"
-			},
-			{
-				"phrase": "あなたがスキーに<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>かないのなら、<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>も<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>きません。",
-				"translation": "If you don't go skiing, I won't, either.",
-				"originalPhrase": "あなたがスキーに行かないのなら、私も行きません。"
-			},
-			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>が<ruby>死<rp>(</rp><rt>し</rt><rp>)</rp></ruby>んだ<ruby>理由<rp>(</rp><rt>りゆう</rt><rp>)</rp></ruby>を<ruby>僕<rp>(</rp><rt>ぼく</rt><rp>)</rp></ruby>も<ruby>知<rp>(</rp><rt>し</rt><rp>)</rp></ruby>らない。",
-				"translation": "I don't know the reason of his death either .",
-				"originalPhrase": "彼が死んだ理由を僕も知らない。"
+				"phrase": "<ruby>暇<rt>ひま</rt></ruby>なら、<ruby>本<rt>ほん</rt></ruby>でも<ruby>読<rt>よ</rt></ruby>んだら？",
+				"translation": "If you're bored, why not read a book or something?",
+				"originalPhrase": "暇なら、本でも読んだら？"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/622",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::suggestion",
+			"grammar::example"
 		],
-		"id": "622",
-		"noteID": "grammar_622",
+		"id": "de-mo-suggestion_N4",
+		"noteID": "grammar_de-mo-suggestion_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "どうして",
-		"meaning": {
-			"meaning": "why?, what for?",
-			"example": "Why didn't you come?"
-		},
+		"point": "〜さ",
+		"meaning": "-ness (turns an adjective into a noun of degree)",
+		"usage": "i-Adj stem + さ / na-Adj + さ",
+		"notes": "いい becomes よさ. Common for measurements (高さ, 重さ, 大きさ, 長さ).",
 		"phrases": [
 			{
-				"phrase": "どうしてそんなことが<ruby>起<rp>(</rp><rt>お</rt><rp>)</rp></ruby>こったのか。",
-				"translation": "How did such a thing come about?",
-				"originalPhrase": "どうしてそんなことが起こったのか。"
+				"phrase": "この<ruby>橋<rt>はし</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さはどのくらいですか。",
+				"translation": "How long is this bridge?",
+				"originalPhrase": "この橋の長さはどのくらいですか。"
 			},
 			{
-				"phrase": "どうして<ruby>来<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>なかったのですか。",
-				"translation": "Why didn't you come?",
-				"originalPhrase": "どうして来なかったのですか。"
+				"phrase": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さにびっくりした。",
+				"translation": "I was surprised by how cold it was at the top of the mountain.",
+				"originalPhrase": "山の上の寒さにびっくりした。"
 			},
 			{
-				"phrase": "どうしてこんなに<ruby>暑<rp>(</rp><rt>あつ</rt><rp>)</rp></ruby>いのですか。",
-				"translation": "Why is it so hot?",
-				"originalPhrase": "どうしてこんなに暑いのですか。"
-			},
-			{
-				"phrase": "どうしてそんなに<ruby>怒<rp>(</rp><rt>おこ</rt><rp>)</rp></ruby>っているの。",
-				"translation": "Why are you so angry?",
-				"originalPhrase": "どうしてそんなに怒っているの。"
-			},
-			{
-				"phrase": "どうして<ruby>嘘<rp>(</rp><rt>うそ</rt><rp>)</rp></ruby>をついたの？",
-				"translation": "Why did you lie?",
-				"originalPhrase": "どうして嘘をついたの？"
+				"phrase": "この<ruby>仕事<rt>しごと</rt></ruby>の<ruby>大変<rt>たいへん</rt></ruby>さは、やってみないと<ruby>分<rt>わ</rt></ruby>からない。",
+				"translation": "You can't understand how tough this job is until you try it.",
+				"originalPhrase": "この仕事の大変さは、やってみないと分からない。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/694",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::nominalization",
+			"grammar::degree"
 		],
-		"id": "694",
-		"noteID": "grammar_694",
+		"id": "sa_N4",
+		"noteID": "grammar_sa_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "けれども",
-		"meaning": {
-			"meaning": "but, however",
-			"example": "It rained, but everybody enjoyed themselves."
-		},
-		"usages": [
-			"Sentence 1+けれども+Sentence 2"
-		],
+		"point": "〜目",
+		"meaning": "-th (ordinal: first, second, third ...)",
+		"usage": "Noun (number + counter) + 目",
 		"phrases": [
 			{
-				"phrase": "<ruby>雨<rp>(</rp><rt>あめ</rt><rp>)</rp></ruby>が<ruby>降<rp>(</rp><rt>ふ</rt><rp>)</rp></ruby>っていたけれども、みんなは<ruby>楽<rp>(</rp><rt>たの</rt><rp>)</rp></ruby>しい<ruby>時<rp>(</rp><rt>とき</rt><rp>)</rp></ruby>を<ruby>過<rp>(</rp><rt>す</rt><rp>)</rp></ruby>ごした。",
-				"translation": "Although it rained, everyone had a good time.",
-				"originalPhrase": "雨が降っていたけれども、みんなは楽しい時を過ごした。"
+				"phrase": "<ruby>右<rt>みぎ</rt></ruby>から<ruby>三<rt>みっ</rt></ruby>つ<ruby>目<rt>め</rt></ruby>の<ruby>建物<rt>たてもの</rt></ruby>が<ruby>図書館<rt>としょかん</rt></ruby>です。",
+				"translation": "The third building from the right is the library.",
+				"originalPhrase": "右から三つ目の建物が図書館です。"
 			},
 			{
-				"phrase": "お<ruby>引<rp>(</rp><rt>ひ</rt><rp>)</rp></ruby>き<ruby>受<rp>(</rp><rt>う</rt><rp>)</rp></ruby>けしたいんですけれど・・・",
-				"translation": "I'd like to say yes, but ...",
-				"originalPhrase": "お引き受けしたいんですけれど・・・"
+				"phrase": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>く</rt></ruby>るのは<ruby>今回<rt>こんかい</rt></ruby>で<ruby>二<rt>に</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>目<rt>め</rt></ruby>です。",
+				"translation": "This is my second time coming to Japan.",
+				"originalPhrase": "日本に来るのは今回で二回目です。"
 			},
 			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>は１６<ruby>歳<rp>(</rp><rt>さい</rt><rp>)</rp></ruby>だけれど、<ruby>両親<rp>(</rp><rt>りょうしん</rt><rp>)</rp></ruby>から<ruby>独立<rp>(</rp><rt>どくりつ</rt><rp>)</rp></ruby>しています。",
-				"translation": "Though only 16, he is independent of his parents.",
-				"originalPhrase": "彼は１６歳だけれど、両親から独立しています。"
-			},
-			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>はあまり<ruby>勉強<rp>(</rp><rt>べんきょう</rt><rp>)</rp></ruby>しないけれども、<ruby>成績<rp>(</rp><rt>せいせき</rt><rp>)</rp></ruby>がいい",
-				"translation": "Although he doesn't study hard, he gets good marks",
-				"originalPhrase": "彼はあまり勉強しないけれども、成績がいい"
-			},
-			{
-				"phrase": "<ruby>遅<rp>(</rp><rt>おそ</rt><rp>)</rp></ruby>く<ruby>起<rp>(</rp><rt>お</rt><rp>)</rp></ruby>きたけれども、<ruby>授業<rp>(</rp><rt>じゅぎょう</rt><rp>)</rp></ruby>に<ruby>間<rp>(</rp><rt>ま</rt><rp>)</rp></ruby>に<ruby>合<rp>(</rp><rt>あ</rt><rp>)</rp></ruby>えた。",
-				"translation": "Even though I woke up late, I could make it to the class on time.",
-				"originalPhrase": "遅く起きたけれども、授業に間に合えた。"
+				"phrase": "<ruby>二<rt>ふた</rt></ruby>つ<ruby>目<rt>め</rt></ruby>の<ruby>角<rt>かど</rt></ruby>を<ruby>左<rt>ひだり</rt></ruby>に<ruby>曲<rt>ま</rt></ruby>がってください。",
+				"translation": "Please turn left at the second corner.",
+				"originalPhrase": "二つ目の角を左に曲がってください。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/724",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::quantity"
 		],
-		"id": "724",
-		"noteID": "grammar_724",
+		"id": "me_N4",
+		"noteID": "grammar_me_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "でも",
-		"meaning": {
-			"meaning": "but",
-			"example": "I'd like to make it easier to use but still not use frames."
-		},
+		"point": "〜おきに",
+		"meaning": "every other; at intervals of",
+		"usage": "Noun (number + counter) + おきに",
+		"notes": "With days (一日おき) it skips one unit, meaning 'every other day'. With minutes or distances it usually just means 'every X'.",
 		"phrases": [
 			{
-				"phrase": "<ruby>品質<rp>(</rp><rt>ひんしつ</rt><rp>)</rp></ruby>はいい。でも、<ruby>値段<rp>(</rp><rt>ねだん</rt><rp>)</rp></ruby>は<ruby>高<rp>(</rp><rt>たか</rt><rp>)</rp></ruby>いです。",
-				"translation": "The quality is good but the price is high.",
-				"originalPhrase": "品質はいい。でも、値段は高いです。"
+				"phrase": "このバスは<ruby>十<rt>じゅう</rt></ruby><ruby>五<rt>ご</rt></ruby><ruby>分<rt>ふん</rt></ruby>おきに<ruby>来<rt>き</rt></ruby>ます。",
+				"translation": "This bus comes every fifteen minutes.",
+				"originalPhrase": "このバスは十五分おきに来ます。"
 			},
 			{
-				"phrase": "でも、あなたにあげるりんごはありません。",
-				"translation": "But I have no apples left to give you.",
-				"originalPhrase": "でも、あなたにあげるりんごはありません。"
+				"phrase": "<ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby>おきにジョギングをしています。",
+				"translation": "I go jogging every other day.",
+				"originalPhrase": "一日おきにジョギングをしています。"
 			},
 			{
-				"phrase": "<ruby>日本<rp>(</rp><rt>にっぽん</rt><rp>)</rp></ruby>が<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きです、でもときどき<ruby>日本<rp>(</rp><rt>にっぽん</rt><rp>)</rp></ruby>が<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きではありません。",
-				"translation": "I like Japan, but sometimes I don't like Japan.",
-				"originalPhrase": "日本が好きです、でもときどき日本が好きではありません。"
-			},
-			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>はアニメが<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きです。でもアニメが<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きではありません。",
-				"translation": "He likes anime. But , I don't like anime.",
-				"originalPhrase": "彼はアニメが好きです。でもアニメが好きではありません。"
-			},
-			{
-				"phrase": "<ruby>教室<rp>(</rp><rt>きょうしつ</rt><rp>)</rp></ruby>に<ruby>来<rp>(</rp><rt>き</rt><rp>)</rp></ruby>ました。でも、<ruby>誰<rp>(</rp><rt>だれ</rt><rp>)</rp></ruby>もいません。",
-				"translation": "I came to the class. But  no one is here.",
-				"originalPhrase": "教室に来ました。でも、誰もいません。"
+				"phrase": "<ruby>道<rt>みち</rt></ruby>の<ruby>両側<rt>りょうがわ</rt></ruby>に、<ruby>木<rt>き</rt></ruby>が<ruby>五<rt>ご</rt></ruby>メートルおきに<ruby>植<rt>う</rt></ruby>えてある。",
+				"translation": "Trees are planted every five meters on both sides of the road.",
+				"originalPhrase": "道の両側に、木が五メートルおきに植えてある。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/726",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::time",
+			"grammar::quantity"
 		],
-		"id": "726",
-		"noteID": "grammar_726",
+		"id": "oki-ni_N4",
+		"noteID": "grammar_oki-ni_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜か",
-		"meaning": {
-			"meaning": "? (basic question particle)",
-			"example": "Is this your book?"
-		},
-		"usages": [
-			"Sentence+か"
-		],
+		"point": "〜くする / 〜にする（make）",
+		"meaning": "make (something) ...; change something to a state",
+		"usage": "i-Adj-ku + する / na-Adj + に + する / Noun + に + する",
+		"notes": "Someone deliberately changes something. Compare 〜くなる / 〜になる, where the change happens by itself.",
 		"phrases": [
 			{
-				"phrase": "これはあなたの<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>ですか。",
-				"translation": "Is this your book ?",
-				"originalPhrase": "これはあなたの本ですか。"
+				"phrase": "テレビの<ruby>音<rt>おと</rt></ruby>を<ruby>小<rt>ちい</rt></ruby>さくしてください。",
+				"translation": "Please turn the TV down.",
+				"originalPhrase": "テレビの音を小さくしてください。"
 			},
 			{
-				"phrase": "<ruby>家<rp>(</rp><rt>いえ</rt><rp>)</rp></ruby>に<ruby>帰<rp>(</rp><rt>かえ</rt><rp>)</rp></ruby>りましょうか。",
-				"translation": "Why don't we go home ?",
-				"originalPhrase": "家に帰りましょうか。"
+				"phrase": "お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>るから、<ruby>部屋<rt>へや</rt></ruby>をきれいにしよう。",
+				"translation": "We have guests coming, so let's tidy up the room.",
+				"originalPhrase": "お客さんが来るから、部屋をきれいにしよう。"
 			},
 			{
-				"phrase": "ひとつ<ruby>質問<rp>(</rp><rt>しつもん</rt><rp>)</rp></ruby>をしてもいいですか。",
-				"translation": "May I ask you a question ?",
-				"originalPhrase": "ひとつ質問をしてもいいですか。"
-			},
-			{
-				"phrase": "<ruby>今日<rp>(</rp><rt>きょう</rt><rp>)</rp></ruby>は<ruby>鶏肉<rp>(</rp><rt>けいにく</rt><rp>)</rp></ruby>を<ruby>買<rp>(</rp><rt>か</rt><rp>)</rp></ruby>いましたか。",
-				"translation": "Did you buy chicken today ?",
-				"originalPhrase": "今日は鶏肉を買いましたか。"
-			},
-			{
-				"phrase": "<ruby>関西<rp>(</rp><rt>かんさい</rt><rp>)</rp></ruby><ruby>弁<rp>(</rp><rt>べん</rt><rp>)</rp></ruby>が<ruby>分<rp>(</rp><rt>わ</rt><rp>)</rp></ruby>かりますか",
-				"translation": "Do you understand Kansai dialect ?",
-				"originalPhrase": "関西弁が分かりますか"
+				"phrase": "<ruby>暑<rt>あつ</rt></ruby>いので、<ruby>髪<rt>かみ</rt></ruby>を<ruby>短<rt>みじか</rt></ruby>くしました。",
+				"translation": "It's hot, so I had my hair cut short.",
+				"originalPhrase": "暑いので、髪を短くしました。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/775",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::change"
 		],
-		"id": "775",
-		"noteID": "grammar_775",
+		"id": "ku-suru-ni-suru_N4",
+		"noteID": "grammar_ku-suru-ni-suru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "〜へ",
-		"meaning": {
-			"meaning": "indicates direction of verb. Also pronounced 'e'",
-			"example": "I will go abroad next year."
-		},
+		"point": "〜がする",
+		"meaning": "(a smell, sound, taste or feeling) is perceived",
+		"usage": "Noun + がする",
+		"notes": "Used with におい, 音, 声, 味 and 気 (〜気がする: 'have a feeling that').",
 		"phrases": [
 			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>は<ruby>来年<rp>(</rp><rt>らいねん</rt><rp>)</rp></ruby><ruby>外国<rp>(</rp><rt>がいこく</rt><rp>)</rp></ruby>へ<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>きます",
-				"translation": "I will go abroad next year.",
-				"originalPhrase": "私は来年外国へ行きます"
+				"phrase": "<ruby>台所<rt>だいどころ</rt></ruby>からいいにおいがする。",
+				"translation": "There's a nice smell coming from the kitchen.",
+				"originalPhrase": "台所からいいにおいがする。"
 			},
 			{
-				"phrase": "＜<ruby>乗客<rp>(</rp><rt>じょうきゃく</rt><rp>)</rp></ruby>への<ruby>呼<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>びかけ＞（バスの）<ruby>中<rp>(</rp><rt>ちゅう</rt><rp>)</rp></ruby>へお<ruby>詰<rp>(</rp><rt>つ</rt><rp>)</rp></ruby>め<ruby>願<rp>(</rp><rt>ねが</rt><rp>)</rp></ruby>います。",
-				"translation": "Pass along the bus, please.",
-				"originalPhrase": "＜乗客への呼びかけ＞（バスの）中へお詰め願います。"
+				"phrase": "<ruby>外<rt>そと</rt></ruby>で<ruby>変<rt>へん</rt></ruby>な<ruby>音<rt>おと</rt></ruby>がしました。",
+				"translation": "I heard a strange noise outside.",
+				"originalPhrase": "外で変な音がしました。"
 			},
 			{
-				"phrase": "1000<ruby>人<rp>(</rp><rt>にん</rt><rp>)</rp></ruby>もの<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>がそのパーティーへやってきた。",
-				"translation": "No less than 1,000 people came to the party.",
-				"originalPhrase": "1000人もの人がそのパーティーへやってきた。"
-			},
-			{
-				"phrase": "<ruby>７月<rp>(</rp><rt>しちがつ</rt><rp>)</rp></ruby>のある<ruby>日<rp>(</rp><rt>ひ</rt><rp>)</rp></ruby>、<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>たちは<ruby>海<rp>(</rp><rt>うみ</rt><rp>)</rp></ruby>へ<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>った。",
-				"translation": "One day in July we went to the sea.",
-				"originalPhrase": "７月のある日、私たちは海へ行った。"
-			},
-			{
-				"phrase": "<ruby>海外<rp>(</rp><rt>かいがい</rt><rp>)</rp></ruby>へ<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>ったことが<ruby>一<rp>(</rp><rt>いち</rt><rp>)</rp></ruby><ruby>回<rp>(</rp><rt>かい</rt><rp>)</rp></ruby>もない。",
-				"translation": "I have never been overseas.",
-				"originalPhrase": "海外へ行ったことが一回もない。"
+				"phrase": "このお<ruby>茶<rt>ちゃ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>甘<rt>あま</rt></ruby>い<ruby>味<rt>あじ</rt></ruby>がする。",
+				"translation": "This tea tastes slightly sweet.",
+				"originalPhrase": "このお茶は少し甘い味がする。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/778",
 		"tags": [
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::state",
+			"grammar::emotion"
 		],
-		"id": "778",
-		"noteID": "grammar_778",
+		"id": "ga-suru_N4",
+		"noteID": "grammar_ga-suru_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "ので",
-		"meaning": {
-			"meaning": "because, and"
-		},
-		"usages": [
-			"Verb (casual)+ので",
-			"い-adjective+ので",
-			"な-adjective+な+ので",
-			"Noun+な+ので"
-		],
+		"point": "〜かな / 〜かしら",
+		"meaning": "I wonder",
+		"usage": "Verb-plain / i-Adj / na-Adj / Noun + かな / かしら",
+		"notes": "A soft question, often said to oneself. かしら sounds feminine and a little old-fashioned. 〜ないかな can express a wish (早く来ないかな).",
 		"phrases": [
 			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>の<ruby>話<rp>(</rp><rt>はなし</rt><rp>)</rp></ruby>はあまりにも<ruby>馬鹿<rp>(</rp><rt>ばか</rt><rp>)</rp></ruby>げていたので<ruby>誰<rp>(</rp><rt>だれ</rt><rp>)</rp></ruby>も<ruby>信<rp>(</rp><rt>しん</rt><rp>)</rp></ruby>じなかった。",
-				"translation": "His story was too ridiculous for anyone to believe.",
-				"originalPhrase": "彼の話はあまりにも馬鹿げていたので誰も信じなかった。"
+				"phrase": "<ruby>明日<rt>あした</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるかな。",
+				"translation": "I wonder if it'll be sunny tomorrow.",
+				"originalPhrase": "明日は晴れるかな。"
 			},
 			{
-				"phrase": "このように<ruby>平易<rp>(</rp><rt>へいい</rt><rp>)</rp></ruby>な<ruby>英語<rp>(</rp><rt>えいご</rt><rp>)</rp></ruby>で<ruby>書<rp>(</rp><rt>か</rt><rp>)</rp></ruby>かれているので、この<ruby>本<rp>(</rp><rt>ほん</rt><rp>)</rp></ruby>は<ruby>初心者<rp>(</rp><rt>しょしんしゃ</rt><rp>)</rp></ruby>に<ruby>役立<rp>(</rp><rt>やくだ</rt><rp>)</rp></ruby>つ。",
-				"translation": "Written as it is in plain English, this book is useful for beginners.",
-				"originalPhrase": "このように平易な英語で書かれているので、この本は初心者に役立つ。"
+				"phrase": "このお<ruby>菓子<rt>かし</rt></ruby>、<ruby>誰<rt>だれ</rt></ruby>が<ruby>買<rt>か</rt></ruby>ってきたのかな。",
+				"translation": "I wonder who bought these snacks.",
+				"originalPhrase": "このお菓子、誰が買ってきたのかな。"
 			},
 			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>はお<ruby>金<rp>(</rp><rt>かね</rt><rp>)</rp></ruby>に<ruby>困<rp>(</rp><rt>こま</rt><rp>)</rp></ruby>っていたので、<ruby>昨日<rp>(</rp><rt>きのう</rt><rp>)</rp></ruby>スーパーマーケットで<ruby>万引<rp>(</rp><rt>まんび</rt><rp>)</rp></ruby>きを<ruby>働<rp>(</rp><rt>はたら</rt><rp>)</rp></ruby>いた。",
-				"translation": "He was in financial trouble, so  he shoplifted at the supermarket yesterday.",
-				"originalPhrase": "彼はお金に困っていたので、昨日スーパーマーケットで万引きを働いた。"
-			},
-			{
-				"phrase": "<ruby>風邪<rp>(</rp><rt>かぜ</rt><rp>)</rp></ruby>をひいたので<ruby>学校<rp>(</rp><rt>がっこう</rt><rp>)</rp></ruby>に<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>かない",
-				"translation": "I won't go to school because I cought a cold",
-				"originalPhrase": "風邪をひいたので学校に行かない"
-			},
-			{
-				"phrase": "<ruby>今<rp>(</rp><rt>いま</rt><rp>)</rp></ruby>から<ruby>出発<rp>(</rp><rt>しゅっぱつ</rt><rp>)</rp></ruby>しますので、<ruby>席<rp>(</rp><rt>せき</rt><rp>)</rp></ruby>にお<ruby>座<rp>(</rp><rt>すわ</rt><rp>)</rp></ruby>り<ruby>下<rp>(</rp><rt>くだ</rt><rp>)</rp></ruby>さい。",
-				"translation": "Please remain seated because  we are departing now.",
-				"originalPhrase": "今から出発しますので、席にお座り下さい。"
+				"phrase": "この<ruby>服<rt>ふく</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>に<ruby>似合<rt>にあ</rt></ruby>うかしら。",
+				"translation": "I wonder if this outfit suits me.",
+				"originalPhrase": "この服、私に似合うかしら。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1217",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::question",
+			"grammar::casual"
 		],
-		"id": "1217",
-		"noteID": "grammar_1217",
+		"id": "kana-kashira_N4",
+		"noteID": "grammar_kana-kashira_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "ないで",
-		"meaning": {
-			"meaning": "without",
-			"example": "\"I went to school without eating breakfast.\""
-		},
-		"usages": [
-			"Verb nai form+で"
-		],
+		"point": "〜てくれませんか / 〜ていただけませんか",
+		"meaning": "could you please ...? (polite request)",
+		"usage": "Verb-te + くれませんか / Verb-te + いただけませんか",
+		"notes": "Softer than 〜てください. Politeness rises from 〜てくれませんか to 〜てもらえませんか to 〜ていただけませんか.",
 		"phrases": [
 			{
-				"phrase": "<ruby>朝<rp>(</rp><rt>あさ</rt><rp>)</rp></ruby>ご<ruby>飯<rp>(</rp><rt>はん</rt><rp>)</rp></ruby>を<ruby>食<rp>(</rp><rt>た</rt><rp>)</rp></ruby>べないで<ruby>学校<rp>(</rp><rt>がっこう</rt><rp>)</rp></ruby>へ<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>った。",
-				"translation": "I went to school without eating breakfast.",
-				"originalPhrase": "朝ご飯を食べないで学校へ行った。"
+				"phrase": "すみません、<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってくれませんか。",
+				"translation": "Excuse me, could you take my picture?",
+				"originalPhrase": "すみません、写真を撮ってくれませんか。"
 			},
 			{
-				"phrase": "<ruby>払<rp>(</rp><rt>はら</rt><rp>)</rp></ruby>わないで<ruby>去<rp>(</rp><rt>さ</rt><rp>)</rp></ruby>る",
-				"translation": "leave without paying",
-				"originalPhrase": "払わないで去る"
+				"phrase": "この<ruby>書類<rt>しょるい</rt></ruby>の<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えていただけませんか。",
+				"translation": "Could you please show me how to fill out this form?",
+				"originalPhrase": "この書類の書き方を教えていただけませんか。"
 			},
 			{
-				"phrase": "<ruby>宿題<rp>(</rp><rt>しゅくだい</rt><rp>)</rp></ruby>をしないで、<ruby>学校<rp>(</rp><rt>がっこう</rt><rp>)</rp></ruby>へ<ruby>行<rp>(</rp><rt>い</rt><rp>)</rp></ruby>った。",
-				"translation": "I went to school without doing my homework.",
-				"originalPhrase": "宿題をしないで、学校へ行った。"
-			},
-			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>は<ruby>死<rp>(</rp><rt>し</rt><rp>)</rp></ruby>なないで<ruby>埋<rp>(</rp><rt>う</rt><rp>)</rp></ruby>められた。",
-				"translation": "He was buried alive.",
-				"originalPhrase": "彼は死なないで埋められた。"
+				"phrase": "もう<ruby>少<rt>すこ</rt></ruby>し<ruby>大<rt>おお</rt></ruby>きい<ruby>声<rt>こえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>していただけませんか。",
+				"translation": "Could you speak a little louder, please?",
+				"originalPhrase": "もう少し大きい声で話していただけませんか。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1619",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::request",
+			"grammar::politeness"
 		],
-		"id": "1619",
-		"noteID": "grammar_1619",
+		"id": "te-kuremasen-ka-te-itadakemasen-ka_N4",
+		"noteID": "grammar_te-kuremasen-ka-te-itadakemasen-ka_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	},
 	{
-		"point": "より",
-		"meaning": {
-			"meaning": "more ____",
-			"example": "Don't you know a better method?"
-		},
-		"usages": [
-			"より+Something"
-		],
+		"point": "〜ないで",
+		"meaning": "without doing; instead of doing",
+		"usage": "Verb-nai + で",
+		"notes": "〜ずに (N3) means the same but is more formal. Differs from 〜なくて, which gives a reason.",
 		"phrases": [
 			{
-				"phrase": "よりいい<ruby>方法<rp>(</rp><rt>ほうほう</rt><rp>)</rp></ruby><ruby>知<rp>(</rp><rt>し</rt><rp>)</rp></ruby>りませんか。",
-				"translation": "Don't you know a better method?",
-				"originalPhrase": "よりいい方法知りませんか。"
+				"phrase": "<ruby>今朝<rt>けさ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べないで<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+				"translation": "This morning I went to school without eating breakfast.",
+				"originalPhrase": "今朝は朝ご飯を食べないで学校に行った。"
 			},
 			{
-				"phrase": "あなたと<ruby>会<rp>(</rp><rt>あ</rt><rp>)</rp></ruby>って、より<ruby>一層<rp>(</rp><rt>いっそう</rt><rp>)</rp></ruby>あなたのことが<ruby>好<rp>(</rp><rt>す</rt><rp>)</rp></ruby>きになりました。",
-				"translation": "I liked you even more when I met you.",
-				"originalPhrase": "あなたと会って、より一層あなたのことが好きになりました。"
+				"phrase": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>たないで<ruby>出<rt>で</rt></ruby>かけて、<ruby>雨<rt>あめ</rt></ruby>にぬれてしまった。",
+				"translation": "I went out without an umbrella and got soaked.",
+				"originalPhrase": "傘を持たないで出かけて、雨にぬれてしまった。"
 			},
 			{
-				"phrase": "より<ruby>早<rp>(</rp><rt>はや</rt><rp>)</rp></ruby>く<ruby>着<rp>(</rp><rt>つ</rt><rp>)</rp></ruby>く<ruby>電車<rp>(</rp><rt>でんしゃ</rt><rp>)</rp></ruby>はないのですか？",
-				"translation": "Isn't there a train that gets there earlier?",
-				"originalPhrase": "より早く着く電車はないのですか？"
+				"phrase": "エレベーターを<ruby>使<rt>つか</rt></ruby>わないで、<ruby>階段<rt>かいだん</rt></ruby>で<ruby>上<rt>あ</rt></ruby>がりましょう。",
+				"translation": "Let's take the stairs instead of the elevator.",
+				"originalPhrase": "エレベーターを使わないで、階段で上がりましょう。"
 			}
 		],
 		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/788",
 		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
+			"grammar::N4",
+			"grammar::negation",
+			"grammar::manner"
 		],
-		"id": "788",
-		"noteID": "grammar_788",
-		"noteTypeName": "FJSD-Grammar",
-		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
-	},
-	{
-		"point": "つもり (積もり・積り)",
-		"meaning": {
-			"meaning": "One's intention; conviction; belief",
-			"example": "I intend to do that; I am convinced that ..."
-		},
-		"usages": [
-			"Verb dictionary form+つもり+(だ)",
-			"Verb nai form+つもり+(だ)",
-			"Verb dictionary form+つもり+だった",
-			"Verb nai form+つもり+だった"
-		],
-		"phrases": [
-			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>は<ruby>医者<rp>(</rp><rt>いしゃ</rt><rp>)</rp></ruby>になるつもりです。",
-				"translation": "I intend to become  a doctor.",
-				"originalPhrase": "私は医者になるつもりです。"
-			},
-			{
-				"phrase": "<ruby>出<rp>(</rp><rt>で</rt><rp>)</rp></ruby>かけないつもりです。",
-				"translation": "My plan is not to leave.",
-				"originalPhrase": "出かけないつもりです。"
-			},
-			{
-				"phrase": "<ruby>会議<rp>(</rp><rt>かいぎ</rt><rp>)</rp></ruby>には<ruby>出<rp>(</rp><rt>で</rt><rp>)</rp></ruby>ないつもりです",
-				"translation": "I do not intend to attend the meeting",
-				"originalPhrase": "会議には出ないつもりです"
-			},
-			{
-				"phrase": "そのつもりは<ruby>全然<rp>(</rp><rt>ぜんぜん</rt><rp>)</rp></ruby>ありません",
-				"translation": "I do not ever intend to do that.",
-				"originalPhrase": "そのつもりは全然ありません"
-			},
-			{
-				"phrase": "1<ruby>時間<rp>(</rp><rt>じかん</rt><rp>)</rp></ruby><ruby>後<rp>(</rp><rt>ご</rt><rp>)</rp></ruby>に<ruby>出発<rp>(</rp><rt>しゅっぱつ</rt><rp>)</rp></ruby>するつもりだ。",
-				"translation": "We will leave in hour.",
-				"originalPhrase": "1時間後に出発するつもりだ。"
-			}
-		],
-		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1483",
-		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
-		],
-		"id": "1483",
-		"noteID": "grammar_1483",
-		"noteTypeName": "FJSD-Grammar",
-		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
-	},
-	{
-		"point": "欲しい",
-		"meaning": {
-			"meaning": "to want something (desirative)",
-			"example": "I want a car."
-		},
-		"readings": [
-			{
-				"reading": "ほしい"
-			}
-		],
-		"usages": [
-			"Verb て-form+ほしい",
-			"Noun+が+ほしい"
-		],
-		"phrases": [
-			{
-				"phrase": "<ruby>靴<rp>(</rp><rt>くつ</rt><rp>)</rp></ruby>がほしいのです。",
-				"translation": "I'd like some shoes.",
-				"originalPhrase": "靴がほしいのです。"
-			},
-			{
-				"phrase": "「わたしは、<ruby>妻<rp>(</rp><rt>つま</rt><rp>)</rp></ruby>と<ruby>子供<rp>(</rp><rt>こども</rt><rp>)</rp></ruby>が<ruby>欲<rp>(</rp><rt>ほ</rt><rp>)</rp></ruby>しいので、<ruby>家<rp>(</rp><rt>いえ</rt><rp>)</rp></ruby>が<ruby>必要<rp>(</rp><rt>ひつよう</rt><rp>)</rp></ruby>なんだよ。」",
-				"translation": "\"I want a wife and children, and so I need a house.\"",
-				"originalPhrase": "「わたしは、妻と子供が欲しいので、家が必要なんだよ。」"
-			},
-			{
-				"phrase": "だれか<ruby>話<rp>(</rp><rt>はな</rt><rp>)</rp></ruby>し<ruby>相手<rp>(</rp><rt>あいて</rt><rp>)</rp></ruby>がほしい。",
-				"translation": "I want someone to talk to.",
-				"originalPhrase": "だれか話し相手がほしい。"
-			},
-			{
-				"phrase": "もう<ruby>一<rp>(</rp><rt>いち</rt><rp>)</rp></ruby><ruby>杯<rp>(</rp><rt>はい</rt><rp>)</rp></ruby>ビールがほしいな。",
-				"translation": "I feel like another beer.",
-				"originalPhrase": "もう一杯ビールがほしいな。"
-			},
-			{
-				"phrase": "デザートにアイスクリームがほしい。",
-				"translation": "I want ice cream for dessert.",
-				"originalPhrase": "デザートにアイスクリームがほしい。"
-			}
-		],
-		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/756",
-		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
-		],
-		"id": "756",
-		"noteID": "grammar_756",
-		"noteTypeName": "FJSD-Grammar",
-		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
-	},
-	{
-		"point": "頂きます",
-		"meaning": {
-			"meaning": "to receive"
-		},
-		"readings": [
-			{
-				"reading": "いただきます"
-			}
-		],
-		"phrases": [
-			{
-				"phrase": "<ruby>頂<rp>(</rp><rt>いただ</rt><rp>)</rp></ruby>きます。",
-				"translation": "Thanks for the food (Before eating)",
-				"originalPhrase": "頂きます。"
-			},
-			{
-				"phrase": "お<ruby>言葉<rp>(</rp><rt>ことば</rt><rp>)</rp></ruby>に<ruby>甘<rp>(</rp><rt>あま</rt><rp>)</rp></ruby>えてもう<ruby>一<rp>(</rp><rt>いち</rt><rp>)</rp></ruby><ruby>杯<rp>(</rp><rt>はい</rt><rp>)</rp></ruby><ruby>頂<rp>(</rp><rt>いただ</rt><rp>)</rp></ruby>きます。",
-				"translation": "If you insist I'll have another drink.",
-				"originalPhrase": "お言葉に甘えてもう一杯頂きます。"
-			},
-			{
-				"phrase": "コーヒーをやめて<ruby>紅茶<rp>(</rp><rt>こうちゃ</rt><rp>)</rp></ruby>を<ruby>頂<rp>(</rp><rt>いただ</rt><rp>)</rp></ruby>きます。",
-				"translation": "I'd like to have tea instead of coffee.",
-				"originalPhrase": "コーヒーをやめて紅茶を頂きます。"
-			},
-			{
-				"phrase": "<ruby>今日<rp>(</rp><rt>きょう</rt><rp>)</rp></ruby>は<ruby>大統領<rp>(</rp><rt>だいとうりょう</rt><rp>)</rp></ruby>から<ruby>手紙<rp>(</rp><rt>てがみ</rt><rp>)</rp></ruby>を<ruby>頂<rp>(</rp><rt>いただ</rt><rp>)</rp></ruby>きました。",
-				"translation": "I have received  a letter from the president today.",
-				"originalPhrase": "今日は大統領から手紙を頂きました。"
-			},
-			{
-				"phrase": "<ruby>先生<rp>(</rp><rt>せんせい</rt><rp>)</rp></ruby>に<ruby>辞書<rp>(</rp><rt>じしょ</rt><rp>)</rp></ruby>をいただきました。",
-				"translation": "I received a dictionary from the teacher.",
-				"originalPhrase": "先生に辞書をいただきました。"
-			}
-		],
-		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/1207",
-		"tags": [
-			"grammar::N4"
-		],
-		"id": "1207",
-		"noteID": "grammar_1207",
-		"noteTypeName": "FJSD-Grammar",
-		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
-	},
-	{
-		"point": "から〜まで",
-		"meaning": {
-			"meaning": "from ... until",
-			"example": "from spring until autumn"
-		},
-		"phrases": [
-			{
-				"phrase": "<ruby>今年<rp>(</rp><rt>ことし</rt><rp>)</rp></ruby>の<ruby>秋<rp>(</rp><rt>あき</rt><rp>)</rp></ruby>から<ruby>来年<rp>(</rp><rt>らいねん</rt><rp>)</rp></ruby>まで3Gが<ruby>主戦<rp>(</rp><rt>しゅせん</rt><rp>)</rp></ruby><ruby>場<rp>(</rp><rt>じょう</rt><rp>)</rp></ruby>になる",
-				"translation": "From this Autumn to next year 3G will be the central battlefield",
-				"originalPhrase": "今年の秋から来年まで3Gが主戦場になる"
-			},
-			{
-				"phrase": "<ruby>秋<rp>(</rp><rt>あき</rt><rp>)</rp></ruby>から<ruby>冬<rp>(</rp><rt>ふゆ</rt><rp>)</rp></ruby>までは、<ruby>秋<rp>(</rp><rt>あき</rt><rp>)</rp></ruby><ruby>味<rp>(</rp><rt>み</rt><rp>)</rp></ruby>と<ruby>呼<rp>(</rp><rt>よ</rt><rp>)</rp></ruby>ばれる<ruby>鮭<rp>(</rp><rt>さけ</rt><rp>)</rp></ruby>の<ruby>旬<rp>(</rp><rt>しゅん</rt><rp>)</rp></ruby>です。",
-				"translation": "The period from autumn to winter is the season of the 'autumn flavour' salmon.",
-				"originalPhrase": "秋から冬までは、秋味と呼ばれる鮭の旬です。"
-			},
-			{
-				"phrase": "<ruby>我<rp>(</rp><rt>わ</rt><rp>)</rp></ruby>が<ruby>国<rp>(</rp><rt>くに</rt><rp>)</rp></ruby>の<ruby>商社<rp>(</rp><rt>しょうしゃ</rt><rp>)</rp></ruby>は<ruby>世界<rp>(</rp><rt>せかい</rt><rp>)</rp></ruby>をまたまで<ruby>商売<rp>(</rp><rt>しょうばい</rt><rp>)</rp></ruby>をする。",
-				"translation": "Our trading companies do business all over the world. まで",
-				"originalPhrase": "我が国の商社は世界をまたまで商売をする。"
-			},
-			{
-				"phrase": "<ruby>東京<rp>(</rp><rt>とうきょう</rt><rp>)</rp></ruby>から<ruby>大阪<rp>(</rp><rt>おおさか</rt><rp>)</rp></ruby>まで<ruby>新幹線<rp>(</rp><rt>しんかんせん</rt><rp>)</rp></ruby>でどれくらいかかるかな？",
-				"translation": "How long does it take to get from  Tokyo to  Osaka by Shinkansen?",
-				"originalPhrase": "東京から大阪まで新幹線でどれくらいかかるかな？"
-			},
-			{
-				"phrase": "<ruby>彼<rp>(</rp><rt>かれ</rt><rp>)</rp></ruby>は<ruby>腰<rp>(</rp><rt>こし</rt><rp>)</rp></ruby>からひざまでびしょぬれになった。",
-				"translation": "He got drenched from  the waist to  the knees.",
-				"originalPhrase": "彼は腰からひざまでびしょぬれになった。"
-			}
-		],
-		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/169",
-		"tags": [
-			"grammar::N4"
-		],
-		"id": "169",
-		"noteID": "grammar_169",
-		"noteTypeName": "FJSD-Grammar",
-		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
-	},
-	{
-		"point": "しかし (然し・併し)",
-		"meaning": {
-			"meaning": "However, but",
-			"example": "But now things have changed a lot."
-		},
-		"phrases": [
-			{
-				"phrase": "しかし、<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>はあなたが<ruby>大好<rp>(</rp><rt>だいす</rt><rp>)</rp></ruby>きですよ。",
-				"translation": "However , I really like you.",
-				"originalPhrase": "しかし、私はあなたが大好きですよ。"
-			},
-			{
-				"phrase": "しかし<ruby>今<rp>(</rp><rt>いま</rt><rp>)</rp></ruby>や<ruby>事態<rp>(</rp><rt>じたい</rt><rp>)</rp></ruby>は<ruby>大<rp>(</rp><rt>おお</rt><rp>)</rp></ruby>きく<ruby>変<rp>(</rp><rt>か</rt><rp>)</rp></ruby>わった。",
-				"translation": "But now things have changed tremendously.",
-				"originalPhrase": "しかし今や事態は大きく変わった。"
-			},
-			{
-				"phrase": "アカスギを<ruby>材料<rp>(</rp><rt>ざいりょう</rt><rp>)</rp></ruby>に<ruby>巨大<rp>(</rp><rt>きょだい</rt><rp>)</rp></ruby>でグロテスクな、しかし<ruby>美<rp>(</rp><rt>うつく</rt><rp>)</rp></ruby>しい<ruby>円柱<rp>(</rp><rt>えんちゅう</rt><rp>)</rp></ruby>を<ruby>作<rp>(</rp><rt>つく</rt><rp>)</rp></ruby>った。",
-				"translation": "They made huge, grotesque, yet beautiful poles of red cedar.",
-				"originalPhrase": "アカスギを材料に巨大でグロテスクな、しかし美しい円柱を作った。"
-			},
-			{
-				"phrase": "この<ruby>文書<rp>(</rp><rt>ぶんしょ</rt><rp>)</rp></ruby>には<ruby>契約<rp>(</rp><rt>けいやく</rt><rp>)</rp></ruby><ruby>法<rp>(</rp><rt>ほう</rt><rp>)</rp></ruby><ruby>上<rp>(</rp><rt>じょう</rt><rp>)</rp></ruby>の<ruby>問題<rp>(</rp><rt>もんだい</rt><rp>)</rp></ruby>はほとんどない、しかし<ruby>税法<rp>(</rp><rt>ぜいほう</rt><rp>)</rp></ruby><ruby>上<rp>(</rp><rt>じょう</rt><rp>)</rp></ruby>の<ruby>問題<rp>(</rp><rt>もんだい</rt><rp>)</rp></ruby>は<ruby>多々<rp>(</rp><rt>たた</rt><rp>)</rp></ruby>ある。",
-				"translation": "This document is essentially free of contract law problems, but it has a number of tax law issues.",
-				"originalPhrase": "この文書には契約法上の問題はほとんどない、しかし税法上の問題は多々ある。"
-			},
-			{
-				"phrase": "しかし、<ruby>外国<rp>(</rp><rt>がいこく</rt><rp>)</rp></ruby>で<ruby>友達<rp>(</rp><rt>ともだち</rt><rp>)</rp></ruby>を<ruby>作<rp>(</rp><rt>つく</rt><rp>)</rp></ruby>るのはあまり<ruby>簡単<rp>(</rp><rt>かんたん</rt><rp>)</rp></ruby>ではありません。",
-				"translation": "However, making friends in a foreign country is not too simple.",
-				"originalPhrase": "しかし、外国で友達を作るのはあまり簡単ではありません。"
-			}
-		],
-		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/727",
-		"tags": [
-			"grammar::N4"
-		],
-		"id": "727",
-		"noteID": "grammar_727",
-		"noteTypeName": "FJSD-Grammar",
-		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
-	},
-	{
-		"point": "以上",
-		"meaning": {
-			"meaning": "exceeding, above",
-			"example": "More than two hours"
-		},
-		"readings": [
-			{
-				"reading": "いじょう"
-			}
-		],
-		"usages": [
-			"Noun (quantity)+以上"
-		],
-		"phrases": [
-			{
-				"phrase": "あなたは<ruby>必要<rp>(</rp><rt>ひつよう</rt><rp>)</rp></ruby><ruby>以上<rp>(</rp><rt>いじょう</rt><rp>)</rp></ruby>のカロリーを<ruby>摂<rp>(</rp><rt>と</rt><rp>)</rp></ruby>っている。",
-				"translation": "You take more calories than necessary.",
-				"originalPhrase": "あなたは必要以上のカロリーを摂っている。"
-			},
-			{
-				"phrase": "<ruby>私<rp>(</rp><rt>わたし</rt><rp>)</rp></ruby>は<ruby>二<rp>(</rp><rt>に</rt><rp>)</rp></ruby><ruby>時間<rp>(</rp><rt>じかん</rt><rp>)</rp></ruby><ruby>以上<rp>(</rp><rt>いじょう</rt><rp>)</rp></ruby>も<ruby>待<rp>(</rp><rt>ま</rt><rp>)</rp></ruby>った。",
-				"translation": "I waited more than two hours.",
-				"originalPhrase": "私は二時間以上も待った。"
-			},
-			{
-				"phrase": "１０００<ruby>銘柄<rp>(</rp><rt>めいがら</rt><rp>)</rp></ruby><ruby>以上<rp>(</rp><rt>いじょう</rt><rp>)</rp></ruby>の<ruby>株<rp>(</rp><rt>かぶ</rt><rp>)</rp></ruby>が<ruby>取引<rp>(</rp><rt>とりひき</rt><rp>)</rp></ruby><ruby>所<rp>(</rp><rt>しょ</rt><rp>)</rp></ruby>に<ruby>上場<rp>(</rp><rt>じょうじょう</rt><rp>)</rp></ruby>されている。",
-				"translation": "More than 1000 issues are listed on the stock exchange.",
-				"originalPhrase": "１０００銘柄以上の株が取引所に上場されている。"
-			},
-			{
-				"phrase": "１０ドル<ruby>以上<rp>(</rp><rt>いじょう</rt><rp>)</rp></ruby>は<ruby>使<rp>(</rp><rt>つか</rt><rp>)</rp></ruby>いたくありません。",
-				"translation": "I don't want to spend more than $10.",
-				"originalPhrase": "１０ドル以上は使いたくありません。"
-			},
-			{
-				"phrase": "１５<ruby>種類<rp>(</rp><rt>しゅるい</rt><rp>)</rp></ruby><ruby>以上<rp>(</rp><rt>いじょう</rt><rp>)</rp></ruby>のパイをご<ruby>用意<rp>(</rp><rt>ようい</rt><rp>)</rp></ruby>しています。",
-				"translation": "There are over 15 different kinds of pies.",
-				"originalPhrase": "１５種類以上のパイをご用意しています。"
-			}
-		],
-		"jlpt": "N4",
-		"source": "https://takoboto.jp/bunpo/673",
-		"tags": [
-			"grammar::has_usages",
-			"grammar::N4"
-		],
-		"id": "673",
-		"noteID": "grammar_673",
+		"id": "naide_N4",
+		"noteID": "grammar_naide_N4",
 		"noteTypeName": "FJSD-Grammar",
 		"deckPath": "Full Japanese Study Deck [JLPT N5~N1 vocab/kanji + common vocab and kanji + grammar]::2. Grammar::B. Beginner / N4"
 	}

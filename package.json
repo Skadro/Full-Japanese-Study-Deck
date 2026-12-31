@@ -1,6 +1,6 @@
 {
   "name": "full-japanese-study-deck",
-  "version": "10.2.5",
+  "version": "11.0.0",
   "description": "Full Japanese Study Deck + Raw Notes + Deck Builder",
   "keywords": [
     "fjsd",
@@ -19,7 +19,7 @@
   ],
   "license": "SEE LICENSE IN LICENSE.md",
   "author": {
-    "name": "skadro",
+    "name": "Skadro",
     "email": "skadro21@gmail.com"
   },
   "repository": {
@@ -31,35 +31,35 @@
     "url": "https://github.com/Skadro/Full-Japanese-Study-Deck/issues",
     "email": "skadro21@gmail.com"
   },
+  "type": "module",
   "main": "./src/index.ts",
   "scripts": {
-    "start": "ts-node ./src/index.ts",
-    "generate-audio": "ts-node ./src/index.ts --with-audio",
-    "dict-conversion": "ts-node ./src/index.ts --only-convert-dicts",
-    "update:pkgs": "ts-node ./scripts/update-packages.ts",
+    "start": "tsx ./src/index.ts",
+    "generate-audio": "tsx ./src/index.ts --with-audio",
+    "dict-conversion": "tsx ./src/index.ts --only-convert-dicts",
+    "update:pkgs": "tsx ./scripts/update-packages.ts",
     "lint": "eslint --fix --fix-type problem,suggestion,layout"
   },
   "dependencies": {
-    "@aws-sdk/client-polly": "^3.1101.0",
-    "dotenv": "^17.4.2",
-    "henkan": "^3.0.7"
+    "@aws-sdk/client-polly": "^3.1200.0",
+    "dotenv": "^18.0.10",
+    "henkan": "^4.1.0"
   },
   "devDependencies": {
-    "@types/node": "^24.13.3",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.65.0",
-    "eslint": "^9.39.5",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-jsdoc": "^63.3.2",
-    "eslint-plugin-prettier": "^5.5.6",
-    "prettier": "^3.9.6",
-    "ts-node": "^10.9.2",
+    "@types/node": "^24.19.5",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.12.1",
+    "eslint-plugin-prettier": "^5.5.7",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.18",
     "typescript": "^6.0.3"
   },
   "engines": {
-    "node": ">=24.18.1"
+    "node": ">=24.24.0"
   },
   "allowScripts": {
-    "libxmljs2@0.37.0": true
+    "esbuild": true
   }
 }

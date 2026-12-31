@@ -22,6 +22,10 @@ This project is non-commercial and intended solely for educational and personal 
 
 If you are a representative of jpdb.io and have any concerns or requests regarding content usage, please contact me and I will respond promptly and make any necessary changes.
 
+## Usage of OpenJLPT content
+This project contains data from [OpenJLPT](https://github.com/evanclan/OpenJLPT) (CC BY-SA 4.0), which uses
+JMdict and KANJIDIC2 (EDRDG), Jonathan Waller's JLPT lists, and Tatoeba.
+
 ---
 
 ## Summary of Usage Rights

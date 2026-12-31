@@ -26,8 +26,10 @@ First off, thank you for even thinking about contributing! Whether you’re fixi
 ## Reporting Issues
 
 ### **Note errors**
-  - For JMDict and KANJIDIC data: Please consult the original sources and either make corrections yourself or submit a correction request. I am not responsible for any mistakes in the data I have used. Every now and then I will update the deck with the latest data.
-  - For kanji/radical mnemonics (in *results/kanji-info.json* and *results/radical-info.json*), grammar and radicals data: Submit a PR (see [Submitting Pull Requests](#submitting-pull-requests)).
+  - For JMDict and KANJIDIC data: Please consult the original sources and either make corrections yourself or submit a correction request. I am not responsible for any mistakes in the data I have used.
+  - For grammar data: Please consult [OpenJLPT](https://github.com/evanclan/OpenJLPT) and submit an issue/PR.
+  - For kanji/radical mnemonics (in *results/kanji-info.json* and *results/radical-info.json*) and radicals data: Submit a PR (see [Submitting Pull Requests](#submitting-pull-requests)).
+> Every now and then I will update the deck with the latest data.
 
 ### **Feature requests** (new subdeck, improved filtering, code optimization etc.)
   - Describe your idea, use-cases, and any preliminary approach.

@@ -1,12 +1,11 @@
-const eslintPrettier = require("eslint-plugin-prettier");
-const eslintParser = require("@typescript-eslint/parser");
-const eslintPlugin = require("@typescript-eslint/eslint-plugin");
-const eslintImport = require("eslint-plugin-import");
-const eslintJsdoc = require("eslint-plugin-jsdoc");
+import eslintPrettier from "eslint-plugin-prettier";
+import eslintParser from "@typescript-eslint/parser";
+import eslintPlugin from "@typescript-eslint/eslint-plugin";
+import eslintJsdoc from "eslint-plugin-jsdoc";
 
-const defineConfig = require("eslint/config").defineConfig;
+import { defineConfig } from "eslint/config";
 
-module.exports = defineConfig([
+export default defineConfig([
   {
     ignores: ["node_modules/**"],
   },
@@ -23,7 +22,6 @@ module.exports = defineConfig([
     plugins: {
       "@typescript-eslint": eslintPlugin,
       prettier: eslintPrettier,
-      import: eslintImport,
       jsdoc: eslintJsdoc,
     },
     rules: {
@@ -198,11 +196,6 @@ module.exports = defineConfig([
       curly: ["error", "multi"],
       "default-case-last": "error",
       eqeqeq: ["error", "always"],
-      "import/newline-after-import": "error",
-      "import/no-cycle": "error",
-      "import/no-duplicates": "error",
-      "import/no-mutable-exports": "error",
-      "import/order": ["error", { groups: ["builtin", "external", "internal"] }],
       "jsdoc/check-tag-names": "error",
       "jsdoc/require-description": "error",
       "jsdoc/require-param": "error",
@@ -214,7 +207,6 @@ module.exports = defineConfig([
       "no-constant-condition": ["error", { checkLoops: "all" }],
       "no-debugger": "error",
       "no-duplicate-case": "error",
-      "no-duplicate-imports": "error",
       "no-eval": "error",
       "no-fallthrough": "error",
       "no-global-assign": "error",

@@ -13,7 +13,7 @@ ogsuffix: ""
 <h2>A Comprehensive Anki Deck Covering <em>Kana</em>, <em>Core & JLPT Vocabulary, Kanji & Grammar</em> + <em>Extra
     Vocab/Kanji</em></h2>
 <div class="buttons">
-  <a target="_blank" href="https://github.com/{{ site.author }}{{ site.baseurl }}/releases/latest/download/FJSD.apkg" class="btn btn-download">Download</a>
+  <a target="_blank" href="{{ site.deckurl }}" class="btn btn-download">Download</a>
   <a target="_self" href="{{ site.baseurl }}/guide/" class="btn btn-how">How to Use</a>
 </div>
 <section class="features">
